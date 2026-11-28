@@ -24991,7 +24991,399 @@
       "transliteration": "LaSCIA che il COR-po ti GUID-i, con dol-CEZ-za",
       "category": "Strength",
       "generated_at": "2026-11-27T19:32:11.399496"
+    },
+    {
+      "english": "I can trust my decisions, today.",
+      "italian": "Posso fidarmi delle mie decisioni, oggi.",
+      "transliteration": "PosSO FI-DAR-mi delle mie de-CI-sio-ni, OG-gi.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "My intuition speaks in quiet ways.",
+      "italian": "La mia intuizione parla con voce tranquilla.",
+      "transliteration": "la mia in-tu-i-ZIO-ne par-la con VO-ce tran-quil-la.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I stay steady when things shift.",
+      "italian": "Resto stabile quando le cose cambiano.",
+      "transliteration": "Rè-sto STA-bi-le quan-do le co-se CAM-bia-no.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I trust the process, not just results.",
+      "italian": "Mi fido del processo, non solo dei risultati.",
+      "transliteration": "mi FI-do del pro-CES-so, NON so-lo dei ri-SUL-ta-ti.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I can say no without guilt.",
+      "italian": "Posso dire di no, senza sensi di colpa.",
+      "transliteration": "PosSO di-re di no, sen-za SEN-si di COL-pa.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I believe I can learn fast.",
+      "italian": "Credo di poter imparare in fretta.",
+      "transliteration": "CRE-do di po-ter im-paRA-re in FRET-ta.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I follow my values, even nervous.",
+      "italian": "Seguo i miei valori, anche se sono in ansia.",
+      "transliteration": "se-GUO i miei VA-lo-ri, AN-che se so-no in AN-sia.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Looks like a bright day ahead.",
+      "italian": "Sembra una giornata luminosa.",
+      "transliteration": "Sembra una giOrnata luminOsa.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I can hear the rain easing off.",
+      "italian": "Sento la pioggia che rallenta.",
+      "transliteration": "Sento la piOggia che rallènta.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "That wind is actually refreshing.",
+      "italian": "Quel vento è davvero rinfrescante.",
+      "transliteration": "Quel vènto è davvèro rinfreScante.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Your street looks so bright right now.",
+      "italian": "La tua via sembra così chiara adesso.",
+      "transliteration": "La tua vi a sembra così chiàra aDesso.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Is it going to clear up soon?",
+      "italian": "Secondo te si schiarirà presto?",
+      "transliteration": "Secondo te si schiarirà prés to?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I love this gentle sunshine on my face.",
+      "italian": "Mi piace il sole leggero sul viso.",
+      "transliteration": "Mi piàce il sOle legGero sul vìso.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "The forecast scared me, but not today.",
+      "italian": "Mi spaventava la previsione, ma oggi no.",
+      "transliteration": "Mi spavèntava la previSione, ma ogGi no.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I will keep going, one breath at a time.",
+      "italian": "Continuerò, un respiro alla volta,",
+      "transliteration": "con-TI-nu-erò, un re-SPI-ro al- LA- VO-ta,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Small wins today, bigger calm tomorrow.",
+      "italian": "Piccole vittorie oggi, domani più calma,",
+      "transliteration": "pic-co-le vit-TÓ-rie OGGI, do-ma-ni PIÙ cal-ma,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Even if I fail, I try again.",
+      "italian": "Anche se sbaglio, ci riprovo,",
+      "transliteration": "AN-che se SbaGLIO, ci ri-PRO-vo,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I can start messy and still improve.",
+      "italian": "Posso iniziare in modo imperfetto, e migliorare,",
+      "transliteration": "POS-so IN-i-zia-re in mo-do im-per-FET-to, e mi-GLIO-ra-re,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Breathe, reset, then move forward.",
+      "italian": "Respira, riparti, e vai avanti,",
+      "transliteration": "re-SPI-ra, ri-PAR-ti, e vai av-VAN-ti,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "My effort counts, even on bad days.",
+      "italian": "Il mio impegno conta, anche nei giorni storti,",
+      "transliteration": "il mi-o im-PÉG-no con-ta, AN-che nei Gior-ni stor-ti,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I choose discipline over drama.",
+      "italian": "Scelgo disciplina invece del caos,",
+      "transliteration": "sce-LGO DIS-ci-pli-na in-VE-ce del CAOS,",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I m so done with this.",
+      "italian": "Sono finito con questa roba.",
+      "transliteration": "Sò-no FIN-i-to con que-sta RÒ-ba.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I m not buying that story.",
+      "italian": "Non ci credo a quella storia.",
+      "transliteration": "Non ci CRE-do a QUEL-la STO-ri-a.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "That s crazy, no way.",
+      "italian": "Ma dai, è assurdo.",
+      "transliteration": "Ma DAI, è as-SUR-do.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I m running on fumes.",
+      "italian": "Vado avanti con zero energie.",
+      "transliteration": "VA-do avAN-ti con ZE-ro ENER-gie.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Hold up, give me a sec.",
+      "italian": "Aspetta, dammi un attimo.",
+      "transliteration": "AsPÈT-ta, DAM-mi un AT-ti-mo.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Okay, tell me the deal.",
+      "italian": "Dai, dimmi come stanno le cose.",
+      "transliteration": "DAI, dim-MI co-me STAN-no le CO-se.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Let s make it quick.",
+      "italian": "Facciamola breve.",
+      "transliteration": "FaC-CIA-mo-la BRÈ-ve.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Today, I choose calmer thoughts",
+      "italian": "Oggi scelgo pensieri più calmi.",
+      "transliteration": "Oggi SCELgo PENsieri più CALmi.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I move forward, even slowly",
+      "italian": "Avanzo anche se lentamente.",
+      "transliteration": "AVanzo anCHE se lenTAMEnte.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I let mistakes teach me",
+      "italian": "Lascio che gli errori mi insegnino.",
+      "transliteration": "LAscio che gli ERrorI mi inSEGniNO.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I breathe in, then soften",
+      "italian": "Inspiro, poi ammorbidisco.",
+      "transliteration": "INspiro, poi ammorBIdisco.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I trust my next small step",
+      "italian": "Fidati del prossimo piccolo passo.",
+      "transliteration": "FiDA-ti del PROSsi-mo picCOlo PASso.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I celebrate effort, not perfection",
+      "italian": "Celebro l'impegno, non la perfezione.",
+      "transliteration": "CeLEbro l'imPEGno, non la perFEZio-ne.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Kindness starts with my words",
+      "italian": "La gentilezza inizia dalle mie parole.",
+      "transliteration": "La genTIlezza iNIZia dalLE mie PArole.",
+      "category": "Positive Life",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Excuse me, where is the bus stop?",
+      "italian": "Scusi, dov e la fermata dell autobus?",
+      "transliteration": "SCU-si, dOV e la FER-ma-ta dell au-to-BUS",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "How far is the next intersection?",
+      "italian": "Quanto dista il prossimo incrocio?",
+      "transliteration": "QUAN-to diSTA il PROSSi-mo in-CROC-io",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Is there a shortcut through the park?",
+      "italian": "C e un percorso più breve attraverso il parco?",
+      "transliteration": "C E un PER-cor-so più BRE-ve at-tra-VER-so il PAR-co",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Which street is closest to my hotel?",
+      "italian": "Qual è la strada più vicina al mio hotel?",
+      "transliteration": "QUA-le è la STRA-da più vi-CI-na al mio o-TEL",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Can you help me find the pharmacy?",
+      "italian": "Mi aiuta a trovare la farmacia?",
+      "transliteration": "mi AIU-ta a tro-VAR-e la FAR-ma-CIA",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Do I need to walk uphill?",
+      "italian": "Devo andare in salita?",
+      "transliteration": "DE-vo an-DAR-e in SA-li-ta",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "What street name is that, please?",
+      "italian": "Come si chiama quella strada, per favore?",
+      "transliteration": "co-me si KHIa-ma quel-la STRA-da, per FA-vo-re",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I lace up, and I go.",
+      "italian": "Allaccio le scarpe, e vado.",
+      "transliteration": "AL-lachh-o le scar-pe, e vA-do.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Small steps, steady sweat today.",
+      "italian": "Piccoli passi, sudore costante oggi.",
+      "transliteration": "PIC-co-li pas-si, su-do-re co-stAn-te OG-gi.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Today I earn my strength.",
+      "italian": "Oggi mi guadagno la forza.",
+      "transliteration": "OG-gi mi gU-aDAG-no la FOR-za.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I feel my posture getting better.",
+      "italian": "Sento la postura migliorare.",
+      "transliteration": "SEN-to la po-stU-ra mi-gli-oRA-re.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "One more minute, then I decide.",
+      "italian": "Ancora un minuto, poi decido.",
+      "transliteration": "AN-co-ra un MI-nu-to, poi de-CI-do.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I slow down to stay graceful.",
+      "italian": "Rallento per restare agile.",
+      "transliteration": "ral-LEN-to per re-stA-re A-gi-le.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I keep my pace, no drama.",
+      "italian": "Tengo il mio passo, senza drammi.",
+      "transliteration": "TEN-go il mi-o PASS-o, sen-za DRAM-mi.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Tell me what you want right now.",
+      "italian": "Dimmi cosa vuoi adesso.",
+      "transliteration": "DIMmi coSA VUoi ADesso",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Do you feel comfortable with slow steps?",
+      "italian": "Ti va di andare con calma, un passo alla volta?",
+      "transliteration": "ti VA di anDAre con CALma, un PASSO al VOLta",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I like our chemistry, let it grow.",
+      "italian": "Mi piace la nostra chimica, facciamola crescere.",
+      "transliteration": "mi PIace la NOStra chiMÍca, FACciamola creSCERE",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Would you hold my hand tonight?",
+      "italian": "Stasera mi tieni la mano?",
+      "transliteration": "STAsera mi TIEni la MAno",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "Let’s talk about what we’re building.",
+      "italian": "Parliamo di cosa stiamo costruendo.",
+      "transliteration": "parLIAmo di coSA STIAmo coSTRUendo",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "When you text, I feel calmer.",
+      "italian": "Quando mi scrivi, mi sento più tranquillo.",
+      "transliteration": "quanDO mi SCrìvi, mi SENto più tranQUILlo",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
+    },
+    {
+      "english": "I want to know your boundaries.",
+      "italian": "Voglio capire i tuoi confini.",
+      "transliteration": "VOglio caPÌre i TUoi conFINi",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T18:19:04.084366"
     }
   ],
-  "last_updated": "2026-11-27T19:32:11.399496"
+  "last_updated": "2026-11-28T18:19:04.084366"
 }

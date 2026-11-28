@@ -615,7 +615,39 @@
     {
       "category": "Strength",
       "date": "2026-11-27"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-11-28"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-11-28"
     }
   ],
-  "last_updated": "2026-11-27T19:32:11.411620"
+  "last_updated": "2026-11-28T18:19:04.102443"
 }
