@@ -25775,7 +25775,399 @@
       "transliteration": "non ASSETTO la sicUREZZA mi MUOVO",
       "category": "Success",
       "generated_at": "2026-11-29T18:46:29.645876"
+    },
+    {
+      "english": "Could you tell me how it started?",
+      "italian": "Puoi raccontarmi come è nata questa tradizione?",
+      "transliteration": "POO-i raKON-tar-mi COME è NA-ta QUE-sta traDI-zio-ne?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Let’s visit the local celebration together.",
+      "italian": "Andiamo alla festa del quartiere insieme, va bene?",
+      "transliteration": "an-DIA-mo al-la FES-ta del KWAR-tie-re in-SIE-me va BEE-ne?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "What do people wear for it?",
+      "italian": "Che cosa indossano le persone in questa occasione?",
+      "transliteration": "KE co-SA in-DOS-SA-no le PER-so-ne in QUE-sta oc-kaSIO-ne?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I love the songs and the rhythm.",
+      "italian": "Mi piacciono le canzoni, e il ritmo è bellissimo.",
+      "transliteration": "mi pIAc-cio-no le kan-ZO-ni, e il RI-tmo è bel-LIS-si-mo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Is there a special food for this?",
+      "italian": "C’è qualche piatto speciale per questa tradizione?",
+      "transliteration": "Cè QUA-lke PIA-to speCIA-le per QUE-sta traDI-zio-ne?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Do I clap at a certain moment?",
+      "italian": "Quando si applaude in questo momento?",
+      "transliteration": "QUAN-do si ap-PlAU-de in QUE-sto MO-men-to?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I’ll respect the quiet parts, too.",
+      "italian": "Rispetto anche i momenti di silenzio, tranquillo.",
+      "transliteration": "riSPET-to AN-che i MO-men-ti di si-LEN-zio, tran-KIL-lo.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I’m here, steady and present.",
+      "italian": "Io sono qui, costante e presente.",
+      "transliteration": "Io SONO qui, COSTante e PREsenTe.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Take my hand, even quietly.",
+      "italian": "Prendimi la mano, anche in silenzio.",
+      "transliteration": "PrenDİMI la MAno, ANche in SIlenZIO.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Your happiness is my priority.",
+      "italian": "La tua felicità è la mia priorità.",
+      "transliteration": "La tua feLIcità è la mia prioRItà.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I’ll choose kindness, not control.",
+      "italian": "Scelgo la gentilezza, non il controllo.",
+      "transliteration": "SCEglio la genTIleZZA, NON il conTROLLO.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Let’s talk like teammates, not rivals.",
+      "italian": "Parliamo come compagni, non come rivali.",
+      "transliteration": "ParLİaMO coME COMpaGni, non COme riVAli.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I adore you, even in mess.",
+      "italian": "Ti adoro, anche nei giorni complicati.",
+      "transliteration": "Ti aDOro, ANche nei GIORni comPliCAtI.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I forgive, and I mean it.",
+      "italian": "Perdono, e lo dico sul serio.",
+      "transliteration": "PERdoNo, e lo DIco sul seRIO.",
+      "category": "Love",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Joy comes when I breathe slowly",
+      "italian": "La gioia arriva quando respiro piano, piano.",
+      "transliteration": "la GIOIA arriVA quanDO reSPIRO piaNO, piaNO",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I smile at strangers, and it returns",
+      "italian": "Sorrido agli sconosciuti, e mi torna gioia.",
+      "transliteration": "SORriDO agli scoNOsciuTI, e mi torNA GIOIA",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Joy is in a well-timed compliment",
+      "italian": "La gioia è un complimento arrivato al momento giusto.",
+      "transliteration": "la GIOIA è un comPlìMENto aRriVAto al MOmenTO GIUsto",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Joy sparks when I write by hand",
+      "italian": "Mi scatta la gioia quando scrivo a mano.",
+      "transliteration": "mi scÀTta la GIOIA quanDO SCRIvo a maNO",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I feel joy washing dishes, somehow",
+      "italian": "Proprio mentre lavo i piatti, sento gioia.",
+      "transliteration": "proPRIO menTRe LAvo i piàTTI, SENto GIOIA",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Joy hits when the sky turns gold",
+      "italian": "La gioia mi prende quando il cielo diventa oro.",
+      "transliteration": "la GIOIA mi PRENde quanDO il CIElo diVENta ORO",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I stop rushing, and joy settles in",
+      "italian": "Rallento, e la gioia si posa dentro di me.",
+      "transliteration": "ralLENto, e la GIOIA si POsa DENtro di ME",
+      "category": "Joy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I try new recipes on weekends",
+      "italian": "Provo nuove ricette nel weekend.",
+      "transliteration": "Provo NOVE ricette nel WEEKEND.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I take photos of little details",
+      "italian": "Scatto foto ai dettagli piccoli e curiosi.",
+      "transliteration": "SCATTO foto ai DETTAGLI piccOLI e curIOsi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I journal for ten minutes daily",
+      "italian": "Scrivo un diario per dieci minuti ogni giorno.",
+      "transliteration": "SCRIvo un DIArio per DIEci MINUti ogni GIORno.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I go to the public library",
+      "italian": "Vado in biblioteca comunale, spesso dopo pranzo.",
+      "transliteration": "VADO in biBLIOteca coMUnaLE, SPESSO dopo pranZO.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I practice Italian with a language buddy",
+      "italian": "Faccio conversazione in italiano con un amico linguistico.",
+      "transliteration": "FACCIO conVERSAzione IN itaLIano con un amiCO linGUIstico.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I play board games on Fridays",
+      "italian": "Gioco a giochi da tavolo il venerdì sera, rilassandomi.",
+      "transliteration": "GIOco a GIOchi da TAvolo il VEnerdì SEra, rilASSANdomi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I knit a scarf when I unwind",
+      "italian": "Lavoro a maglia, a volte per una sciarpa, quando mi rilasso.",
+      "transliteration": "LAVoRO a MAGlia, a vol te per una SCIARpa, quanDO mi RILASSo.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I think I need a checkup.",
+      "italian": "Secondo me ho bisogno di una visita.",
+      "transliteration": "Se-condo me ho BI-so-gno di u-na VI-si-ta.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Can a doctor call me back?",
+      "italian": "Può richiamarmi un medico, per favore?",
+      "transliteration": "Puo richiaMAR-mi un ME-di-co, per FA-vo-re?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I have a new rash, help.",
+      "italian": "Ho una nuova eruzione cutanea, mi aiuti.",
+      "transliteration": "Ho u-na NUO-va e-ru-ZIO-ne ku-ta-NEA, mi AIu-ti.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Is this medication for pain?",
+      "italian": "Questo farmaco serve per il dolore?",
+      "transliteration": "Ques-to FAR-ma-co SER-ve per il DO-lo-re?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "What if it doesn’t improve soon?",
+      "italian": "E se non migliora, cosa devo fare?",
+      "transliteration": "E se non mi-gLI-o-ra, co-sa deVIO fa-re?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Can I take it with coffee?",
+      "italian": "Posso prenderlo con il caffè?",
+      "transliteration": "Pos-so PREN-der-lo con il kaf-FE?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I need a doctor’s note, please.",
+      "italian": "Mi serve un certificato medico, per favore.",
+      "transliteration": "Mi SER-ve un cer-ti-FI-ca-to ME-di-co, per FA-vo-re.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Is there an airport shuttle?",
+      "italian": "Avete un servizio navetta per l’aeroporto?",
+      "transliteration": "Avete un SERVizio navetta per l'aereoPORTO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I need a room for three.",
+      "italian": "Mi serve una camera per tre persone.",
+      "transliteration": "Mi serve una CAmera per TRE perSOne.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Can I pay at checkout?",
+      "italian": "Posso pagare al momento del check-out?",
+      "transliteration": "Posso paGARE al moMENTO del check-OUT?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "What time does reception close?",
+      "italian": "A che ora chiude la reception?",
+      "transliteration": "A che O_ra CHIude la recePtion?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Is there a 24-hour front desk?",
+      "italian": "La reception è aperta 24 ore su 24?",
+      "transliteration": "La recePtion è apERta ventiQUATtro O_re su ventiQUATtro?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Is the bathroom private, please?",
+      "italian": "Il bagno è privato, per favore?",
+      "transliteration": "Il BAnno è PRIvaTO, per FAvoRE?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Can I request an early breakfast?",
+      "italian": "Posso chiedere la colazione anticipata?",
+      "transliteration": "Posso CHIEdere la coLACIONE anTiciPATA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I’m swamped with emails today.",
+      "italian": "Sono sommerso di email oggi.",
+      "transliteration": "SO-no SOM-mer-so di EM-eil OZ-gi",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Can we reschedule that call?",
+      "italian": "Possiamo riprogrammare quella chiamata?",
+      "transliteration": "pos-SI-a-mo ri-proGRA-mma-re QUEL-la chia-MA-ta",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Where is the meeting room?",
+      "italian": "Dov’è la sala riunioni?",
+      "transliteration": "do-VE la SA-la ri-u-NEO-ni",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I need access to that folder.",
+      "italian": "Mi serve l’accesso a quella cartella.",
+      "transliteration": "mi SER-ve lAC-ces-so a QUEL-la car-TEL-la",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I’ll be on site in an hour.",
+      "italian": "Sarò in sede tra un’ora.",
+      "transliteration": "sa-RO in SE-de tra un-O-ra",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Who owns this task?",
+      "italian": "Chi si occupa di questo compito?",
+      "transliteration": "chi si oc-CU-pa di QUE-sto com-PÏ-to",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Let’s discuss it after lunch.",
+      "italian": "Ne parliamo dopo pranzo.",
+      "transliteration": "ne par-LÏ-a-mo do-PPO pran-ZO",
+      "category": "Work & Office",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I can be a beginner without shame.",
+      "italian": "Posso essere principiante senza vergogna.",
+      "transliteration": "POSSO esSERE prinCIPIANte SENZA VERGOGNA.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I practice even on busy days.",
+      "italian": "Pratico anche quando sono impegnato.",
+      "transliteration": "PRATICO ANCHE quando sono IMPEGNATO.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "Small moments count, not just lessons.",
+      "italian": "Contano i piccoli momenti, non solo le lezioni.",
+      "transliteration": "ConTANO i picCOLI moMENTI, non soLO le LEZIONI.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I celebrate progress when nobody sees.",
+      "italian": "Celebro i progressi anche quando nessuno vede.",
+      "transliteration": "ceLEBRO i PROGRESsi ANCHE quanDO NESSUno VEDE.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I ask for help, then try again.",
+      "italian": "Chiedo aiuto e poi riprovo.",
+      "transliteration": "CHIEdo AIUto e poi RIproVO.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "My confidence grows in real conversations.",
+      "italian": "La mia fiducia cresce nelle conversazioni vere.",
+      "transliteration": "la mia FIDUcia CRESce nelLE conVERsazioni VERe.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I keep my promise to practice.",
+      "italian": "Mantengo la promessa di allenarmi.",
+      "transliteration": "manTENGO la PROMESsa di ALleNARmi.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:30:18.628130"
     }
   ],
-  "last_updated": "2026-11-29T18:46:29.645876"
+  "last_updated": "2026-11-30T23:30:18.628130"
 }
