@@ -26167,7 +26167,399 @@
       "transliteration": "manTENGO la PROMESsa di ALleNARmi.",
       "category": "Growth",
       "generated_at": "2026-11-30T23:30:18.628130"
+    },
+    {
+      "english": "I feel confident in myself today.",
+      "italian": "Mi sento sicuro di me oggi.",
+      "transliteration": "Mi SENTo SIcuRO di me Oggi.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I m actually feeling optimistic.",
+      "italian": "In realtà mi sento ottimista.",
+      "transliteration": "In reALtà mi SENto oTTIMista.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I feel uneasy about this delay.",
+      "italian": "Mi sento a disagio per questo ritardo.",
+      "transliteration": "Mi SENto a diSAggio per QUEsto riTARdo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Right now, I m a bit restless.",
+      "italian": "Adesso sono un po inquieto.",
+      "transliteration": "aDÈsso SOno un po inQUiéto.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "That song makes me nostalgic.",
+      "italian": "Quella canzone mi fa venire nostalgia.",
+      "transliteration": "QuelLA CANzone mi fa VEnire nosTALgia.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I feel thankful for your help.",
+      "italian": "Ti sono grato per l aiuto che mi hai dato.",
+      "transliteration": "Ti SOno GRADo per l aiUto che mi hai DAto.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I can feel my heart racing.",
+      "italian": "Sento il cuore che mi batte forte.",
+      "transliteration": "SENto il CUOre che mi BATte FORte.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I choose steady, not rushed.",
+      "italian": "Scelgo la calma, non la fretta.",
+      "transliteration": "scELgo la calMA, non la FREtta",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I slow my thoughts, gently.",
+      "italian": "Rallento i pensieri, con dolcezza.",
+      "transliteration": "ralLENto i penSIERI, con dolcEZza",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I give myself room to breathe.",
+      "italian": "Mi lascio spazio per respirare.",
+      "transliteration": "mi LAScio SPAzio per reSPiRAre",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I balance work by stopping on time.",
+      "italian": "Bilancio il lavoro, fermandomi in orario.",
+      "transliteration": "biLANcio il laVOro, ferMAnDomi in oRArio",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I keep my promises, to me.",
+      "italian": "Onoro i miei impegni, con me stesso.",
+      "transliteration": "oNORo i miei imPEGni, con me stESso",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I drink in calm, one sip.",
+      "italian": "Bevo calma, un sorso alla volta.",
+      "transliteration": "BEvo calMA, un SORso alLA VOLta",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I let my day be imperfect.",
+      "italian": "Lascio che la giornata sia imperfetta.",
+      "transliteration": "LAscio che la giorNAta sia imPERfetta",
+      "category": "Balance",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I choose patience, right here.",
+      "italian": "ScegliO la pazienza, qui e ora.",
+      "transliteration": "scelGO la PAzienza, qui e oRA",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I stop spiraling, I come back.",
+      "italian": "Smetto di spirale, e torno a me.",
+      "transliteration": "smetTO di spiRAle, e TORno a me",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Even worries can pass through.",
+      "italian": "Anche le preoccupazioni possono passare.",
+      "transliteration": "anCHE le preoCCUPaZIOni posSONO pasSAre",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I unclench my jaw, slowly.",
+      "italian": "Sciolgo la mandibola, lentamente.",
+      "transliteration": "sciOglio la manDIboLA, lenTAmenTe",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I let my shoulders drop.",
+      "italian": "Lascio scendere le spalle.",
+      "transliteration": "laSCIO scenDEre le SPALle",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I soften my face, not my values.",
+      "italian": "Ammorbidisco il viso, non i miei valori.",
+      "transliteration": "ammoRBIDisco il VIso, non i miei VAloRi",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "My pace is enough for now.",
+      "italian": "Il mio ritmo basta, per ora.",
+      "transliteration": "il mio RITmo basTA, per oRA",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I stretch for a minute, then go",
+      "italian": "Faccio due allungamenti, un minuto, e poi vado",
+      "transliteration": "FACCIO due allungamenti, un MINUto, e poi VADO",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I make tea, not coffee",
+      "italian": "Preparo il tè, non il caffè",
+      "transliteration": "PREparo il tè, non il CAFFÈ",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I fill my bottle with fresh water",
+      "italian": "Riempio la borraccia con acqua fresca",
+      "transliteration": "RIempio la borRAcCia con ACQUA fresca",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I check my messages before breakfast",
+      "italian": "Controllo i messaggi prima di fare colazione",
+      "transliteration": "conTROLlo i MESSAggi PRIMA di fare coLÀzione",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I grab my towel for the gym",
+      "italian": "Prendo l’asciugamano per la palestra",
+      "transliteration": "PRENdo l’aSciuGAMano per la paLESTRA",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I take out the trash quickly",
+      "italian": "Butto via la spazzatura in fretta",
+      "transliteration": "BUTto via la SPAZZatura in FRETTA",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I feed the cat before I leave",
+      "italian": "Do da mangiare al gatto prima di uscire",
+      "transliteration": "DAo da MANgiare al GATto PRIMA di uSCIRE",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I cut my hand, it won’t stop bleeding",
+      "italian": "Ho tagliato la mano, non smette di sanguinare",
+      "transliteration": "o tagLIato la maNO, non smet te di san guiNA re",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I burned my arm, it’s getting worse",
+      "italian": "Mi sono ustionato il braccio, sta peggiorando",
+      "transliteration": "mi soNO uSTIo nato il BRAC cio, sta PEG gio ran DO",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I think I’m having a seizure right now",
+      "italian": "Penso di avere una crisi epilettica adesso",
+      "transliteration": "pEN so di aVEr e una kriSI e pil LET ti ca aDAs so",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Someone’s choking, I can’t get air",
+      "italian": "Qualcuno sta soffocando, non riesce a respirare",
+      "transliteration": "qual CU no sta sof foCAN do, non rIE sce a re spi RA re",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I may be poisoning myself accidentally",
+      "italian": "Potrei essermi avvelenato accidentalmente",
+      "transliteration": "poTRE i essER mi aV ve le NA to ac ci den tal MEN te",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Call poison control, I swallowed cleaner",
+      "italian": "Chiami il centro antiveleni, ho ingerito un detergente",
+      "transliteration": "kHI a mi el cen TRO an ti ve le NI, o in GE ri to un de TER gen te",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "My blood pressure feels dangerously high",
+      "italian": "La mia pressione sembra troppo alta, mi sento male",
+      "transliteration": "la mi a pres SIo ne sem bra trop PO al ta, mi sen to Ma le",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I’ll be brave for one more minute.",
+      "italian": "Sarò coraggioso ancora un minuto, solo uno.",
+      "transliteration": "sarò CORAGGIOSO an-có-ra un MI-Nu-to, SO-lo u-no",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "My heart races, I still move.",
+      "italian": "Il cuore mi corre in fretta, ma io vado avanti.",
+      "transliteration": "il CUO-re mi COR-re in FRET-ta, ma i-O va-do a-VAN-ti",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I choose the hard path today.",
+      "italian": "Scelgo oggi la strada difficile, con coraggio.",
+      "transliteration": "SCel-go OG-gi la STRA-da DIF-fi-ci-le, con CO-rag-gio",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Let’s do it, even imperfectly.",
+      "italian": "Facciamolo, anche se non sarà perfetto.",
+      "transliteration": "faC-CIA-mo-lo, an-CHE se non SA-rà per-fet-TTO",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I will not wait for confidence.",
+      "italian": "Non aspetto di sentirmi sicuro, parto ora.",
+      "transliteration": "non AS-pet-to di sen-tir-mi SI-cu-ro, par-to Ó-ra",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I’m allowed to feel fear and try.",
+      "italian": "Ho diritto ad avere paura, e provare comunque.",
+      "transliteration": "ho DIRIT-to ad a-ve-re PAU-ra, e pro-va-re COm-que",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Speak up, I’ll support you.",
+      "italian": "Parla, io ti sostengo, con coraggio.",
+      "transliteration": "PAH-la, i-O ti SÒ-ste-n-go, con co-RAG-gio",
+      "category": "Courage",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I tidy my desk, my mind follows.",
+      "italian": "Ordino la mia scrivania, e la mente segue.",
+      "transliteration": "OrDino la mia scrivania, e la MENte seGUE.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I say thank you, and it sticks.",
+      "italian": "Dico grazie, e mi resta addosso.",
+      "transliteration": "DIco GRAzie, e mi reSTA adOSso.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I hold a warm hand, feeling safe.",
+      "italian": "Stringo una mano calda, mi sento al sicuro.",
+      "transliteration": "STRINgo uNA maNO calDA, mi SENto al siCUro.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I step outside, and breathe fresh air.",
+      "italian": "Esco fuori, e respiro aria nuova.",
+      "transliteration": "ESco FUori, e reSPIro ARia NUOva.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "A slow meal makes me savor everything.",
+      "italian": "Un pranzo lento mi fa assaporare tutto.",
+      "transliteration": "Un PRA nzo LENto mi fa asSApoRAre TUTto.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I finish one task, I feel proud.",
+      "italian": "Finisco un compito, e mi sento fiero.",
+      "transliteration": "FINiSCo un comPIto, e mi SENto FieRO.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "My heart softens when I listen well.",
+      "italian": "Il mio cuore si ammorbidisce quando ascolto davvero.",
+      "transliteration": "Il mio CUore si ammorBIDisce quanDO AScolto DAVveRO.",
+      "category": "Happiness",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Can I print my boarding pass?",
+      "italian": "Posso stampare la mia carta d'imbarco?",
+      "transliteration": "POSSO stampare la mia CARTA d'imbarco?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Where is the airline check-in desk?",
+      "italian": "Dov'è il banco del check-in della compagnia?",
+      "transliteration": "DOVE è il BANCO del CHECK-IN della COMPAGNIA?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "I lost my passport, please help.",
+      "italian": "Ho perso il passaporto, mi aiuta per favore?",
+      "transliteration": "HO perso il passaporto, mi AIUTA per FAVORE?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Do you have a passport photo booth?",
+      "italian": "Avete una cabina per foto tessera del passaporto?",
+      "transliteration": "AVETE una CABINA per FOTO tessera del passaporto?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "How do I get to Terminal Two?",
+      "italian": "Come arrivo al Terminal Due?",
+      "transliteration": "COME arrivo al TERminal DUE?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Is there a baggage scale here?",
+      "italian": "C'è una bilancia per i bagagli qui?",
+      "transliteration": "C'E una BILANCIA per i BAGAGLI QUI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Can I get water after security?",
+      "italian": "Posso prendere dell'acqua dopo i controlli?",
+      "transliteration": "POSSO prendere dell'ACQUA dopo i CONTROLLI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-02T08:05:18.230210"
     }
   ],
-  "last_updated": "2026-11-30T23:30:18.628130"
+  "last_updated": "2026-12-02T08:05:18.230210"
 }
