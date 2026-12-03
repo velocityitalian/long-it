@@ -26559,7 +26559,399 @@
       "transliteration": "POSSO prendere dell'ACQUA dopo i CONTROLLI?",
       "category": "Travel & Airport",
       "generated_at": "2026-12-02T08:05:18.230210"
+    },
+    {
+      "english": "Where can I get a new card?",
+      "italian": "Dove posso ottenere una nuova carta?",
+      "transliteration": "DOVE posso ottenere una NUOVA KAR-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "How do I activate my card?",
+      "italian": "Come attivo la mia carta?",
+      "transliteration": "COME AT-ti-vo la mia KAR-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Can I pay in installments here?",
+      "italian": "Posso pagare a rate qui?",
+      "transliteration": "POS-so PA-ga-re a RA-te QUI?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I want to set up a direct debit.",
+      "italian": "Vorrei attivare un addebito diretto.",
+      "transliteration": "vo-RREI at-ti-VAA-re un ad-de-BI-to di-RÈT-to.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Is there a limit on cash withdrawals?",
+      "italian": "C’è un limite per i prelievi di contanti?",
+      "transliteration": "CÈ un LI-mi-te PER i pre-LÈ-vi di con-TAN-ti?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "My card is stuck in the ATM.",
+      "italian": "La carta è rimasta incastrata nell’ATM.",
+      "transliteration": "la KAR-ta è riMA-sta in-CAS-tra-ta nell ATM.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I need a temporary card for travel.",
+      "italian": "Mi serve una carta temporanea per viaggio.",
+      "transliteration": "mi SER-ve u-na KAR-ta tem-po-RA-nea per VÌAG-gio.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Can I see the price tag, please?",
+      "italian": "Posso vedere il cartellino del prezzo, per favore?",
+      "transliteration": "Posso VEDERe il CARtellino del PREZzo, per FAVore?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "How much is this in total, please?",
+      "italian": "Quanto viene in totale, per favore?",
+      "transliteration": "QuanTO VIEne in TOtale, per FAVore?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Do you have gift wrapping available?",
+      "italian": "Fate confezioni regalo, per favore?",
+      "transliteration": "FAte conFEZioni reGAlo, per FAVore?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Can I use a store voucher here?",
+      "italian": "Posso pagare con un buono sconto qui?",
+      "transliteration": "Posso PAgaRe con un BUOno SCONto QUI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Is there a cheaper option instead?",
+      "italian": "Avete un modello più economico?",
+      "transliteration": "A VETE un MOdelLo più eCOnomiCO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Can I get a price breakdown?",
+      "italian": "Mi fa vedere il dettaglio del prezzo?",
+      "transliteration": "Mi fa VEDEre il DETtaglio del PREZzo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Do you offer price reductions for cash?",
+      "italian": "Scontate se pago in contanti?",
+      "transliteration": "SCONtate se PAgo in conTANti?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I breathe, then decide calmly.",
+      "italian": "Respiro, poi decido con calma.",
+      "transliteration": "Respiro, poi dECIDO con CAMla.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I do it messy, then improve.",
+      "italian": "Lo faccio in modo imperfetto, poi miglioro.",
+      "transliteration": "Lo FACcio in modo imPERfetto, poi MIGlioro.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I pick one priority, right now.",
+      "italian": "Scelgo una sola priorità, adesso.",
+      "transliteration": "SCELgo u-na so-la prioRIta, aDESSO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I forgive myself, and move forward.",
+      "italian": "Mi perdono, e vado avanti.",
+      "transliteration": "Mi perDOno, e vaDO aVANti.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I turn feedback into fuel.",
+      "italian": "Trasformo i feedback in carburante.",
+      "transliteration": "TraSFor mo i fEEedback in carBURan-te.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I ask, what would I advise myself?",
+      "italian": "Chiedo: cosa consiglierei a me stesso?",
+      "transliteration": "CHIe-do: co-sa conSIGLIE rei a me stESso?",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I break the task into tiny steps.",
+      "italian": "Rompo il compito in passi piccolissimi.",
+      "transliteration": "ROMpo il comPIto in PASsi picCOLlissi-mi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Hi, did you get my text?",
+      "italian": "Ciao, hai ricevuto il mio messaggio?",
+      "transliteration": "Chao, hai RICEVUTO il mio messaggio?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I just called you, sorry about that.",
+      "italian": "Ho appena chiamato, scusa se non c'eri.",
+      "transliteration": "O appena CHIAMATO, scusa se non c'eri.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Can you send me that file?",
+      "italian": "Puoi mandarmi quel file, per favore?",
+      "transliteration": "Puoi mandarmi quel FILE, per favore?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "What’s the best number to reach you?",
+      "italian": "Qual è il numero migliore per contattarti?",
+      "transliteration": "Qual è il NUMERO migliore per CONTATTARTI?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I’m here now, are you close?",
+      "italian": "Sono qui adesso, sei vicino?",
+      "transliteration": "Sono QUI adesso, sei VICINO?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Sorry, I can’t talk right now.",
+      "italian": "Mi dispiace, non posso parlare adesso.",
+      "transliteration": "Mi DIspiace, non POSSO parlare ADESSO.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Let’s sort this out by message.",
+      "italian": "Sistemiamola via messaggio, va bene?",
+      "transliteration": "SISTEMiamola via MESsaggio, va bene?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Steal an idea, then make it yours",
+      "italian": "Rubami un idea, poi rendila tua",
+      "transliteration": "ru ba-mi un i-dea, poi ren-di-la tua",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I’m making a moodboard right now",
+      "italian": "Sto creando una moodboard adesso, con tutto quello che mi ispira",
+      "transliteration": "sto cre-an-do-na moo-dboard a-des-so, con tut-to quel-lo che mi i-spi-ra",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "What story does it want to tell?",
+      "italian": "Che storia vuole raccontare questo?",
+      "transliteration": "che sto-ria vuo-le rac-con-ta-re que-sto",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Turn one failure into new material",
+      "italian": "Trasforma un fallimento in materiale nuovo",
+      "transliteration": "tra-sfor-ma un fal-li-men-to in ma-te-ria-le nuo-vo",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Let’s improvise for five minutes",
+      "italian": "Improvisiamo per cinque minuti, senza giudicare",
+      "transliteration": "im-pro-vi-a-mo per cin-que mi-nu-ti, sen-za giu-di-ca-re",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Describe it using only verbs",
+      "italian": "Descrivilo usando solo verbi, senza aggettivi",
+      "transliteration": "de-scri-vi-lo u-san-do so-lo ver-bi, sen-za ag-ggi- et-ti-vi",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I’m changing the audience, not the idea",
+      "italian": "Cambio il pubblico, non l’idea",
+      "transliteration": "cam-bio il pub-bli-co, non l i-dea",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Let s set a budget for this",
+      "italian": "Facciamo un budget per questa cosa, va bene?",
+      "transliteration": "FAc-ciA-mo un BUd-get per QUE-sta CÒ-sa, va BEN-e?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "What s the next step, in order?",
+      "italian": "Qual è il prossimo passo, passo dopo passo?",
+      "transliteration": "Qual è il PROs-si-mo PASSO, PASSO do-po PASSO?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I want a plan that s flexible",
+      "italian": "Vorrei un piano flessibile, così cambiamo facilmente.",
+      "transliteration": "VOR-rei un pia-NO FLESS-i-bi-le, COSÌ CAM-bia-mo fa-CIL-men-te.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Let s decide where to start",
+      "italian": "Decidiamo da dove iniziamo, così non perdiamo tempo.",
+      "transliteration": "de-CI-dia-mo da DÒ-ve iNì-zia-mo, COSÌ non PER-di-a-mo TEM-po.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Should we invite anyone else?",
+      "italian": "Possiamo invitare anche qualcun altro, che ne dici?",
+      "transliteration": "pos-SI-a-mo in-VI-ta-re AN-che qual-CUN al-TRO, che ne DI-ci?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I ll bring my ideas, you bring yours",
+      "italian": "Io porto le idee, tu porta le tue.",
+      "transliteration": "I-o POR-to le i-DEE, tu POR-ta le tu-e.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Let s plan a calm, low stress evening",
+      "italian": "Facciamo una serata tranquilla, senza troppa fretta.",
+      "transliteration": "FAc-ciA-mo u-na se-RÀ-ta tran-quìl-la, SEN-za TROP-pa FRET-ta.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "How much is a single ride?",
+      "italian": "Quanto costa una corsa sola?",
+      "transliteration": "QUANTO coSTA uNA CORsa SOla?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Is there a night bus option?",
+      "italian": "C'è un autobus notturno in questo orario?",
+      "transliteration": "C'E un AUtoBUS notTURNo in QUESto oRAoRIO?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Does this ticket work on buses and metro?",
+      "italian": "Questo biglietto vale per autobus e metro?",
+      "transliteration": "QUESto BIGlietTo VAle per auTObus e METro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Which line goes to the station?",
+      "italian": "Quale linea porta alla stazione?",
+      "transliteration": "QUAle LInea porTA alLA staZIOne?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Is there space for wheelchairs?",
+      "italian": "C'è un posto per sedie a rotelle?",
+      "transliteration": "C'E un POSto per SEdie a roTELle?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "How crowded is it right now?",
+      "italian": "Com'è il mezzo in questo momento, è affollato?",
+      "transliteration": "COme il MEZZo in QUESto MOmenTO, è afFOLlaTO?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "What platform is the last stop?",
+      "italian": "Da quale binario arriva l'ultimo treno?",
+      "transliteration": "DA QUAle biNAERio arRIva l'ULTimo TREno?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I agree, that's a solid point.",
+      "italian": "Sono d'accordo, è un punto solido.",
+      "transliteration": "SoNO dACcorDO, è un punTO SOliDO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I see it that way too.",
+      "italian": "La vedo anche io così, davvero.",
+      "transliteration": "La VEdo anCHE io COsì, davVERo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "That could work, in my view.",
+      "italian": "Può funzionare, secondo me.",
+      "transliteration": "Puo funZioNAR, seCONdo me.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "Fair enough, let's move on.",
+      "italian": "Va bene, allora andiamo avanti.",
+      "transliteration": "Va BEne, alLOra anDIaMO aVANti.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I'm with you, let's decide now.",
+      "italian": "Sono con te, decidiamo adesso.",
+      "transliteration": "SoNO con te, deCIdiaMO aDASso.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I partially agree, but not fully.",
+      "italian": "Sono d'accordo in parte, ma non del tutto.",
+      "transliteration": "SoNO dACcorDO in PARte, ma non del TUTto.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I’m not sure, I have doubts.",
+      "italian": "Non ne sono sicuro, ho dei dubbi.",
+      "transliteration": "Non ne soNO SIcuRO, ho deI DUBbi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-03T12:42:55.972232"
     }
   ],
-  "last_updated": "2026-12-02T08:05:18.230210"
+  "last_updated": "2026-12-03T12:42:55.972232"
 }

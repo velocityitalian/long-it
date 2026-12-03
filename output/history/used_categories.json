@@ -743,7 +743,39 @@
     {
       "category": "Travel & Airport",
       "date": "2026-12-02"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-03"
     }
   ],
-  "last_updated": "2026-12-02T08:05:18.248566"
+  "last_updated": "2026-12-03T12:42:55.995195"
 }
