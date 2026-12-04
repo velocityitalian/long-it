@@ -26951,7 +26951,399 @@
       "transliteration": "Non ne soNO SIcuRO, ho deI DUBbi.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-03T12:42:55.972232"
+    },
+    {
+      "english": "I chase curiosity, not perfection.",
+      "italian": "Insegno la curiosità, non la perfezione.",
+      "transliteration": "inSEGno la cuRIOsiTA, non la perFeZIOne",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I steal a minute of wonder.",
+      "italian": "Rubò un minuto di meraviglia, e parto.",
+      "transliteration": "ruBO un MInuTO di meRAViGLia, e PARto",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I get inspired by tiny problems.",
+      "italian": "Le piccole difficoltà mi accendono.",
+      "transliteration": "le PICcoLE difFIcoltA mi acCENdono",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "A stranger’s story lights something in me.",
+      "italian": "La storia di uno sconosciuto mi fa scattare idee.",
+      "transliteration": "la STOria di uNO sconOSciuTO mi fa scatTAre iDEE",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I switch to a fresh playlist.",
+      "italian": "Metto su una playlist nuova, e cambio marcia.",
+      "transliteration": "METto su uNA plAYlist NuoVA, e camBIO MARcia",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I write one honest sentence right now.",
+      "italian": "Scrivo una frase sola, vera, adesso.",
+      "transliteration": "SCRIvo uNA FRAse soLA, veRA, aDESSO",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I let my body move, then think.",
+      "italian": "Muovo il corpo, poi la testa si apre.",
+      "transliteration": "MUoVo il CORpo, poi la TES ta si APre",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "You always make me feel included.",
+      "italian": "Mi fai sentire sempre inclusa, davvero.",
+      "transliteration": "mi fAI sentire SEMpre inCLuSA, davVERo",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I can count on you, no drama.",
+      "italian": "Su di te posso contare, niente drammi.",
+      "transliteration": "su di TE posso CONtare, NienTE DRammi",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "When I mess up, you stay kind.",
+      "italian": "Se sbaglio, resti gentile con me.",
+      "transliteration": "se sbAGlio, reSTI genTIle con ME",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "We talk, and I unclench.",
+      "italian": "Parliamo e mi si scioglie la tensione.",
+      "transliteration": "parLIAmo e mi si SCIOglie la tenSIOne",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Your honesty feels like home to me.",
+      "italian": "La tua sincerità mi fa sentire a casa.",
+      "transliteration": "la TUa sinCErità mi fa SENtire a caSA",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "You remember what matters to me.",
+      "italian": "Ricordi sempre ciò che per me conta.",
+      "transliteration": "RICorDI SEMpre CIÒ che per me CONta",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Let s share the good news too.",
+      "italian": "Condividiamo anche le belle notizie.",
+      "transliteration": "conDIViDIamo anCHE le BELle notIZIE",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Can I get the bill, please?",
+      "italian": "Posso avere il conto, per favore?",
+      "transliteration": "POSSO avere il CON-to, per FAvoRE?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Is there a lunch set today?",
+      "italian": "Oggi avete un menu fisso a pranzo?",
+      "transliteration": "OGgi aVE-te un MEN-u fis-SO a PRAN-zo?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Could we get bread and olives?",
+      "italian": "Ci portate del pane e delle olive?",
+      "transliteration": "ci porTA-te del PA-ne e del-le O-li-ve?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Is there a daily special dessert?",
+      "italian": "Avete un dolce speciale di oggi?",
+      "transliteration": "aVETE un dol-ce SPE-cia-le DI og-gi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "What comes with the pasta?",
+      "italian": "Con la pasta cosa ci viene?",
+      "transliteration": "con la PA-sta coSA ci vie-NE?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Do you have sparkling water?",
+      "italian": "Avete acqua frizzante?",
+      "transliteration": "aVETE acAqua friz-ZAN-te?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Can I see the daily fish options?",
+      "italian": "Mi mostra i piatti di pesce di oggi, per favore?",
+      "transliteration": "mi MO-stra i PIAT-ti di PE-sce DI og-gi, per FAvoRE?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Thanks for taking my call",
+      "italian": "Grazie per aver risposto alla mia chiamata.",
+      "transliteration": "GRA-tsie per av-er ri-SPOS-to al-MIA chiam-a-ta",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I’m grateful you backed me up",
+      "italian": "Ti ringrazio per avermi sostenuto quando ne avevo bisogno.",
+      "transliteration": "TI rin-GRA-zio per av-er-mi sos-te-nu-to quan-do ne av-e-vo bi-so-GNO",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Thank you for making it easy",
+      "italian": "Grazie per aver reso tutto più semplice.",
+      "transliteration": "GRA-tsie per av-er re-so TUT-to più sem-PLIe-che",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I appreciate your straight answers",
+      "italian": "Apprezzo la tua sincerità, mi aiuta davvero.",
+      "transliteration": "ap-PREZ-zo la TUA sin-če-RA-ta, mi AI-u-ta DAV-ve-ro",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Thanks for the reminder, seriously",
+      "italian": "Grazie per il promemoria, davvero me ne hai salvato il cervello.",
+      "transliteration": "GRA-tsie per il pro-me-MO-ri-a, DAV-ve-ro me ne hai SAL-va-to il cer-VEL-lo",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I can breathe again, thank you",
+      "italian": "Mi hai rimesso il fiato, grazie.",
+      "transliteration": "mi-ai ri-MES-so il FI-a-to, GRA-tsie",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Thank you for being so supportive",
+      "italian": "Grazie per la tua presenza, mi dà forza.",
+      "transliteration": "GRA-tsie per la TUA pre-SEN-za, mi dà FOR-za",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I’m choosing kindness, not punishment",
+      "italian": "Sceglierò la gentilezza, non la punizione",
+      "transliteration": "sceglierò la gen-ti-LEZ-za, non la pu-ni-ZIO-ne",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "We can talk like adults now",
+      "italian": "Possiamo parlarci da adulti, adesso",
+      "transliteration": "pos-SI-a-mo par-LAR-ci da ADul-ti, A-desso",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Come back, I’m open to you",
+      "italian": "Torna, sono pronto ad ascoltarti",
+      "transliteration": "TOR-na, so-NO PRON-to ad as-col-TAR-ti",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I release the blame from both of us",
+      "italian": "Tolgo la colpa da entrambe le parti",
+      "transliteration": "tol-go la col-Pa da en-TRAM-be le par-ti",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Your apology helps me let go",
+      "italian": "La tua scusa mi aiuta a lasciar perdere",
+      "transliteration": "la tu-a SCU-sa mi ai-u-ta a laS-CAR per-DE-re",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Let’s make peace tonight, not later",
+      "italian": "Facciamo pace stasera, non più tardi",
+      "transliteration": "fACC-ia-mo pa-ce sta-SE-ra, non più TAR-di",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I won’t use this against you",
+      "italian": "Non userò questo contro di te",
+      "transliteration": "non u-SE-rò que-STO con-TRO di TE",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Please, have your say first.",
+      "italian": "Per favore, dimmi prima tu.",
+      "transliteration": "Per faVOre, dimmi PRIma tu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "That’s sweet, you really helped me.",
+      "italian": "È davvero gentile, mi hai aiutato tanto.",
+      "transliteration": "È daVERo GENtile, mi hai aiuTAto TANto.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Thanks, I feel less stressed now.",
+      "italian": "Grazie, ora mi sento molto più tranquillo.",
+      "transliteration": "GRAzie, oRa mi senTo MOLto più tranQUILlo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Go ahead, I’ll follow your lead.",
+      "italian": "Vai tu, io ti seguo.",
+      "transliteration": "VAi tu, io ti SEguo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Would you mind if I sit here?",
+      "italian": "Ti dispiace se mi siedo qui?",
+      "transliteration": "ti diSPIace se mi SIEdo qui?",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "You’re so patient with me, thank you.",
+      "italian": "Sei così paziente con me, grazie.",
+      "transliteration": "sei coSÌ paZIENte con me, GRAzie.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Let me take care of that, please.",
+      "italian": "Ci penso io, per favore.",
+      "transliteration": "ci PENso io, per faVOre.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Clarify why you say yes",
+      "italian": "Chiarisci il motivo per cui dici sì",
+      "transliteration": "ChiARisci il MÖtivo per cui dici SÌ",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Build a day around your mission",
+      "italian": "Costruisci la giornata attorno alla tua missione",
+      "transliteration": "CoSTRUis ci la gioRNATa aTTORno alla TUa misSIone",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Choose one thing that matters today",
+      "italian": "Scegli una cosa che conta davvero oggi",
+      "transliteration": "SCEgli una CÒsa che CONta DAVvero OGgi",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Let your purpose set boundaries",
+      "italian": "Lascia che il tuo scopo crei dei confini",
+      "transliteration": "LasSIA che il tuo SCOpo crei dei CONfi ni",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Turn intentions into one real commitment",
+      "italian": "Trasforma le intenzioni in un impegno concreto",
+      "transliteration": "TrasFÖrma le inTENZioni in un impeGNO conCRÈto",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Ask what serves your future self",
+      "italian": "Chiediti cosa serve al tuo futuro",
+      "transliteration": "CHieDI ti CÒsa SERve al tuo FUtuRO",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Protect your energy, protect your aim",
+      "italian": "Proteggi la tua energia, proteggi il tuo obiettivo",
+      "transliteration": "proTEGGI la tua enERgia, proTEGGI il tuo oBIEt ti vo",
+      "category": "Purpose",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Hope is my compass, not my guarantee.",
+      "italian": "La speranza è la mia bussola, non una garanzia.",
+      "transliteration": "la SPER-a nza è la mia BU-sso-la, non u-na ga-RAN-zi-a",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I lean on hope when it wobbles.",
+      "italian": "Mi appoggio alla speranza anche quando vacilla.",
+      "transliteration": "mi ap-Pog-gi-o al-la sper-AN-za an-che quan-do va-CIL-la",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Even today, I can choose hope.",
+      "italian": "Anche oggi posso scegliere la speranza.",
+      "transliteration": "AN-che OG-gi pos-so sce-LI-e-re la sper-AN-za",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I let hope light the next step.",
+      "italian": "Lascio che la speranza illumini il prossimo passo.",
+      "transliteration": "la-sci-o che la sper-AN-za il-LU-mi-ni il pros-SI-mo pas-so",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "My heart keeps making room for hope.",
+      "italian": "Il mio cuore continua a far spazio alla speranza.",
+      "transliteration": "il mio KUO-re con-TI-nua a far SPa-zio al-la sper-AN-za",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "Hope helps me speak kindly to myself.",
+      "italian": "La speranza mi aiuta a parlare con gentilezza a me stesso.",
+      "transliteration": "la sper-AN-za mi ai-U-ta a par-la-re con gen-ti-LEZ-za a me STES-so",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
+    },
+    {
+      "english": "I trust small progress, and hope grows.",
+      "italian": "Fidandomi dei piccoli passi, la speranza cresce.",
+      "transliteration": "fi-DAN-do-mi dei PIC-coli pas-si, la sper-AN-za cre-sce",
+      "category": "Hope",
+      "generated_at": "2026-12-04T19:14:11.391878"
     }
   ],
-  "last_updated": "2026-12-03T12:42:55.972232"
+  "last_updated": "2026-12-04T19:14:11.391878"
 }
