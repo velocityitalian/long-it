@@ -28127,7 +28127,399 @@
       "transliteration": "A DOrO i COLoRI a TEma, che BELlo!",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-06T18:47:20.785376"
+    },
+    {
+      "english": "Stay calm, even if it takes",
+      "italian": "Resta calmo, anche se serve più tempo.",
+      "transliteration": "RE-sta cal-mo, an-che se SER-ve più TEM-po.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "No panic, let it come naturally",
+      "italian": "Niente panico, lascia che venga da sé.",
+      "transliteration": "Nien-te pa-NI-co, la-scia che VEN-ga da SE.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "You can pause, then choose again",
+      "italian": "Puoi fermarti un attimo, poi riparti da capo.",
+      "transliteration": "PUOI fer-MAR-ti un at-TÌ-mo, poi ri-PAR-ti da CA-po.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Keep breathing, you’re not behind",
+      "italian": "Continua a respirare, non sei in ritardo.",
+      "transliteration": "CON-ti-nua a re-spi-ra-re, non SEI in ri-TAR-do.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Give it a try later, okay?",
+      "italian": "Proviamoci più tardi, va bene.",
+      "transliteration": "pro-VI-a-mo-ci più TAR-di, va BE-ne.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Let the timing do its job",
+      "italian": "Lascia che il tempismo faccia il suo lavoro.",
+      "transliteration": "la-SCIA che il TEM-po-smo fac-CIA il suo LA-vo-ro.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Slow is fine, steady works best",
+      "italian": "Andare piano va benissimo, l’importante è essere costanti.",
+      "transliteration": "an-da-re PI-a-no va be-NIS-si-mo, l’im-POR-tan-te è es-SE-re co-STAN-ti.",
+      "category": "Patience",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Feel the moment, without rushing",
+      "italian": "Senti il momento, senza correre",
+      "transliteration": "Senti il MO-mento, sen-za COR-re-re",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Notice your breath, then smile",
+      "italian": "Accorgiti del respiro, poi sorridi",
+      "transliteration": "Ac-cor-gì-ti del re-SPI-ro, poi sor-RÌ-di",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Bring attention to your hands",
+      "italian": "Porta l’attenzione alle tue mani",
+      "transliteration": "Por-ta l’at-TEN-zio-ne al-le tu-e ma-NI",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Name the sensation, not the story",
+      "italian": "Dai un nome alla sensazione, non alla storia",
+      "transliteration": "Dà-i un NO-me al-la sen-sa-zió-ne, non al-la STÒ-ri-a",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "What do I need, quietly?",
+      "italian": "Di cosa ho bisogno, davvero?",
+      "transliteration": "Di co-sa ho bi-SO-gno, DAV-ve-ro?",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Soften your gaze, let it rest",
+      "italian": "Ammorbidisci lo sguardo, lascialo riposare",
+      "transliteration": "Am-moRÌ-di-sci lo SGUAR-do, la-scia-lo ri-po-SA-re",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Check your posture, shoulders included",
+      "italian": "Controlla la postura, anche le spalle",
+      "transliteration": "Con-TROL-la la po-STU-ra, an-che le SPAL-le",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Is this covered by my insurance?",
+      "italian": "È coperto dalla mia assicurazione?",
+      "transliteration": "Ee COPPerto dalla mia assicURazione?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I need an appointment today, please.",
+      "italian": "Avrei bisogno di un appuntamento oggi, per favore.",
+      "transliteration": "Avrei BIsoGno di un appunTAmento OGGI, per faVORe.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Do I need to see a doctor first?",
+      "italian": "Devo prima vedere un medico?",
+      "transliteration": "DeVO PRIma veDEre un MEdi co?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Where can I get a prescription here?",
+      "italian": "Dove posso ottenere una prescrizione qui?",
+      "transliteration": "Dove posSO otTEne re una presCRIZione qui?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I have allergies, what should I avoid?",
+      "italian": "Ho allergie, cosa devo evitare?",
+      "transliteration": "Ho alLERgie, COsa devo eVITare?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Is there a cheaper alternative?",
+      "italian": "C’è un’alternativa più economica?",
+      "transliteration": "C’e unalTERnativa Piu ekoNOmi ca?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Can you explain how to use the inhaler?",
+      "italian": "Mi spiega come usare l’inalatore?",
+      "transliteration": "Mi SPEga come uSARe l’inaLaTORe?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I need a new access badge",
+      "italian": "Ho bisogno di un nuovo badge di accesso.",
+      "transliteration": "o i BBI-so-gnO di un NUo-vo BADge di ac-CES-so.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Can I speak to HR, please?",
+      "italian": "Posso parlare con le Risorse Umane, per favore?",
+      "transliteration": "POS-so par-la-re con le RI-sor-se u MA-ne, per fa-vo-re?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Where is the visitor log kept?",
+      "italian": "Dov'è tenuto il registro dei visitatori?",
+      "transliteration": "do-VE te-nU-to il re-GI-stro dei vi-si-ta-to-ri?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I have a question about my timesheet",
+      "italian": "Ho una domanda sul mio timesheet.",
+      "transliteration": "o u-na DO-man-da sul mi-o TIME-shet.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I submitted it, but not yet approved",
+      "italian": "L'ho inviato, ma non è ancora approvato.",
+      "transliteration": "l-o in-VIA-to, ma non e an-COR-a ap-PRO-va-to.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Can you confirm this meeting time?",
+      "italian": "Puoi confermare l'orario di questa riunione?",
+      "transliteration": "PUO-i con-fer-MA-re lOR-a-ri-o di QUE-sta riu-nio-ne?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Who should I email about this?",
+      "italian": "A chi devo scrivere per questo?",
+      "transliteration": "a chi deVO scri-VI-re per QUE-sto?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Joy is in making someone smile.",
+      "italian": "La gioia è nel far sorridere qualcuno.",
+      "transliteration": "LA gioia è nel far sorRIDere QUALcuno.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I feel joy when I say no.",
+      "italian": "Provo gioia quando dico di no.",
+      "transliteration": "PROvo gioia quanDO dico di NO.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Joy arrives when I slow down traffic.",
+      "italian": "La gioia arriva quando rallento e respiro.",
+      "transliteration": "La gioia arRIva quanDO ralLENto e reSPIro.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Joy sparks during my morning shower.",
+      "italian": "La gioia mi prende sotto la doccia al mattino.",
+      "transliteration": "La gioia mi PRENde sotTO la DOccia al matTIno.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I laugh, and joy wakes up.",
+      "italian": "Rido, e la gioia si sveglia.",
+      "transliteration": "RIdo, e la gioia si sveGLIA.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Joy grows when I declutter one drawer.",
+      "italian": "La gioia cresce quando sistemo un cassetto.",
+      "transliteration": "La gioia creSCE quanDO siSTEMo un CASsetto.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Joy is my soundtrack on the walk.",
+      "italian": "La gioia è la mia colonna sonora mentre cammino.",
+      "transliteration": "La gioia è la mia coLONna soNORA menTRE camMIno.",
+      "category": "Joy",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Tell me the meaning behind the ritual.",
+      "italian": "Dimmi il significato dietro questo rito, per favore.",
+      "transliteration": "Dim-mi il siG-ni-fi-ca-to die-tro que-sto RI-to, per FAvo-re.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I love how traditions bring neighbors close.",
+      "italian": "Mi piace come queste tradizioni avvicinano i vicini.",
+      "transliteration": "Mi pia-ce co-me que-ste tra-di-zio-ni av-VI-ci-na-no i vi-CI-ni.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "What do families do first each year?",
+      "italian": "Cosa fanno le famiglie per prime ogni anno?",
+      "transliteration": "Co-sa FAN-no le FA-mi-glie per PRIME oG-ni AN-no?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Can I learn the steps with you?",
+      "italian": "Posso imparare i passaggi con te, passo dopo passo?",
+      "transliteration": "Pos-so im-paRA-re i passag-gi con TE, PAS-so do-po PAS-so?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Where do you light the candles?",
+      "italian": "Dove si accendono le candele qui?",
+      "transliteration": "Dove si ac-CEN-do-no le CAN-de-le qui?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I brought a small treat, thank you!",
+      "italian": "Ho portato un piccolo dolcetto, grazie!",
+      "transliteration": "Ho por-TATO un pic-co-lo dol-CET-to, GRA-zie!",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "After the meal, what comes next?",
+      "italian": "Dopo il pranzo o la cena, cosa succede di solito?",
+      "transliteration": "Dop-po il praN-zo o la CE-na, co-sa suc-CE-de di so-LI-to?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Do you have single rooms available?",
+      "italian": "Avete camere singole disponibili?",
+      "transliteration": "Avete CAMere SINgole DISPONibili?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Is there a room with a desk?",
+      "italian": "C'è una stanza con la scrivania?",
+      "transliteration": "C'è uNA stanza con la scriVANia?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Can I get a late check-out?",
+      "italian": "Posso fare un late check-out?",
+      "transliteration": "POSso faRE un LATE CHECK-out?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "What time is breakfast on weekdays?",
+      "italian": "A che ora è la colazione nei giorni feriali?",
+      "transliteration": "A che oRA è la coaZIOne NEI giorNI feRialI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Do you offer gluten free breakfast?",
+      "italian": "Offrite colazione senza glutine?",
+      "transliteration": "OFfrite coaZIOne SENza GLUtiNE?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Is there a safe in the room?",
+      "italian": "C'è una cassaforte in camera?",
+      "transliteration": "C'è uNA casSAforTE IN caMErA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Can I pay by credit card here?",
+      "italian": "Posso pagare con carta di credito qui?",
+      "transliteration": "POSso paGARE con CARta di CREdiTO QUI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I fall for your honesty, always.",
+      "italian": "Mi innamoro sempre della tua onestà.",
+      "transliteration": "Mi innamoro SEMPRE della TUA one-STÀ.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Let’s not win, let’s understand.",
+      "italian": "Non vinciamo, capiamoci.",
+      "transliteration": "Non VINCIAMO, ca-piÀMoci.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Come here, I’ll listen fully.",
+      "italian": "Vieni qui, ti ascolto davvero.",
+      "transliteration": "VIe-ni QUI, ti aSCO Lto DA-ve-ro.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I trust you with my worries.",
+      "italian": "Ti affido le mie preoccupazioni.",
+      "transliteration": "Ti af-Fi-DO le mie pre-oc-cu-pa-ZIO-ni.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "When you’re distant, I reach out.",
+      "italian": "Se ti allontani, io mi avvicino.",
+      "transliteration": "Se ti al-lonTA-ni, io mi a-VI-ci-no.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "Hold me, and breathe with me.",
+      "italian": "Stringimi e respira con me.",
+      "transliteration": "Stringi-MI e res-PÍ-ra con ME.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
+    },
+    {
+      "english": "I want us to feel safe together.",
+      "italian": "Voglio sentirci al sicuro insieme.",
+      "transliteration": "VÒ-glio sen-TIR-ci al SI-cu-ro inSIe-me.",
+      "category": "Love",
+      "generated_at": "2026-12-07T23:54:07.431080"
     }
   ],
-  "last_updated": "2026-12-06T18:47:20.785376"
+  "last_updated": "2026-12-07T23:54:07.431080"
 }
