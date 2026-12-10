@@ -935,7 +935,39 @@
     {
       "category": "Daily Routine",
       "date": "2026-12-08"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-08T21:59:58.528031"
+  "last_updated": "2026-12-10T00:59:11.653305"
 }

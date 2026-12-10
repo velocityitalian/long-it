@@ -28911,7 +28911,399 @@
       "transliteration": "SCELgo l'outFIT, e PARto.",
       "category": "Daily Routine",
       "generated_at": "2026-12-08T21:59:58.503920"
+    },
+    {
+      "english": "I reset, then I re-center.",
+      "italian": "Mi resetto, poi mi rimetto al centro.",
+      "transliteration": "Mi RESETTO, poi mi rimetto al CENTRO.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "One breath, and I get steady.",
+      "italian": "Un respiro, e mi faccio più stabile.",
+      "transliteration": "Un reSPIro, e mi faccio più STA-bile.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I check my pace, not just my goals.",
+      "italian": "Controllo il ritmo, non solo gli obiettivi.",
+      "transliteration": "ConTROLlo il RITmo, non solo gli o-BIETtivi.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I take a break before I snap.",
+      "italian": "Faccio una pausa prima di scattare.",
+      "transliteration": "FARcio una PAUsa PRIMA di SCATtare.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I choose calm words, even quietly.",
+      "italian": "Scelgo parole calme, anche in silenzio.",
+      "transliteration": "SCEglo PArole CALme, ANche in SIlenzio.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I listen first, then I decide.",
+      "italian": "Ascolto prima, poi decido.",
+      "transliteration": "AsCOLto priMA, poi deCIdo.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "My body leads, my mind follows.",
+      "italian": "È il corpo che guida, la mente segue.",
+      "transliteration": "È il CORpo che GUIda, la MEnte seGUE.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’m afraid, so I act anyway",
+      "italian": "Ho paura, e agisco comunque",
+      "transliteration": "O PAU-ra, e AGi-sco coMUN-que",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’ll tell the truth, gently",
+      "italian": "Dirò la verità, con gentilezza",
+      "transliteration": "DIR-ò la veRIT-à, con jen-ti-LEZ-za",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I can’t control it, but I can try",
+      "italian": "Non posso controllarlo, ma posso provarci",
+      "transliteration": "Non pos-so con-TROL-la-rl-o, ma pos-so pro-VAR-ci",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I choose progress over comfort",
+      "italian": "Scelgo il progresso invece del comfort",
+      "transliteration": "SceLGO il pro-GRES-so in-ve-ce del comFORT",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’ll face it with steady breath",
+      "italian": "Lo affronterò con respiro costante",
+      "transliteration": "Lo af-FRON-te-rò con reSPI-ro co-STAN-te",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Even silence can be brave",
+      "italian": "Anche il silenzio può essere coraggioso",
+      "transliteration": "AN-che il si-LEN-zi-o può es-SE-re coRAG-gi-o-so",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’ll start small and keep going",
+      "italian": "Comincio piano e continuo",
+      "transliteration": "ComIN-cio PI-a-no e con-TI-nu-o",
+      "category": "Courage",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I agree, that’s the best option.",
+      "italian": "D'accordo, è la scelta migliore.",
+      "transliteration": "daK KOR-do, è la SCEL-ta MIG-LIO-re.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Honestly, I can’t disagree with you.",
+      "italian": "Onestamente, non posso che essere d'accordo con te.",
+      "transliteration": "o-neSTAN-te-men-te, non pos-so CHE es-SE-re dAK KOR-do con TE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’m with you, let’s go ahead.",
+      "italian": "Sono con te, andiamo avanti.",
+      "transliteration": "so-NO con TE, an-DYA-mo a VAN-ti.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Yes, but only in part.",
+      "italian": "Sì, ma solo in parte.",
+      "transliteration": "Sì, ma SO-lo in PAR-te.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I see your point, still not sure.",
+      "italian": "Capisco il tuo punto, però non sono sicuro.",
+      "transliteration": "ka-PÌs-co il TU-o PUN-to, PÈ-ro non so-no SI-cu-ro.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’m not convinced, it feels off.",
+      "italian": "Non mi convince, mi sembra strano.",
+      "transliteration": "non mi con-VIN-ce, mi SEM-bra stra-NO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "That’s convincing, I might agree.",
+      "italian": "È convincente, forse hai ragione.",
+      "transliteration": "è con-VIN-cen-te, FOR-se hai ra-GIO-ne.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’ll call you after lunch.",
+      "italian": "Ti chiamo dopo pranzo.",
+      "transliteration": "tee KYAH-moh DOH-poh PRAHN-dzoh.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Can you text me a quick yes?",
+      "italian": "Puoi mandarmi un sì veloce via messaggio?",
+      "transliteration": "POO-oh MAHN-dar-mee oon see VEH-loh-chay VEE-ah MEHS-sahg-gee-oh.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Sorry, I’m late, traffic again.",
+      "italian": "Scusa, sono in ritardo, di nuovo traffico.",
+      "transliteration": "SKOOH-sah, SOH-noh een ree-TAR-doh, dee NOO-oh-trah-fee-koh.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Where should I meet you?",
+      "italian": "Dove ci vediamo?",
+      "transliteration": "DOH-vay chee veh-DEE-ah-moh?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "What’s your new phone number?",
+      "italian": "Qual è il tuo nuovo numero di telefono?",
+      "transliteration": "KWAH-lee ell TOH-oh NOO-oh VOH-meh-roh dee teh-leh-foh-noh?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I sent a text, it may not arrive.",
+      "italian": "Ho appena inviato un messaggio, potrebbe non arrivare.",
+      "transliteration": "oh ah-peh-nah een-VEE-ah-toh oon MEHS-sahg-gee-oh, POT-reh-bbeh noh ah-RREE-vah-ray.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Are you free for a quick call?",
+      "italian": "Hai tempo per una chiamata veloce?",
+      "transliteration": "ighahy TEM-poh pehr OO-nah kyee-ah-MAH-tah VEH-loh-chay?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Can we finalize the itinerary now?",
+      "italian": "Possiamo finalizzare l’itinerario adesso?",
+      "transliteration": "Possiamo finalizzare l'itineràrio ADESSO?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Let’s plan our route by walk.",
+      "italian": "Facciamo un percorso a piedi, così è più semplice.",
+      "transliteration": "FAc-ciamo un percorso a PIEDI, così è più semPLICE.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I want a reservation for two.",
+      "italian": "Vorrei una prenotazione per due persone.",
+      "transliteration": "Vorrei una preNOTAzione per DUE perSOne.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "What should we do first, dinner?",
+      "italian": "Con quale cosa partiamo, cena o aperitivo?",
+      "transliteration": "Con quale cosa parTIamo, CEna o aPERitvo?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Let’s set a meetup for the museum.",
+      "italian": "Ci vediamo davanti al museo, così non perdiamo tempo.",
+      "transliteration": "Ci veDIamo daVANti al MUseo, così non perDIamo TEMpo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Do we need to rent a car?",
+      "italian": "Secondo te, serve noleggiare un’auto?",
+      "transliteration": "SicONdo te, SERve noleggiaRE un'auto?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I’ll handle the tickets, you choose the time.",
+      "italian": "Io mi occupo dei biglietti, tu scegli l’orario.",
+      "transliteration": "Io mi ocCUppo dei BIGHietti, tu SCEgli l'ORario.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Where can I get change?",
+      "italian": "Dove posso cambiare i contanti?",
+      "transliteration": "Dove posso CAMBIARE i CONtanti?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I need a small loan.",
+      "italian": "Vorrei un piccolo prestito.",
+      "transliteration": "VorREI un piccolo PREstiTO.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "What’s my overdraft limit?",
+      "italian": "Qual è il mio fido di scoperto?",
+      "transliteration": "Qual è il mio FIdo di scopPERto?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "How do I add money?",
+      "italian": "Come posso ricaricare il conto?",
+      "transliteration": "CoME posso ricarICARe il CONto?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Can I set up alerts?",
+      "italian": "Posso attivare le notifiche per i movimenti?",
+      "transliteration": "POSso atTIVARe le NOTiFiche per i MOVimenti?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I paid, but it’s pending.",
+      "italian": "Ho pagato, ma risulta ancora in sospeso.",
+      "transliteration": "Ho PAgaTo, ma riSUlta anCORA in soSPÉso.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "How long does a transfer take?",
+      "italian": "In quanto tempo arriva un bonifico?",
+      "transliteration": "In quanTO temPO arRIva un boNIfiCO?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I finish what I start, kindly.",
+      "italian": "Completo quello che inizio, con gentilezza.",
+      "transliteration": "ComPLE-to QUEL-lo che INi-zio, con gen-TIL-ez-za.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "This is my reset day.",
+      "italian": "Oggi mi resetto, davvero.",
+      "transliteration": "OG-gi mi re-set-to, DA-ve-ro.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I tidy my mind with one task.",
+      "italian": "Metto ordine nella mente con un solo compito.",
+      "transliteration": "Met-to O-RDI-ne nel-la MEN-te con un SO-lo com-PÍ-to.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I speak slower, and mean it.",
+      "italian": "Parlo più piano, e lo dico sul serio.",
+      "transliteration": "Par-lo PIÙ pia-no, e lo DI-co sul SE-RIO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I choose gratitude before complaints.",
+      "italian": "Scelgo la gratitudine prima dei lamenti.",
+      "transliteration": "SceL-go la gra-ti-TU-di-ne PRIMA dei la-MEN-ti.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I do the next step, not the plan.",
+      "italian": "Faccio il passo dopo, non il piano.",
+      "transliteration": "FÓc-cio il PAS-so DO-po, non il PIA-no.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "I protect sleep like a priority.",
+      "italian": "Dò priorità al sonno, senza negoziare.",
+      "transliteration": "DÒ pri-o-RI-TÀ al SON-no, SEN-za ne-go-zia-re.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "What’s the fare to the city center?",
+      "italian": "Quanto costa fino al centro città?",
+      "transliteration": "KUAHNT-o KOS-ta FUN-doh al CHEN-troh che-EE-ta",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Is there a map for routes here?",
+      "italian": "C’è una mappa con le linee qui?",
+      "transliteration": "CHEh OO-nah MAP-pa KOHN leh LEE-nee kwee",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Can I bring a stroller on board?",
+      "italian": "Posso portare un passeggino a bordo?",
+      "transliteration": "POS-so POR-tah-reh oon pah-sseh-JEE-noh ah BOR-doh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Where can I catch the tram?",
+      "italian": "Dove posso prendere il tram?",
+      "transliteration": "DHOH-veh POS-soh prehn-DE-reh eel tram",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Does this ticket include transfers?",
+      "italian": "Questo biglietto vale anche per i cambi?",
+      "transliteration": "QUES-toh BIH-glie-ET-toh VAH-leh AHN-keh per ee CAM-biy",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Which stop is closest to City Hall?",
+      "italian": "Qual è la fermata più vicina al municipio?",
+      "transliteration": "KWAL eh lah fer-MAH-tah POYoo VEE-chee-nah al mee-oo-nee-CHEE-po",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
+    },
+    {
+      "english": "Is the bus accessible for step-free boarding?",
+      "italian": "Il bus è accessibile senza gradini?",
+      "transliteration": "eel BUS eh aks-ESS-ee-BEE-leh SEN-za GRAH-dee-nee",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T00:59:11.632264"
     }
   ],
-  "last_updated": "2026-12-08T21:59:58.503920"
+  "last_updated": "2026-12-10T00:59:11.632264"
 }
