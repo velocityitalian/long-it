@@ -30087,7 +30087,399 @@
       "transliteration": "OGgi ALleno l'equiliBRIO, non SOlo la FORza.",
       "category": "Sports & Fitness",
       "generated_at": "2026-12-12T03:29:14.251945"
+    },
+    {
+      "english": "Stay with the task, even tired.",
+      "italian": "Resta sul compito, anche se sei stanco.",
+      "transliteration": "Resta sul COMPITO, an-che se sei stan-co",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I can be consistent, not perfect.",
+      "italian": "Posso essere costante, non perfetto.",
+      "transliteration": "Pos-so es-se-re co-STAN-te, non per-FET-to",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I restart fast, no shame spiral.",
+      "italian": "Riparto subito, senza spirali di vergogna.",
+      "transliteration": "Ri-par-to SU-bi-to, sen-za spiRA-li di ver-goGNA",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Today I finish what I started.",
+      "italian": "Oggi finisco quello che ho iniziato.",
+      "transliteration": "OG-gi fiNIS-co quel-lo che ho inI-ZI-a-to",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "One tough conversation, then I breathe.",
+      "italian": "Una conversazione difficile, poi respiro.",
+      "transliteration": "U-na con-ver-sa-ZIO-ne dif-fi-CI-le, poi reSPI-ro",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I practice until it feels familiar.",
+      "italian": "Continuo a esercitarmi finché diventa familiare.",
+      "transliteration": "Con-TI-nu-o a e-ser-CI-tar-mi fin-ché di-ven-ta fa-mi-LIA-re",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "When stuck, I change one small thing.",
+      "italian": "Quando mi blocco, cambio una cosa piccola.",
+      "transliteration": "Quan-do mi BLOC-co, cam-bio u-na co-sa PIC-cola",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I’m allowed to trust myself now",
+      "italian": "Sono autorizzato a fidarmi di me, adesso.",
+      "transliteration": "Sono autorizzato a FIDARmi di ME, ADESSO.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "My calm is a real guide",
+      "italian": "La mia calma è una guida vera.",
+      "transliteration": "La mia CALma è una GUIDA vera.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I can take the next step",
+      "italian": "Posso fare il passo successivo.",
+      "transliteration": "POSso faRE il PASSO succesSIVO.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Even if I doubt, I move",
+      "italian": "Anche se dubito, vado avanti.",
+      "transliteration": "ANche se DUbito, vaDO AVANTI.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I trust my effort, not just outcomes",
+      "italian": "Mi fido del mio impegno, non solo dei risultati.",
+      "transliteration": "Mi fiDO del mio IMPEGno, non SOlo dei RISULTati.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I say yes with clear reasons",
+      "italian": "Dico sì, con motivi chiari.",
+      "transliteration": "DIco SI, con MOTIvi CHIAri.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I can pause before I decide",
+      "italian": "Posso fermarmi un attimo, prima di decidere.",
+      "transliteration": "POSso ferMARmi un ATtiMo, PRIMA di deCIdere.",
+      "category": "Confidence",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Hi, I’m meeting new people today.",
+      "italian": "Ciao, oggi sto conoscendo nuove persone.",
+      "transliteration": "CHAO, oggi sto CONOSCENDO nuove PERsonE.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Do you want to practice Italian together?",
+      "italian": "Vuoi provare a parlare italiano insieme?",
+      "transliteration": "VOI provare a PARLare itaLIANO inSIEME?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Let’s start with where you’re from.",
+      "italian": "Iniziamo da dove vieni.",
+      "transliteration": "iNIaziamo da doVE VIENI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I’m new to this, be easy with me.",
+      "italian": "Sono nuovo",
+      "transliteration": "SOno NUOVO-a qui, vai PIANO con me.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "It’s a pleasure meeting you, really.",
+      "italian": "È un piacere conoscerti, davvero.",
+      "transliteration": "è un PIACERE CONOScerti, DAVvero.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "How’s your day going, in a nutshell?",
+      "italian": "Come va la tua giornata, in breve?",
+      "transliteration": "come VA la TUA giornata, in BREVE?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I’m happy we crossed paths today.",
+      "italian": "Sono felice che ci siamo incontrati oggi.",
+      "transliteration": "soNO feLIce che ci siaMO INcontrati OGGI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I want to see you without rushing.",
+      "italian": "Voglio vederti senza avere fretta,",
+      "transliteration": "VOGLIO vederTi SENZA avere FRETTA,",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Can we talk for real, not small talk?",
+      "italian": "Possiamo parlare davvero, non solo per educazione?",
+      "transliteration": "Possiamo PARLARE DAVVERO, NON solo per eduCAzione?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I feel safe being myself with you.",
+      "italian": "Con te posso essere me stesso, mi sento al sicuro.",
+      "transliteration": "Con TE posso esSERE me stESso, mi SENto al SIcuRO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I’d like to kiss you, when it feels right.",
+      "italian": "Vorrei baciarti, quando si sente giusto.",
+      "transliteration": "VorREi baCiARti, quanDO si SENTE GIUSto.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "What was the best part of your day?",
+      "italian": "Com’è andata oggi, qual è stata la parte migliore?",
+      "transliteration": "Com’è anDAta Oggi, qual è STATA la PARte miGLIOre?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Meet me for coffee, just us.",
+      "italian": "Incontriamoci per un caffè, solo noi due.",
+      "transliteration": "InconTRIAmoci per un CAFfè, SOLO noi DUE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I’m tempted to cancel work for you.",
+      "italian": "Mi viene voglia di saltare il lavoro per te, davvero.",
+      "transliteration": "Mi VIENE voGLIA di SALtare il LAvoRO per TE, davVERO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Morning, clouds are hanging low.",
+      "italian": "Ciao, le nuvole sono basse stamattina.",
+      "transliteration": "Chao, le NUVOLE sono BASSE stamattina.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "The sun is weak, but warm enough.",
+      "italian": "Il sole è timido, ma scalda comunque.",
+      "transliteration": "Il SOLE è TIMIDO, ma SCALDA comunque.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Is the rain starting already?",
+      "italian": "Sta iniziando a piovere adesso?",
+      "transliteration": "Sta INIZIANDO a PIOVERE ADESSO?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "It smells like pine after the shower.",
+      "italian": "Sembra di sentire l’odore di pino dopo il rovescio.",
+      "transliteration": "SemBRa di SEnTIRE l’oDORE di PIno dopo il roVESCIO.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "My umbrella just saved me.",
+      "italian": "La mia ombrella mi ha proprio salvato.",
+      "transliteration": "La MIA omBRELla mi ha proPRIO SALVATO.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "This wind makes my jacket flutter.",
+      "italian": "Questo vento fa svolazzare la giacca.",
+      "transliteration": "QueSTO VENTO fa svoLAZzaRE la GIACCA.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Do you hear the sleet outside?",
+      "italian": "Senti la grandine che picchia fuori?",
+      "transliteration": "SENti la granDINE che PICCHia fuori?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I love your venue, it’s perfect.",
+      "italian": "Adoro il posto, è proprio perfetto per la festa.",
+      "transliteration": "AdoRO il POSto, è proPRIO perFETto per la FESTa.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Do you want me to RSVP again?",
+      "italian": "Vuoi che confermi l’invito di nuovo?",
+      "transliteration": "VUoi che conFERmi lINvi to di NUOvo?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Are kids coming too?",
+      "italian": "Ci saranno anche i bambini?",
+      "transliteration": "Ci saRANno ANche i bamBINI?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Can I bring a quick snack?",
+      "italian": "Posso portare uno spuntino veloce?",
+      "transliteration": "POSso porTARE uno SPunTINO VEloce?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Do you have vegetarian options?",
+      "italian": "Avete opzioni vegetariane stasera?",
+      "transliteration": "AvaTE opZIoni vegeTAri ane staSera?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I brought candles, should we light them?",
+      "italian": "Ho portato delle candele, le accendiamo?",
+      "transliteration": "Ho porTATO delLE CANdele, le ACCENd iamo?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Who’s MC for the night?",
+      "italian": "Chi fa da presentatore stasera?",
+      "transliteration": "CHI fa da prezen taTO re staSera?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Small wins, big momentum for me.",
+      "italian": "Piccole vittorie, grande slancio per me.",
+      "transliteration": "PIC-cole vit-TOR-ie, GRAN-de slan-cio per ME.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Today I’ll act before I overthink.",
+      "italian": "Oggi agisco prima di overthinkare.",
+      "transliteration": "OG-gi A-GI-sco PRI-ma di o-ver-think-A-re.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I track what works, then repeat.",
+      "italian": "Registro cosa funziona, poi lo ripeto.",
+      "transliteration": "Re-GI-stro CO-sa fun-ZIO-na, poi lo ri-PÉ-to.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I ask, I learn, then I adjust.",
+      "italian": "Chiedo, imparo, poi aggiusto.",
+      "transliteration": "CHIE-do, im-Pa-ro, poi ag-GIUS-to.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Success feels quiet, steady, and real.",
+      "italian": "Il successo è quieto, costante, e vero.",
+      "transliteration": "il suc-CES-so è QUI-e-to, co-STAN-te, e VE-ro.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I pick progress over perfect timing.",
+      "italian": "Scelgo il progresso, non il tempismo perfetto.",
+      "transliteration": "SCIE-glo il pro-GRÈ-so, NON il TEM-po-SMO per-FÉT-to.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I protect my calendar like my goals.",
+      "italian": "Difendo il mio calendario come i miei obiettivi.",
+      "transliteration": "Di-FÉn-do il mIo caLEN-da-rio come i miei o-bIÉt-ti-vi.",
+      "category": "Success",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I found the lost keys, look.",
+      "italian": "Ho trovato le chiavi smarrite, guarda.",
+      "transliteration": "OH trovato le KHI-a-vi smaRRITE, GUAR-da.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Can you help me fold laundry now?",
+      "italian": "Puoi aiutarmi a piegare la biancheria, adesso?",
+      "transliteration": "POI aiutAR-mi a pieGARE la bianche-RIA, aDESS-o?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Take a breath, then we’ll talk.",
+      "italian": "Fai un respiro, poi parliamo.",
+      "transliteration": "FAI un reSPI-ro, poi parLI-a-mo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "I’ll start dinner, you watch the kids.",
+      "italian": "Inizio io la cena, tu tieni d’occhio i bambini.",
+      "transliteration": "IN-i-zio io la CEN-a, tu TI-e-ni d-OcCHIO i bambiNI.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Let’s check the fridge before shopping.",
+      "italian": "Facciamo un controllo del frigo prima di uscire a fare la spesa.",
+      "transliteration": "FAC-ci-a-mo un CON-trollo del FRi-go pri-ma di uSCIRE a faRE la SPE-sa.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Can we make lunch together today?",
+      "italian": "Prepariamo insieme il pranzo oggi, va bene?",
+      "transliteration": "prePA-ri-a-mo inSI-e-me il PRAN-zo OG-gi, va BENE?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
+    },
+    {
+      "english": "Where’s your favorite blanket tonight?",
+      "italian": "Dov’è la tua coperta preferita stasera?",
+      "transliteration": "doVÈ la TU-a CO-per-ta preFE-ri-ta stase-ra?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-13T02:06:02.654763"
     }
   ],
-  "last_updated": "2026-12-12T03:29:14.251945"
+  "last_updated": "2026-12-13T02:06:02.654763"
 }
