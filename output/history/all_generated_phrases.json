@@ -31655,7 +31655,399 @@
       "transliteration": "alLENto la PREsa sugli EsiTi.",
       "category": "Balance",
       "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I pause, then choose the kinder response.",
+      "italian": "Mi fermo, poi scelgo una risposta più gentile.",
+      "transliteration": "Mi FER-mo, poi SCE-glie una RI-spo-sta più GEN-ti-le.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I ask, what’s the real problem here?",
+      "italian": "Chiedo, qual è il vero problema qui?",
+      "transliteration": "CHIE-do, qual è il VE-ro pro-BLE-ma QUI?",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I practice saying thank you first.",
+      "italian": "Pratico a dire grazie, prima di tutto.",
+      "transliteration": "PRA-ti-co a DI-re GRA-zie, pri-ma di TUT-to.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I turn one habit into a daily anchor.",
+      "italian": "Trasformo una abitudine in un’ancora quotidiana.",
+      "transliteration": "Tra-SFOR-mo u-na a-BI-tu-di-ne in un-an-CÓ-ra quo-ti-di-A-na.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I close tabs, open focus.",
+      "italian": "Chiudo le schede, apro il focus.",
+      "transliteration": "CHIU-do le SCHE-de, a-pro il FÓ-cus.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I spend ten minutes starting, not perfecting.",
+      "italian": "Dedico dieci minuti per iniziare, non per perfezionare.",
+      "transliteration": "De-DI-co die-CI MI-nu-ti per i-NI-zia-re, non per per-fe-zio-na-RE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I keep my promises to myself.",
+      "italian": "Mantengo le mie promesse con me stesso.",
+      "transliteration": "Man-TÉN-go le mie pro-MES-se con me stÉS-so.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I can’t control fear, only choose.",
+      "italian": "Non posso controllare la paura, scelgo.",
+      "transliteration": "Non posso controllare la PAU-ra, SCEL-go.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’ll be honest, even if shaky.",
+      "italian": "Sarò onesto, anche se ho le gambe molli.",
+      "transliteration": "Sarò O-NES-to, AN-che se ho le GAM-be MOL-li.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "If I fail, I’ll try again.",
+      "italian": "Se fallisco, riprovo subito.",
+      "transliteration": "Se FAL-lì-sco, ri-PRO-vo SUB-bì-to.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Right now, I act before thinking.",
+      "italian": "Adesso agisco prima di pensare.",
+      "transliteration": "A-dès-so A-gì-sco pri-ma di PEN-sa-re.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I can handle this discomfort.",
+      "italian": "Posso reggere questo disagio.",
+      "transliteration": "Pos-so REG-ge-re que-sto dis-a-GIO.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’ll ask for help, no shame.",
+      "italian": "Chiedo aiuto, senza vergogna.",
+      "transliteration": "CHIE-do AIu-to, sen-za VER-go-gna.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I move, even with a knot inside.",
+      "italian": "Mi muovo, anche se ho un nodo nello stomaco.",
+      "transliteration": "Mi MUO-vo, AN-che se ho un NO-do nello STO-mA-co.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I catch inspiration between chores.",
+      "italian": "Caccio l’ispirazione tra una commissione e l’altra.",
+      "transliteration": "Cac-cio l’i spi ra zio-ne tra u-na com mis sion-e e l’al-tra.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "A good deadline wakes me up.",
+      "italian": "Una buona scadenza mi scuote subito.",
+      "transliteration": "U-na buo-na sca-den-za mi scu-o-te su-bi-to.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I reread one page, then continue.",
+      "italian": "Rileggo una pagina sola, poi riparto.",
+      "transliteration": "Ri-leg-go u-na pa gi-na so-la, poi ri par-to.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I ask, what if I change the tone?",
+      "italian": "Mi domando, e se cambiassi il tono?",
+      "transliteration": "Mi do-man-do, e se cam-bias-si il to-no?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "A tiny win builds momentum.",
+      "italian": "Un piccolo successo mi dà slancio.",
+      "transliteration": "Un pic-co-lo suc-ces-so mi dà slan-cio.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I step outside, even for two minutes.",
+      "italian": "Esco fuori, anche solo per due minuti.",
+      "transliteration": "E-sco fu-o-ri, an-che so-lo per due mi-nu-ti.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I write what I’m afraid to say.",
+      "italian": "Scrivo quello che ho paura di dire.",
+      "transliteration": "Scri-vo quel-lo che ho pau-ra di di-re.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Give yourself permission to be original.",
+      "italian": "Datti il permesso di essere originale.",
+      "transliteration": "Datti il PERmesso di esSEre oRIGina le.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Write badly on purpose, then iterate.",
+      "italian": "Scrivi male apposta, poi migliora.",
+      "transliteration": "ScriVi MAle APposta, poi miGLIOra.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Pair two unrelated things and connect them.",
+      "italian": "Unisci due cose lontane e fai il collegamento.",
+      "transliteration": "U NISci due coSE lonTAne e fai il colleGAm en to.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Change the format, keep the core.",
+      "italian": "Cambia il formato, ma tieni il nucleo.",
+      "transliteration": "CAMbia il FORmato, ma TIEni il NUcleo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Make a decision in 30 seconds.",
+      "italian": "Decidi in trenta secondi, senza pensarci troppo.",
+      "transliteration": "deCI di in TRENta seCONdi, SENza penSARci trop PO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Start with a question, not an answer.",
+      "italian": "Inizia con una domanda, non con una risposta.",
+      "transliteration": "InÌzia con una domANda, non con una riSPO sta.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Steal a vibe from yesterday’s playlist.",
+      "italian": "Rubami una vibrazione dalla playlist di ieri.",
+      "transliteration": "RUba mi una viBrazio NE dal la pLAYlist di IEri.",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’m done holding on to resentment.",
+      "italian": "Ho smesso di covare rancore.",
+      "transliteration": "Ho SMESso di COvaRe RANcore.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "We can repair this, step by step.",
+      "italian": "Possiamo aggiustare tutto, passo dopo passo.",
+      "transliteration": "PosSIaMO agGIuSTaRe TUTto, PASso DOpo PASso.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’m choosing forgiveness over pride today.",
+      "italian": "Oggi scelgo il perdono invece dell’orgoglio.",
+      "transliteration": "OGgi sceLGO il perDÓno inVECe dell ORgoglio.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Let’s clear the air, for real.",
+      "italian": "Facciamo chiarezza, davvero.",
+      "transliteration": "FÀcCiaMO chiaRÉzza, DAvvero.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’ll accept your apology with an open heart.",
+      "italian": "Accetto la tua scusa con il cuore aperto.",
+      "transliteration": "ACcÉtto la tuA scÚsa con il CUOre aPERto.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I won’t revisit this every time we talk.",
+      "italian": "Non lo riprenderò ogni volta che parliamo.",
+      "transliteration": "Non lo riPREnDErò oGNi VOLta che parLIaMO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I forgive you, and I keep moving.",
+      "italian": "Ti perdono, e vado avanti.",
+      "transliteration": "Ti perDÓno, e VÀdo aVANTI.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Can I get a seat by the window?",
+      "italian": "Posso avere un tavolo vicino alla finestra, per favore?",
+      "transliteration": "POSS-o aVE-re un taVO-lo vi-CI-no al-la FI-ne-stra, per FA-VO-re?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "What’s the chef’s signature dish?",
+      "italian": "Qual è il piatto preferito dello chef?",
+      "transliteration": "Qual è il PIA-tto pre-FE-ri-to del-lo CHEF?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Do you have any halal options?",
+      "italian": "Avete opzioni halal?",
+      "transliteration": "A-ve-te op-ZIO-ni HAL-al?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Is the seafood fresh today?",
+      "italian": "Il pesce è fresco oggi?",
+      "transliteration": "il PES-ce è FRE-sco O-ggi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Do you have any vegan choices?",
+      "italian": "Avete piatti vegani?",
+      "transliteration": "aVE-te PIAtti ve-GA-ni?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’d like pasta, but no cheese.",
+      "italian": "Vorrei la pasta, ma senza formaggio.",
+      "transliteration": "VOR-rei la PA-sta, ma sen-za for-MAG-gio.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Can I add extra vegetables?",
+      "italian": "Posso aggiungere verdure extra, per favore?",
+      "transliteration": "pos-SO ag-GIUN-ge-re VER-du-re E-s-tra, per FA-VO-re?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Thank you for always keeping it real.",
+      "italian": "Grazie per essere sempre sincero con me.",
+      "transliteration": "Grazie per essere sempre SIN-CERO con me.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I’m grateful you handled that so smoothly.",
+      "italian": "Ti ringrazio per aver gestito tutto così senza intoppi.",
+      "transliteration": "Ti RIN-GRAZIO per aVER ge-STI-TO tut-to coSÌ SEN-za IN-top-pi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Thanks for your steady encouragement today.",
+      "italian": "Grazie per il tuo incoraggiamento costante oggi.",
+      "transliteration": "Grazie per il tuo in-coRAG-GIA-MEN-to co-STAN-te OG-gi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I needed that, and you noticed.",
+      "italian": "Mi serviva proprio questo, e tu l’hai capito subito.",
+      "transliteration": "Mi SER-vi-va proPRIO que-STO, e tu l’HAI caPİ-to SUB-i-to.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Thank you for making time for us.",
+      "italian": "Grazie per aver trovato il tempo per noi.",
+      "transliteration": "Grazie per aVER TRO-va-to il TEM-po per NOI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "I appreciate the way you checked in.",
+      "italian": "Apprezzo davvero come sei passato a salutarmi.",
+      "transliteration": "ApPREZ-zo da-VE-ro co-me sei PAS-sa-to a saLU-tar-mi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "You helped me feel safe again.",
+      "italian": "Mi hai fatto sentire di nuovo al sicuro.",
+      "transliteration": "Mi hai FAT-to sen-TI-re di NUO-vo al SI-cu-ro.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Is there a cheaper brand here?",
+      "italian": "C'è un marchio più economico qui?",
+      "transliteration": "Che c'e un marchio piu ECONOMICO qui?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Can I see the whole set?",
+      "italian": "Posso vedere l'intero set, per favore?",
+      "transliteration": "Posso VEDERE l'intero set, per FAVORE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "How much does this cost now?",
+      "italian": "Quanto costa questo adesso?",
+      "transliteration": "QuanTO COSta questo ADesso?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "italian": "Ce l'avete disponibile in negozio?",
+      "transliteration": "Ce l'avete DISPONIBILE in negozio?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Do you offer student discounts?",
+      "italian": "Fate sconti per studenti?",
+      "transliteration": "FAte SCONti per STUDenti?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Can I pay in installments?",
+      "italian": "Posso pagare a rate, per favore?",
+      "transliteration": "Posso PAgaRE a RATE, per FAVORE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "Is there a price match for online?",
+      "italian": "Fate lo stesso prezzo di quello online?",
+      "transliteration": "FAte lo STESso PREZzo di quelLO ONline?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T19:58:58.512423"
     }
   ],
-  "last_updated": "2026-12-16T04:48:29.383269"
+  "last_updated": "2026-12-16T19:58:58.512423"
 }
