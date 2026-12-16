@@ -31263,7 +31263,399 @@
       "transliteration": "ho PAUra di non esSEre PRONto",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-15T07:45:53.383596"
+    },
+    {
+      "english": "I tie my shoes, then leave.",
+      "italian": "Allaccio le scarpe e via, subito.",
+      "transliteration": "ALLACCIO le SCARPE e VIA, SUbito.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I take a deep breath outside.",
+      "italian": "Faccio un respiro profondo fuori casa.",
+      "transliteration": "FACCIO un REspiro PROfondo FUORI caSa.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I check my email, just once.",
+      "italian": "Controllo le email, solo una volta.",
+      "transliteration": "CONtrollo le eMAIL, SOlo UNA VOLTA.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I grab a piece of toast.",
+      "italian": "Prendo una fetta di pane tostato.",
+      "transliteration": "PRE ndo una FETta di paNE TOstato.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I pour cereal into a bowl.",
+      "italian": "Verso i cereali nella ciotola, senza fretta.",
+      "transliteration": "VERso i ceREali nelLA CIOtoLA, SENza FRETTA.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I refill my water after breakfast.",
+      "italian": "Riempi o la bottiglia d’acqua dopo colazione.",
+      "transliteration": "RIEmPIA la botTIglia d’ACqua DOpo coLazioNE.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I step out, keys in hand.",
+      "italian": "Esco, con le chiavi in mano, tranquillo.",
+      "transliteration": "ESco, con le CHIavi in MAno, tranQUILlo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "How do I book online check-in?",
+      "italian": "Come faccio a fare il check-in online?",
+      "transliteration": "COME faсcio a fare il CHECK-in ONline?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "What documents do I need here?",
+      "italian": "Quali documenti mi servono qui?",
+      "transliteration": "QUALI documenti mi SERvono QUI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Where is the lost and found desk?",
+      "italian": "Dov'e il banco oggetti smarriti?",
+      "transliteration": "dOVe il BANco OGGIETti smARriti?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I need help with my boarding pass.",
+      "italian": "Ho bisogno di aiuto con la carta d'imbarco.",
+      "transliteration": "o bisogno di aiUTO con la CARTA dIMbarco.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Can I rebook my flight, please?",
+      "italian": "Posso riprenotare il mio volo, per favore?",
+      "transliteration": "POSso riPREnoTARE il MIo VOlo, per faVOre?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Where can I find the baggage claim?",
+      "italian": "Dov'e il ritiro bagagli?",
+      "transliteration": "dOVe il RItiro baGAGli?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "My flight number is on my ticket.",
+      "italian": "Il numero del mio volo c'e sul biglietto.",
+      "transliteration": "il NUmero del MIo VOlo c'e sul biGLIetTO.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I want to deposit cash quickly.",
+      "italian": "Voglio versare contanti in fretta.",
+      "transliteration": "VOGLIO ver-sare con-tan-ti in FRET-ta.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Is this ATM safe to use?",
+      "italian": "Questo sportello è sicuro da usare?",
+      "transliteration": "QUE-sto spor-TEL-lo è SI-cu-ro da u-SA-re?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Where can I get a PIN reset?",
+      "italian": "Dove posso resettare il PIN?",
+      "transliteration": "DÔ-ve pos-so re-SET-ta-re il PIN?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "What documents do I need for a card?",
+      "italian": "Che documenti servono per una carta?",
+      "transliteration": "CHE do-CU-men-ti SER-vo-no per u-na CART-a?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Can I pay with my bank account?",
+      "italian": "Posso pagare dal mio conto bancario?",
+      "transliteration": "POS-so pa-GA-re dal MI-O con-to ban-ca-RIO?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I want to send money to a bank.",
+      "italian": "Voglio fare un bonifico a una banca.",
+      "transliteration": "VOG-LIO fa-re un bo- NI-fi-co a U-na BAN-ca.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Do you support international transfers?",
+      "italian": "Fate bonifici internazionali?",
+      "transliteration": "FA-te bo- NI-fi-chi in-ter-na-ZIO-na-li?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Hi, it s Emma. Can you answer?",
+      "italian": "Ciao, sono Emma. Puoi rispondere?",
+      "transliteration": "Chao, soNO Emma. POi rispondere?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Sorry, I missed you again.",
+      "italian": "Scusa, ti ho mancato di nuovo.",
+      "transliteration": "ScuSA, ti ho manCa-to di Nuo-vo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I need to reach you urgently.",
+      "italian": "Devo sentirti subito, è urgente.",
+      "transliteration": "Devo SEN-tiR-ti SUBi-to, è urGEN-te.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Can we handle this by call?",
+      "italian": "Possiamo risolverla con una telefonata?",
+      "transliteration": "Pos-Sia-mo ris-ol-ver-la con u-na te-le-fO-na-ta?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I just tried calling, call me back.",
+      "italian": "Ho appena provato a chiamarti, richiamami.",
+      "transliteration": "Ho ap-pe-na pro-va-to a chiaMAR-ti, ri-chiaMa-mi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Are you available to talk now?",
+      "italian": "Sei libero per parlare adesso?",
+      "transliteration": "Sei LI-be-ro per par-la-re aDESS-o?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I sent a text, did you see it?",
+      "italian": "Ti ho mandato un messaggio, l hai visto?",
+      "transliteration": "Ti ho man-da-to un mes-sag-gio, l hai VIS-to?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Let’s plan the whole week.",
+      "italian": "Facciamo un piano per tutta la settimana.",
+      "transliteration": "FACCiamo un PIAn o per TUtta la setTIMana.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I’m thinking about a day trip.",
+      "italian": "Sto pensando a una gita fuori porta.",
+      "transliteration": "Sto PENsan do a u NA GIta fuo ri POR ta.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "We should choose the city neighborhoods.",
+      "italian": "Diamo priorità ai quartieri da visitare.",
+      "transliteration": "DIamo pri ORita ai QUar tieri da vi SIta re.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Let’s pick something low cost.",
+      "italian": "Scegliamo un piano più economico.",
+      "transliteration": "SCEg lIAmo un PIAn o più e co NOmi co.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I want to avoid long lines.",
+      "italian": "Vorrei evitare le code, se possibile.",
+      "transliteration": "VOrei eVIta re le KOE, se POSsi bile.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "What’s our plan B for parking?",
+      "italian": "Qual è il nostro piano alternativo per il parcheggio?",
+      "transliteration": "Qual è il NOStro PIAn o al terNA ti vo per il par cheGGIO.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Let’s schedule a quick coffee stop.",
+      "italian": "Mettiamo in programma una pausa caffè veloce.",
+      "transliteration": "METtia mo in pro GRAMma u NA pau sa CAFfè VEloce.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "How do I get to the airport faster?",
+      "italian": "Come posso andare in aeroporto più velocemente?",
+      "transliteration": "COME-posso AN-dare in ae-ro-por-to PIU ve-lo-CEMENT-e?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Does this bus have Wi-Fi onboard?",
+      "italian": "Questo bus ha il Wi-Fi a bordo?",
+      "transliteration": "QUE-sto bus ha il WI-FI a BOR-do?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Where can I charge my phone?",
+      "italian": "Dove posso ricaricare il telefono?",
+      "transliteration": "DO-ve pos-so RI-car-i-care il TE-le-fo-no?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Is there a night bus ticket available?",
+      "italian": "C’è un biglietto per il bus notturno?",
+      "transliteration": "CE un bi-gliet-to per il bus not-TUR-no?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Can I pay the driver with cash?",
+      "italian": "Posso pagare al conducente in contanti?",
+      "transliteration": "POS-so pa-ga-re al con-DUCEN-te in con-TAN-ti?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Is there a discounted weekly pass?",
+      "italian": "Esiste un abbonamento settimanale scontato?",
+      "transliteration": "e-SI-ste un ab-bo-na-men-to set-ti-ma-na-le sCON-ta-to?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "What platform for the airport train?",
+      "italian": "Da quale binario parte il treno per l’aeroporto?",
+      "transliteration": "DA qua-le BI-na-rio PAR-te il TRE-no per lae-ro-por-to?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I think you're right, actually.",
+      "italian": "Penso che tu abbia ragione, in effetti.",
+      "transliteration": "PAN-so che tu ab-bia RA-GIO-ne, IN fat-ti",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I’m not sure, but go ahead.",
+      "italian": "Non ne sono sicuro, però vai pure.",
+      "transliteration": "non ne so-no SI-cu-ro, però vaI pu-re",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Yes, I agree, without hesitation.",
+      "italian": "Sì, sono d'accordo, senza esitazioni.",
+      "transliteration": "SI, so-no d-acCOR-do, SEN-za e-si-ta-ZIO-ni",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I see it differently, though.",
+      "italian": "La vedo in modo diverso, però.",
+      "transliteration": "la VE-d o in mo-DO di-verso, però",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Fair, let’s consider another plan.",
+      "italian": "Va bene, valutiamo un altro piano.",
+      "transliteration": "va BENE, va-lu-tI-a-mo un AL-tro pia-no",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I’m with you on the main idea.",
+      "italian": "Sono con te sulla cosa principale.",
+      "transliteration": "so-no con te sul-la co-sa prin-ci-PA-le",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Not exactly, I have a different take.",
+      "italian": "Non proprio, io la vedo diversamente.",
+      "transliteration": "non PRO-pri-o, io la VE-do di-ver-sa-MEN-te",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I breathe low, then continue.",
+      "italian": "Respiro in basso, poi continuo.",
+      "transliteration": "REsPIO in BASso, poi CONTiNUO.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "Balance starts with one small pause.",
+      "italian": "L’equilibrio inizia con una piccola pausa.",
+      "transliteration": "LequILIbrio inIZia con uNA picCOLA PAUza.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I slow my voice, not my mind.",
+      "italian": "Rallento la voce, non la mente.",
+      "transliteration": "ralLENto la VOce, non la MENte.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I choose steadier steps today.",
+      "italian": "Scelgo passi più costanti oggi.",
+      "transliteration": "SCELgo PASsi più KOstanti OGgi.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "My body first, then my plan.",
+      "italian": "Prima il corpo, poi il piano.",
+      "transliteration": "PRIMA il CORpo, poi il PIaNO.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I unclog my focus, then act.",
+      "italian": "Sblocco la mente, poi agisco.",
+      "transliteration": "sBLOCCO la MENte, poi AGiSCO.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
+    },
+    {
+      "english": "I soften my grip on outcomes.",
+      "italian": "Allento la presa sugli esiti.",
+      "transliteration": "alLENto la PREsa sugli EsiTi.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T04:48:29.383269"
     }
   ],
-  "last_updated": "2026-12-15T07:45:53.383596"
+  "last_updated": "2026-12-16T04:48:29.383269"
 }
