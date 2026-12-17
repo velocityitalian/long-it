@@ -1191,7 +1191,39 @@
     {
       "category": "Shopping & Prices",
       "date": "2026-12-16"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-16T19:58:58.533475"
+  "last_updated": "2026-12-17T16:42:17.344450"
 }

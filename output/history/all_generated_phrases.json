@@ -32047,7 +32047,399 @@
       "transliteration": "FAte lo STESso PREZzo di quelLO ONline?",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-16T19:58:58.512423"
+    },
+    {
+      "english": "That’s very considerate, thank you!",
+      "italian": "Sei davvero molto premuroso, grazie!",
+      "transliteration": "Sei DAVVERO MOLTO prEmuroso, graziE!",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Please, take your time, really.",
+      "italian": "Per favore, prenditi il tuo tempo, davvero.",
+      "transliteration": "Per fAVore, prenditi il tuo TEmpo, davvEro.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Go ahead, I’m not in a hurry.",
+      "italian": "Vai pure avanti, non ho fretta.",
+      "transliteration": "VaI PUre aVanti, non ho FREtta.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Thanks, you made this easier.",
+      "italian": "Grazie, mi hai reso tutto più facile.",
+      "transliteration": "GraziE, mi hai reSO tutto piu’ faCILE.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I appreciate your help, it means a lot.",
+      "italian": "Apprezzo davvero il tuo aiuto, significa molto per me.",
+      "transliteration": "aPprezzo davvEro il tuo aiUto, siGNIfica MOLto per me.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Let me know if you need anything.",
+      "italian": "Dimmi pure se hai bisogno di qualsiasi cosa.",
+      "transliteration": "Dìmmi PUre se hai biSOGno di quaLSIasi coSA.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Thanks for being so thoughtful today.",
+      "italian": "Grazie per essere così attento oggi.",
+      "transliteration": "Grazie per esSEre COSì atTENto oGGI.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "You make my days brighter, for real.",
+      "italian": "Rendi le mie giornate più luminose, davvero.",
+      "transliteration": "REN-di le mie gior-NATE PIÙ lu-mi-no-se, DA-ve-ro.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I appreciate your steady, no-pressure support.",
+      "italian": "Apprezzo il tuo sostegno costante, senza pressioni.",
+      "transliteration": "AP-pre-zzo il tuo so-stEG-no CO-stan-te, SEN-za PRES-sio-ni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "When I need space, you respect it.",
+      "italian": "Quando ho bisogno di spazio, lo rispetti.",
+      "transliteration": "QUAN-do ho BI-so-gno di SPA-zio, lo ri-SPEt-ti.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "You celebrate me, even when I'm quiet.",
+      "italian": "Mi fai festa, anche quando sono in silenzio.",
+      "transliteration": "MI fai FES-ta, AN-che quan-do so-no in SI-len-zio.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "We can talk about anything, easily.",
+      "italian": "Con te si può parlare di tutto, con facilità.",
+      "transliteration": "CON te si PUÒ par-la-re di TUT-to, con fa-ci-LI-TÀ.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "You show up without making it about you.",
+      "italian": "Ti presenti senza farlo diventare una questione tua.",
+      "transliteration": "TI preSEN-ti SEN-za FAR-lo di-VEN-ta-re u-na ques-TIO-ne tu-a.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Your company feels safe and easy.",
+      "italian": "La tua compagnia mi fa sentire al sicuro.",
+      "transliteration": "La tua com-PAG-nia mi fa SEN-ti-re al si-CU-ro.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Speak up, even with shaky knees.",
+      "italian": "Parla lo stesso, anche se hai le gambe tremanti.",
+      "transliteration": "Párla LO STESSO, ANCHE SE HAi le GAMBE tremanti.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Take the first step, no drama.",
+      "italian": "Fai il primo passo, senza fare drammi.",
+      "transliteration": "FAi il PRIMO PASSO, SENZA fare DRAMMI.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Keep moving, even if it's slow.",
+      "italian": "Continua ad andare avanti, anche se è lento.",
+      "transliteration": "continUA ad ANDARe AVANTI, ANCHE se è LENTo.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Turn off the excuses, start now.",
+      "italian": "Spegni le scuse, e parti adesso.",
+      "transliteration": "SPÉGNI le SCUSE, e PARti ADESSO.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Let your yes be visible today.",
+      "italian": "Rendi visibile il tuo sì, oggi.",
+      "transliteration": "RÈNdi visIBIle il TUO sì, OGGI.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Choose calm, not the loud argument.",
+      "italian": "Scegli la calma, non la litigata rumorosa.",
+      "transliteration": "SCÉGLI la CALma, non la LITIgata RUmoROsa.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Do it scared, then breathe after.",
+      "italian": "Fallo con la paura, poi respira.",
+      "transliteration": "FALlo con la PAuRA, poi reSPIRA.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I m not feeling this, sorry",
+      "italian": "Non mi convince, mi dispiace",
+      "transliteration": "Non mi conVINce, mi diSPIace",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Wait, rewind that for me",
+      "italian": "Aspetta, riavvolgi un attimo",
+      "transliteration": "ASpetta, riAVvolgi un atTIMo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Let me look real quick",
+      "italian": "Fammi controllare al volo",
+      "transliteration": "FÀmmi conTROllare al VOlo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "We can talk later, promise",
+      "italian": "Ne parliamo dopo, promesso",
+      "transliteration": "Ne parLIAmo DOpo, promESso",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "You owe me, don t forget",
+      "italian": "Mi devi qualcosa, non scordarti",
+      "transliteration": "Mi DEvi QUALco sa, non scorDARti",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I heard you, loud and clear",
+      "italian": "Ti ho sentito, chiaro e tondo",
+      "transliteration": "Ti ho SENtiTO, CHIAro e TONdo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Okay, that s fair.",
+      "italian": "Va bene, ci sta",
+      "transliteration": "Va BEne, ci STA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I start with five-minute warm-up",
+      "italian": "Inizio con un riscaldamento di cinque minuti",
+      "transliteration": "Inizio con un riscaldamento di CINque MINUti",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Squeeze your glutes, stay tall",
+      "italian": "Stringi i glutei, resta alto",
+      "transliteration": "STRingI i glutei, reSTA ALto",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Feel the stretch, not the rush",
+      "italian": "Senti l allungamento, non la fretta",
+      "transliteration": "SENti l alLUNGamento, non la FRETta",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I listen to my body today",
+      "italian": "Oggi ascolto il mio corpo",
+      "transliteration": "OGgi aScolto il mio CORpo",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Form over ego, always",
+      "italian": "Forma sopra l ego, sempre",
+      "transliteration": "FORma soPra l EGO, SEMpre",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "My core stays tight during moves",
+      "italian": "Il mio core resta attivo mentre mi muovo",
+      "transliteration": "Il mio CORE reSTA ATtiVo menTre mi MUOvo",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Switch feet, keep your rhythm",
+      "italian": "Cambia piede, mantieni il ritmo",
+      "transliteration": "CAMbia PIEde, manTIeNI il RITmo",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I start with gratitude, right now",
+      "italian": "Inizio con gratitudine, adesso",
+      "transliteration": "IN-zi-o con gra-ti- TU-di-ne, A-desso",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I give myself permission to pause",
+      "italian": "Mi concedo il permesso di fermarmi",
+      "transliteration": "Mi con-ce-do il per-MES-so di fer-MAR-mi",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I choose peace over being right",
+      "italian": "Scelgo la pace invece di avere ragione",
+      "transliteration": "SCEL-go la pa-CE in-VE-ce di a-VE-re ra-GO-ne",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I speak clearly, without attacking",
+      "italian": "Parlo chiaro, senza attaccare",
+      "transliteration": "PAR-lo CHIA-ro, sen-za at-TAC-ca-re",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I focus on what I can do",
+      "italian": "Resto su ciò che posso fare",
+      "transliteration": "REST-o su CIÒ che pos-so FA-re",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I let my feelings pass through",
+      "italian": "Lascio che le emozioni passino",
+      "transliteration": "LA-scio che le e-mO-zie-o-ni PAS-si-no",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "I notice what’s working today",
+      "italian": "Notda ciò che funziona oggi",
+      "transliteration": "NO-to che fun-ZIO-na O-ggi",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Start with what you actually want",
+      "italian": "Inizia da quello che vuoi davvero",
+      "transliteration": "Inizia da QUEL-LO che VUOI dav-vero",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Check your purpose before you reply",
+      "italian": "Controlla lo scopo prima di rispondere",
+      "transliteration": "Con-trol-la lo SCO-po pri-ma di ri-SPO-nde-re",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Your purpose can be simple",
+      "italian": "Il tuo scopo può essere semplice",
+      "transliteration": "Il tuo SCO-po può es-SE-re sem-pli-ce",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Use today to learn your why",
+      "italian": "Usa oggi per capire il tuo perché",
+      "transliteration": "U-sa OG-gi per CA-pi-re il tuo per-ché",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Make room for one meaningful task",
+      "italian": "Dai spazio a un compito davvero significativo",
+      "transliteration": "Dai SPA-zio a un com-PИ-to dav-ve-ro sig-ni-fi-CAtivo",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Align actions with the life you want",
+      "italian": "Fai combaciare le azioni con la vita che vuoi",
+      "transliteration": "Fai com-ba-CIA-re le a-ZIO-ni con la vi-ta che VOI",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Let curiosity steer your scopo",
+      "italian": "Lascia che la curiosità guidi il tuo scopo",
+      "transliteration": "La-scia che la cu-ri-O-si-ta GUID-i il tuo SCO-po",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Do you have fresh apple pie?",
+      "italian": "Avete una torta di mele fresca?",
+      "transliteration": "Avete una TORTA di mele FREsca?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "What’s the daily pastry special?",
+      "italian": "Qual è il dolce speciale di oggi?",
+      "transliteration": "Qual è il dolce SPECIALE di OGgi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Is this tart served warm?",
+      "italian": "Questa crostata la servite tiepida?",
+      "transliteration": "QueSTA crostata la serVITE tiePIDA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Can I get a small brunch plate?",
+      "italian": "Posso avere un piattino da colazione?",
+      "transliteration": "POSso AVEre un piaTTINo da coLazioNE?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Do you bake sugar-free cookies?",
+      "italian": "Avete biscotti senza zucchero?",
+      "transliteration": "Avete biscOTti SENza zucchero?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Can I add caramel sauce?",
+      "italian": "Mi può aggiungere salsa al caramello?",
+      "transliteration": "Mi può agGiunGERE SALsa al caraMELlo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
+    },
+    {
+      "english": "Do you have a gluten-free bun?",
+      "italian": "C’è del pane senza glutine oggi?",
+      "transliteration": "C’è del PAne senZA gluTINE OGgi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T16:42:17.316136"
     }
   ],
-  "last_updated": "2026-12-16T19:58:58.512423"
+  "last_updated": "2026-12-17T16:42:17.316136"
 }
