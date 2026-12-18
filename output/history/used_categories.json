@@ -1223,7 +1223,39 @@
     {
       "category": "Coffee Shop & Bakery",
       "date": "2026-12-17"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-18"
     }
   ],
-  "last_updated": "2026-12-17T16:42:17.344450"
+  "last_updated": "2026-12-18T16:21:58.628254"
 }
