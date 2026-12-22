@@ -34399,7 +34399,399 @@
       "transliteration": "per-DÓ-no OJ-gi, non do-MÀ-ni",
       "category": "Forgiveness",
       "generated_at": "2026-12-21T19:53:17.843281"
+    },
+    {
+      "english": "Is there a store discount card?",
+      "italian": "Avete una tessera sconto per il negozio?",
+      "transliteration": "AVete una TESsera SCONto per il NEgozio?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "What’s the price for a warranty?",
+      "italian": "Quanto costa l’estensione della garanzia?",
+      "transliteration": "QUANto coSTA l’eSTENsione del garANzia?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Do you have tax-free shopping?",
+      "italian": "Fate acquisti tax free, per favore?",
+      "transliteration": "FAte acQUIsti tax FREE, per faVORe?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Are there any hidden fees?",
+      "italian": "Ci sono costi extra che non vedo?",
+      "transliteration": "CI SOno coSTI EXtra che NON veDO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Can I return to any store?",
+      "italian": "Posso fare il reso in qualsiasi negozio?",
+      "transliteration": "POSso faRE il REso in qualSIaSI NEgozio?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Do I get a trade-in discount?",
+      "italian": "Fate sconti per ritiro del vecchio?",
+      "transliteration": "FAte SCONti per RITiro del VECCHio?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Does the price include VAT?",
+      "italian": "Il prezzo include l’IVA, giusto?",
+      "transliteration": "Il PREzzo INcluDe l’Iva, GIUSto?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Where can I get a luggage tag?",
+      "italian": "Dove posso prendere un'etichetta per i bagagli?",
+      "transliteration": "Dove posSoo prenDERE un'etichetta per i baGGaGLI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "How do I find my gate?",
+      "italian": "Come faccio a trovare il mio gate?",
+      "transliteration": "CoME FACcio a troVARE il mio gate?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Can you tell me the gate change?",
+      "italian": "Mi dice per favore se c'è un cambio di gate?",
+      "transliteration": "Mi DIce per FAvoRe se c'è un CAMbio di gate?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Is my flight boarding soon?",
+      "italian": "Il mio volo inizia a imbarcare a breve?",
+      "transliteration": "Il mio VOlo inIzia a imbarcAre a BREve?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "What airline operates this flight?",
+      "italian": "Quale compagnia gestisce questo volo?",
+      "transliteration": "QuaLE comPAGnia GEstisce queSto voLO?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Where is the baggage wrapping service?",
+      "italian": "Dov'è il servizio di imballaggio dei bagagli?",
+      "transliteration": "DoV'è il serVIZio di imBALLaggio dei baGGaGLI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Do you have a family lane here?",
+      "italian": "C'è una corsia dedicata alle famiglie?",
+      "transliteration": "C'è uNA CORsia deDIcata alLe faMIGLIE?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Please, after all, take your time.",
+      "italian": "Per favore, vai pure con calma, davvero.",
+      "transliteration": "Per favore, vai pUre con CALMA, davVERO.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "You can go first, I understand.",
+      "italian": "Vai pure davanti, capisco.",
+      "transliteration": "Vai pUre davanti, caPISco.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Thanks for making space for me.",
+      "italian": "Grazie per avermi fatto spazio.",
+      "transliteration": "GRAzie per averMI fatto SPAzio.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "No stress, I’ll figure it out.",
+      "italian": "Tranquillo, ci penso io.",
+      "transliteration": "tranQUILlo, ci PENso io.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "That’s okay, I’m not in a hurry.",
+      "italian": "Va bene, non ho fretta.",
+      "transliteration": "va BENE, non ho FRE tta.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Thanks, you really helped today.",
+      "italian": "Grazie, mi hai davvero aiutato oggi.",
+      "transliteration": "GRAzie, mi hai davVERO aiuTATO OGgi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "I appreciate your calm, thank you.",
+      "italian": "Apprezzo la tua calma, grazie.",
+      "transliteration": "apPREZzo la tuA calMA, GRAzie.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "You make me want to be better",
+      "italian": "Mi fai venire voglia di migliorare",
+      "transliteration": "Mi faI venire voglia di migliORare",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Thanks for cheering me on",
+      "italian": "Grazie per tifare per me",
+      "transliteration": "Grazie per TIFare per ME",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "We laugh, then life feels lighter",
+      "italian": "RidiAMO, poi la vita pesa meno",
+      "transliteration": "RIDIAMO, poi la vita PESA meno",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "You forgive fast, you mean it",
+      "italian": "Mi perdoni in fretta, davvero",
+      "transliteration": "Mi perDONI in FRETta, davVERO",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "You never judge, you just listen",
+      "italian": "Non mi giudichi, mi ascolti e basta",
+      "transliteration": "Non mi GIUDichi, mi ASCOLti e BASTA",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Your messages always find me",
+      "italian": "I tuoi messaggi mi trovano sempre",
+      "transliteration": "I tuoi MESsaggi mi TROvano SEMpre",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "We plan, but we also improvise",
+      "italian": "Ci organizziamo, ma sappiamo improvvisare",
+      "transliteration": "Ci organizZIamo, ma sappiamo improvvisARE",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Name your why in one sentence",
+      "italian": "Dai un nome al tuo scopo in una frase",
+      "transliteration": "Dai un NOME al tuo SCOPO in una FRASE",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "What difference do you want to make?",
+      "italian": "Che differenza vuoi fare, davvero?",
+      "transliteration": "Che difFERENZA vuOI faRE, dAvvero?",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Choose your next step, not your mood",
+      "italian": "Scegli il prossimo passo, non l’umore",
+      "transliteration": "SCEgli il prosSIMO PASso, non l’UMORe",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Write it down, then keep going",
+      "italian": "Scrivilo, poi continua senza fermarti",
+      "transliteration": "SCRIVilo, poi conTINua senZA FERmARTI",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Your scopo guides, not controls",
+      "italian": "Il tuo scopo guida, non ti controlla",
+      "transliteration": "Il tuo SCOPO GUiDA, non ti conTROLla",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Turn the goal into a habit",
+      "italian": "Trasforma l’obiettivo in un’abitudine",
+      "transliteration": "TraSFORma l’oBIETtivo in un’aBITUdine",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Ask, what do I want to protect?",
+      "italian": "Chiediti cosa vuoi proteggere oggi",
+      "transliteration": "CHieDIti coSA vuOI proTEGgeRE OGgi",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Hi, what s in the crostata today?",
+      "italian": "Ciao, cosa c è nella crostata di oggi?",
+      "transliteration": "Chao, cosa c'e nella crostata di OGGI?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Do you have fresh cannoli right now?",
+      "italian": "Avete dei cannoli freschi adesso?",
+      "transliteration": "Avete dei cannoli FRESCHI adesso?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Is there a dairy-free pastry option?",
+      "italian": "C è una pasticceria senza lattosio?",
+      "transliteration": "C'e una pasticceria SENZA LATTOSIO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Can I get a cappuccino to go?",
+      "italian": "Posso prendere un cappuccino da asporto?",
+      "transliteration": "Posso prendere un cappuccino da asporto?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "What s the quickest pastry you recommend?",
+      "italian": "Qual è la pasticceria più veloce da prendere?",
+      "transliteration": "Qual e la pasticceria piu VELOCE da prendere?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Do you have warm brioche in the oven?",
+      "italian": "Avete brioche calde appena sfornate?",
+      "transliteration": "Avete brioche CALDE appena sfornate?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Which cookies are made in-house?",
+      "italian": "Quali biscotti li fate voi in casa?",
+      "transliteration": "Quali biscotti li fate VOI in casa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "No excuses, just warm up",
+      "italian": "Niente scuse, solo riscaldamento",
+      "transliteration": "Niente SCUSE, SOLO riscaldamento",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "I train with perfect control",
+      "italian": "Mi alleno con controllo perfetto",
+      "transliteration": "Mi alleno con CONTROLLO perfetto",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Rest now, then push again",
+      "italian": "Riposo ora, poi spingo di nuovo",
+      "transliteration": "RIposo ORA, poi spingo di NUOVO",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Smoother turns, stronger core",
+      "italian": "Giro più fluido, core più forte",
+      "transliteration": "GIRO più FLUIDO, core più FORTE",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "I stretch my calves after training",
+      "italian": "Stiro i polpacci dopo l allenamento",
+      "transliteration": "STIRO i POLPACCi DOPO l allenamento",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "I breathe through the hard part",
+      "italian": "Respiro anche nella parte più dura",
+      "transliteration": "ReSPIro anCHE nella PARTE più DURA",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Today I work on my stamina",
+      "italian": "Oggi lavoro sulla mia resistenza",
+      "transliteration": "Oggi laVORO sulla mia reSISTENZA",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Ask for help, then keep going",
+      "italian": "Chiedi aiuto, poi vai avanti",
+      "transliteration": "KIEDi AIuTO, poi vai AVANti",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Be consistent, even when bored",
+      "italian": "Sii costante, anche quando ti annoi",
+      "transliteration": "Sii kosTANte, ANke quanDO ti anNOi",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Strength is choosing your next truth",
+      "italian": "La forza è scegliere la tua prossima verità",
+      "transliteration": "La FORtsa è SCEgliere la tua prosSIMA veRITÀ",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Keep your routine, not your mood",
+      "italian": "Tieni la routine, non l’umore",
+      "transliteration": "TIEni la ruTIne, non lUMORe",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Do it, then forgive yourself fast",
+      "italian": "Fall it, poi perdonati subito",
+      "transliteration": "FAI lo, poi perDOnaTI suBIto",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "Make space, still move forward",
+      "italian": "Fai spazio, ma vai avanti",
+      "transliteration": "FAI spaZIO, ma vai AVANti",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "When you slip, reset immediately",
+      "italian": "Quando scivoli, riparti subito",
+      "transliteration": "KuanDO skiVOli, riPARti suBIto",
+      "category": "Strength",
+      "generated_at": "2026-12-22T17:40:37.924212"
     }
   ],
-  "last_updated": "2026-12-21T19:53:17.843281"
+  "last_updated": "2026-12-22T17:40:37.924212"
 }
