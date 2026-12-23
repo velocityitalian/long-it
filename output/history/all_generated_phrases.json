@@ -34791,7 +34791,399 @@
       "transliteration": "KuanDO skiVOli, riPARti suBIto",
       "category": "Strength",
       "generated_at": "2026-12-22T17:40:37.924212"
+    },
+    {
+      "english": "I unclench my jaw, and smile.",
+      "italian": "Sgranchisco la mascella, e sorrido.",
+      "transliteration": "sgran-chiSCO la mas-CEL-la, e sor-RI-do",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I stop rushing and start noticing.",
+      "italian": "Smetto di correre, e inizio ad accorgermi.",
+      "transliteration": "sMET-to di COR-re-re, e inI-zio ad ak-KOR-ger-mi",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I speak to myself like a friend.",
+      "italian": "Parlo con me stessa come con un’amica.",
+      "transliteration": "par-lo con ME stes-sa co-me con unA-mi-ca",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Today, I do one brave thing.",
+      "italian": "Oggi faccio una cosa coraggiosa.",
+      "transliteration": "OG-gi FAc-cio u-na COSA co-RAg-gio-sa",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I ask for help without excuses.",
+      "italian": "Chiedo aiuto senza scuse.",
+      "transliteration": "CHIE-do aiU-to sen-za SCU-se",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I turn friction into gentle learning.",
+      "italian": "Trasformo l’attrito in un apprendimento gentile.",
+      "transliteration": "traSFOR-mo l’at-TRI-to in un ap-pren-di-MEN-to GEN-ti-le",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I make room for rest today.",
+      "italian": "Faccio spazio al riposo oggi.",
+      "transliteration": "FAc-cio SPA-zio al ri-PÓ-so OGGI",
+      "category": "Positive Life",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Sounds good, I m down.",
+      "italian": "Va bene, ci sto.",
+      "transliteration": "va BENE, ci STO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I m totally into this plan.",
+      "italian": "Mi piace un sacco questo piano.",
+      "transliteration": "mi PIACE un SACCO queSTO piaNO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Don t make me regret this.",
+      "italian": "Non farmi pentire, dai.",
+      "transliteration": "non FARmi PENtiRE, dai",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Keep it real with me.",
+      "italian": "Sii sincero, fammi la verità.",
+      "transliteration": "Sii SINceRO, fammi la veRITà",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "That s a flex, not gonna lie.",
+      "italian": "Che sfoggio, non mentirei.",
+      "transliteration": "che sFOGgio, non MENtiREi",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "We ll figure it out, chill.",
+      "italian": "Ci pensiamo, tranquillo.",
+      "transliteration": "ci penSIaMO, tranQUILlo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I m fed up, like for real.",
+      "italian": "Sono stanco morto, sul serio.",
+      "transliteration": "soNO stanCO MORto, sul SErio",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Take advice, keep your discernment.",
+      "italian": "Prendi i consigli, ma conserva il tuo discernimento.",
+      "transliteration": "Prendi i CONsiGLI, ma conSERva il tuo disCERNimenTO.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Be kind, even when you're right.",
+      "italian": "Sii gentile, anche quando hai ragione.",
+      "transliteration": "Sii GENtile, anCHE quanDO hai raGIOne.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Let today be enough, not perfect.",
+      "italian": "Lascia che oggi basti, non serve la perfezione.",
+      "transliteration": "LAScia che OGgi baSTI, non SERve la perFEZioNE.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Before you judge, ask for context.",
+      "italian": "Prima di giudicare, chiedi contesto.",
+      "transliteration": "PriMA di giuDIcaRE, CHIEdi conTESto.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Choose habits you can keep.",
+      "italian": "Scegli abitudini che puoi mantenere.",
+      "transliteration": "SCEgli aBItuDIni che puoi manTEneRE.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Small savings create big freedom.",
+      "italian": "Piccoli risparmi creano grande libertà.",
+      "transliteration": "PICcoli riSPARmi CREano GRANde liBERta'.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Trust time, not only your feelings.",
+      "italian": "Fida il tempo, non solo i tuoi sentimenti.",
+      "transliteration": "FiDA il TEMpo, non SOlo i tuoi senTImenTI.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Okay, we wait for the right moment.",
+      "italian": "Va bene, aspettiamo il momento giusto.",
+      "transliteration": "va BENE, aspettiamo il MOMENTO giusto",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Take a breath before you decide.",
+      "italian": "Fai un respiro prima di decidere.",
+      "transliteration": "FAI un REspiro PRIMA di deCIDERE",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "We can pause, then continue calmly.",
+      "italian": "Possiamo fermarci un attimo, poi riprendere con calma.",
+      "transliteration": "posSIAMO fermarci un atTIMo, poi RIprendere con CALma",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "It s normal to need more time.",
+      "italian": "È normale aver bisogno di più tempo.",
+      "transliteration": "e NORmale aVER biSOGno di PIÙ temPO",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Keep going, step by step, no pressure.",
+      "italian": "Continua, passo dopo passo, senza pressione.",
+      "transliteration": "conTIna, PASso dopo PASso, SENza presSIONE",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Slow response is still a response.",
+      "italian": "Rispondere lentamente va bene lo stesso.",
+      "transliteration": "riSPONdere lenTAMENte va BENE lo STESso",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Let it take shape in your head.",
+      "italian": "Lascia che prenda forma nella tua mente.",
+      "transliteration": "laSCIA che PREnda FORma nelLA tua MENte",
+      "category": "Patience",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Happy birthday, how old are you now?",
+      "italian": "Buon compleanno, quanti anni compi oggi?",
+      "transliteration": "buon com-PLE-an-no, quan-ti AN-ni com-pi OGGI?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Tonight is perfect, let the games begin!",
+      "italian": "Stasera è perfetta, iniziamo i giochi!",
+      "transliteration": "sta-SE-ra è per-fet-ta, in-ì-zia-mo i GIO-chi!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I brought a cake, where do we cut?",
+      "italian": "Ho portato una torta, dove la tagliamo?",
+      "transliteration": "ho POR-ta-to u-na TOR-ta, do-ve la TAG-lia-mo?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Can we do a group photo, right now?",
+      "italian": "Facciamo una foto di gruppo, adesso?",
+      "transliteration": "fac-cia-mo u-na FO-to di GRup-po, A-des-so?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Everyone grab a plate, food is ready!",
+      "italian": "Ragazzi, prendete un piatto, il cibo è pronto!",
+      "transliteration": "rag-Az-zi, pren-de-te un PIAT-to, il CI-bo è PRON-to!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Do you want music louder for dancing?",
+      "italian": "Vuoi che alziamo la musica, così balliamo?",
+      "transliteration": "Vuo-i che al-zi-a-mo la MU-si-ca, co-sì bal-LI-a-mo?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I love this, did you decorate yourself?",
+      "italian": "Che bello, l’hai decorato tu?",
+      "transliteration": "che BEL-lo, l’AI de-co-ra-to TU?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I start, then I earn momentum.",
+      "italian": "Inizio, poi mi guadagno il ritmo.",
+      "transliteration": "Inizio, poi mi guadagno il RITMo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I make it tiny, then doable.",
+      "italian": "Lo rendo minuscolo, poi davvero fattibile.",
+      "transliteration": "Lo rendo minusCOLO, poi davVEro fatTIbiLe.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I do the first boring minute.",
+      "italian": "Faccio il primo minuto noioso.",
+      "transliteration": "FACcio il priMO MINuto NOioSO.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "My only job is showing up.",
+      "italian": "Il mio unico compito è presentarmi.",
+      "transliteration": "Il mio UNiCO comPITo è preSENtarmi.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I choose one thing to finish today.",
+      "italian": "Scelgo una cosa e la porto a termine oggi.",
+      "transliteration": "SCelgo uNA coSA e la porTO a TERmine OGGI.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I ask, what would future me value?",
+      "italian": "Mi chiedo cosa apprezzerebbe il me di domani.",
+      "transliteration": "Mi chieDO cOsa apPREZzeRÈbbe il me di doMAni.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I turn fear into a manageable pace.",
+      "italian": "Trasformo la paura in un ritmo gestibile.",
+      "transliteration": "TrasFORmo la PAuRA in un RITmo GEstiBIle.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Hi, I’m glad you’re here.",
+      "italian": "Ciao, sono felice che tu sia qui.",
+      "transliteration": "Ciao, soNO FELICE CHE tu sia QUI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "What’s your story, if you don’t mind?",
+      "italian": "Mi racconti un po’ la tua storia, se non ti dispiace?",
+      "transliteration": "Mi RACCONTI un po’ la tua STOria, se non ti DISpiace?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "So where are you heading today?",
+      "italian": "Allora, dove vai oggi?",
+      "transliteration": "AlloRa, doVE vaI Oggi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I like how friendly you are.",
+      "italian": "Mi piace quanto sei disponibile.",
+      "transliteration": "Mi PIACE quanTO sei diSPONibile.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Are you new to this place too?",
+      "italian": "Anche tu sei nuovo",
+      "transliteration": "ANche tu sei NUOvo/a qui?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Do you want to trade contact info?",
+      "italian": "Ti va di scambiarci i contatti?",
+      "transliteration": "Ti va di SCAMbiarci i CONtatti?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Quick question, what brought you here?",
+      "italian": "Domanda veloce, cosa ti ha portato qui?",
+      "transliteration": "DoMANda VEloce, cosa ti ha porTATO qui?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I trust my timing, not pressure.",
+      "italian": "Fidati del mio tempo, non della pressione.",
+      "transliteration": "fidATI del mio TEMpo, non della PRESsione",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I keep going, even slowly.",
+      "italian": "Continuo, anche se vado piano.",
+      "transliteration": "conTINuo, anCHE se vaDO PIANo",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I trust the choices I make now.",
+      "italian": "Mi fido delle scelte che faccio adesso.",
+      "transliteration": "mi FIdo delle SCELte che FACcio adESSO",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "My voice matters, and I listen.",
+      "italian": "La mia voce conta, e la ascolto.",
+      "transliteration": "la mia VOce CONta, e la AScolto",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I believe effort will change things.",
+      "italian": "Credo che l’impegno faccia la differenza.",
+      "transliteration": "CREdo che l’imPEgno FACcia la DIFferenza",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I can handle surprises without breaking.",
+      "italian": "Posso affrontare i cambiamenti senza spezzarmi.",
+      "transliteration": "POSso afFRONtare i camBIAmenti senZA speZzARmi",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "I trust that I will figure it out.",
+      "italian": "Mi fido del fatto che lo capirò.",
+      "transliteration": "mi FIdo del FATto che lo caPIRò",
+      "category": "Confidence",
+      "generated_at": "2026-12-23T17:27:07.239373"
     }
   ],
-  "last_updated": "2026-12-22T17:40:37.924212"
+  "last_updated": "2026-12-23T17:27:07.239373"
 }
