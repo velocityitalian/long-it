@@ -35183,7 +35183,399 @@
       "transliteration": "mi FIdo del FATto che lo caPIRò",
       "category": "Confidence",
       "generated_at": "2026-12-23T17:27:07.239373"
+    },
+    {
+      "english": "Can we go on a real date?",
+      "italian": "Possiamo fare un vero appuntamento?",
+      "transliteration": "Possiamo faRE un veRO ap pUNta men to?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I miss your voice already.",
+      "italian": "Mi manca la tua voce già adesso.",
+      "transliteration": "Mi MANca la TUA VOce giA aDesso.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I love spending time with you.",
+      "italian": "Mi piace stare con te, davvero.",
+      "transliteration": "Mi PIAce staRE con te, dav VERO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Let’s build something sweet together.",
+      "italian": "Costruiamo qualcosa di dolce insieme.",
+      "transliteration": "CoSTRUiaMO qualCOSA di DOLce inSIeme.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "What makes you feel loved?",
+      "italian": "Cosa ti fa sentire amato?",
+      "transliteration": "CÓsa ti fa senTIRe aMAto?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I like your attention, it melts me.",
+      "italian": "Mi piace come mi ascolti, mi fai sciogliere.",
+      "transliteration": "Mi PIAce coME mi aSCOlti, mi fai SCIo glie re.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Are you free after dinner?",
+      "italian": "Sei libero dopo cena?",
+      "transliteration": "SEI li BEro DOpo CEna?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Looks mild out, doesn’t it?",
+      "italian": "Sembra mite fuori, no?",
+      "transliteration": "SEM-bra MI-te fuo-ri, no?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "It’s getting dark awfully fast.",
+      "italian": "Sta facendo buio troppo in fretta.",
+      "transliteration": "sta fa-cen-do BUI-o trop-po in FRET-ta.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "My phone says it may snow.",
+      "italian": "Il telefono dice che potrebbe nevicare.",
+      "transliteration": "il te-le-FO-no DIE-ce che po-treb-be NE-vi-ca-re.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Are we in for hail later?",
+      "italian": "Ci sarà la grandine più tardi?",
+      "transliteration": "ci sa-RA la GRAN-di-ne più TAR-di?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "The clouds look heavy today.",
+      "italian": "Le nuvole oggi sembrano pesanti.",
+      "transliteration": "le NU-vo-le O-ggi SEM-bra-no PE-san-ti.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "That breeze feels cool on my neck.",
+      "italian": "Quella brezza mi rinfresca il collo.",
+      "transliteration": "quel-la BRÈz-za mi rin-FRE-sca il COL-lo.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is the humidity really that high?",
+      "italian": "L’umidità è davvero così alta?",
+      "transliteration": "l’UMi-di-tà è dav-ve-ro co-sì AL-ta?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is there a generic version?",
+      "italian": "C’è un equivalente generico?",
+      "transliteration": "ce un eQUIvaLENTE JEnerico",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "How do I take this with food?",
+      "italian": "Come lo prendo con il cibo, per favore?",
+      "transliteration": "come lo PREndo kon il CIbo, per faVORe",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "What time of day is best?",
+      "italian": "A che ora è meglio prenderlo?",
+      "transliteration": "a che ORa e MEGLIO prenDERlo",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Can you check my prescription spelling?",
+      "italian": "Può controllare la grafia della prescrizione?",
+      "transliteration": "puo konTROLLaRE la GRAFia della preSKRIZione",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Do I have to take it daily?",
+      "italian": "Devo prenderlo tutti i giorni?",
+      "transliteration": "deVO prenDERlo TUTti i JORni",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is it okay to drive after?",
+      "italian": "Posso guidare dopo averlo preso?",
+      "transliteration": "posSO guiDARE doPO averlo preSO",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Where can I find the pharmacy entrance?",
+      "italian": "Dov’è l’ingresso della farmacia?",
+      "transliteration": "doVE l’inGRESso della farMAcia",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I’ll keep my pace steady.",
+      "italian": "Tengo il mio ritmo costante.",
+      "transliteration": "TENGO il mio RIT-mo co-STAN-te.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "When I doubt, I continue anyway.",
+      "italian": "Quando dubito, vado avanti lo stesso.",
+      "transliteration": "QUAN-do DU-bi-to, VA-do a-VAN-ti LO stes-so.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "One more try, then another.",
+      "italian": "Un altro tentativo, poi un altro ancora.",
+      "transliteration": "UN al-tro ten-ta-ti-vo, POI un al-tro AN-co-ra.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I don’t need motivation, just motion.",
+      "italian": "Non mi serve la motivazione, mi basta muovermi.",
+      "transliteration": "Non mi SER-ve la mo-ti-VA-zio-ne, mi BA-sta MUo-ver-mi.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I’ll finish the first half today.",
+      "italian": "Oggi faccio la prima metà, poi si vede.",
+      "transliteration": "OG-gi FAc-cio la pri-ma ME-ta, POI si VE-de.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I keep going, even with interruptions.",
+      "italian": "Proseguo anche se mi interrompono.",
+      "transliteration": "pro-SEG-guo an-che se mi in-ter-ROM-pO-no.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I learn fast by repeating.",
+      "italian": "Imparo in fretta ripetendo.",
+      "transliteration": "IM-pa-ro in FRET-ta ri-pe-TEN-do.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Where are the elevators, please?",
+      "italian": "Dove sono gli ascensori, per favore?",
+      "transliteration": "Dove SO-no gli as-CEN-sori, per FA-vo-re?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is there a public restroom nearby?",
+      "italian": "C'è un bagno pubblico vicino?",
+      "transliteration": "Ce un BAG-no PUB-bli-co VI-ci-no?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Which way is the city center?",
+      "italian": "Da che parte si trova il centro città?",
+      "transliteration": "Da che PAR-te si TRO-va il CENT-ro CI-ta?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Where can I find the tram line?",
+      "italian": "Dove trovo la linea del tram?",
+      "transliteration": "Dove TRO-vo la LI-nea del tram?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is this stop near a museum?",
+      "italian": "Questa fermata è vicino a un museo?",
+      "transliteration": "Que-sta fer-MA-ta e VI-ci-no a un MU-se-o?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "What’s the best bus to airport?",
+      "italian": "Qual è l'autobus migliore per l'aeroporto?",
+      "transliteration": "Qual e lo-au-to-BUS mi-gli-ore per l ae-ro-por-to?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Do I need to buy a ticket first?",
+      "italian": "Devo comprare il biglietto prima?",
+      "transliteration": "DeV0 com-PRA-re il big-LIET-to pri-ma?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is there an elevator to rooms?",
+      "italian": "C’è l’ascensore per arrivare alle camere?",
+      "transliteration": "C’è l’aSCENsore per arRIvaRe alLE CAmeRe?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "My flight is early, please.",
+      "italian": "Ho il volo molto presto, posso fare il check-in presto?",
+      "transliteration": "Ho il VOlo MOLto preSTO, POSso faRe il cheCk-IN preSTO?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Can I have a city map?",
+      "italian": "Potete darmi una mappa della città?",
+      "transliteration": "PoTEte darMI uNa MAPpa delLA CITtà?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Do you offer late-night snacks?",
+      "italian": "Avete qualcosa da mangiare tardi la sera?",
+      "transliteration": "AVete qualCOsa da manGIare TARdi la SEra?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is there a lift for luggage?",
+      "italian": "L’ascensore è comodo anche con i bagagli?",
+      "transliteration": "L’aSCENsore è COMOdo anCHE con i baGAGli?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Is checkout time strict, or flexible?",
+      "italian": "Il check-out è rigido, o si può estendere un po’?",
+      "transliteration": "il cheCk-OUT è RIgiDo, o si può eSTENdeRe un pò?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Do rooms have blackout curtains?",
+      "italian": "Le camere hanno tende oscuranti?",
+      "transliteration": "Le caMEre hanNO TENde osCUrAn ti?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I do it messy, then refine.",
+      "italian": "Lo faccio in modo imperfetto, poi lo miglioro.",
+      "transliteration": "Lo faccio in modo iMPErfetto, poi lo MIGlioro.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I ask, listen, and act right away.",
+      "italian": "Chiedo, ascolto, e agisco subito.",
+      "transliteration": "ChIEDo, aSColto, e aGIsco SUBito.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I make progress with what I have.",
+      "italian": "Faccio passi avanti con quello che ho.",
+      "transliteration": "FACcio PASSI aVANti con QUELlo che ho.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I stop doomscrolling and start.",
+      "italian": "Smetto di scorrere tutto, e inizio.",
+      "transliteration": "SMETto di scorRERE TUTto, e INIzio.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I choose one task, and I’m done.",
+      "italian": "Scelgo un solo compito, e lo chiudo.",
+      "transliteration": "sCELgo un SOlo comPÍto, e lo KHIuDO.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I turn confusion into a quick question.",
+      "italian": "Trasformo la confusione in una domanda veloce.",
+      "transliteration": "traSFORmo la conFUzione in uNA domANda VEloce.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "I protect focus with simple boundaries.",
+      "italian": "Protecco la concentrazione con confini semplici.",
+      "transliteration": "ProTÈggo la conCENTraZIOne con conFÌni semPÍci.",
+      "category": "Success",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Feel the air on your nose",
+      "italian": "Senti l’aria che ti sfiora il naso.",
+      "transliteration": "Senti L’aria che ti sfiora il NASO",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Relax your shoulders, let them drop",
+      "italian": "Lascia cadere le spalle, con dolcezza.",
+      "transliteration": "Lascia CADERE le SPALLE, con DOLCEZZA",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Notice sounds without judging",
+      "italian": "Ascolta i suoni, senza commentarli.",
+      "transliteration": "ASCOLTA i SUONI, senza commentarLI",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Bring awareness to your feet",
+      "italian": "Riporta l’attenzione alle piante dei piedi.",
+      "transliteration": "RiPORta l’ATtenzione alle pianTE dei PIEDI",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Slow your exhale, just a bit",
+      "italian": "Fai uscire l’aria più lentamente, anche poco.",
+      "transliteration": "FAI uscire L’aria più lentamente, ANchE poco",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Name one feeling, then let it be",
+      "italian": "Dai un nome a ciò che senti, poi lascialo andare.",
+      "transliteration": "DAI un nome a CIÒ che SENti, poi laSCIAlo anDARE",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "What do you notice in your hands?",
+      "italian": "Che cosa noti nelle tue mani, in questo momento?",
+      "transliteration": "Che COsa noti nelle tue MANI, in queSTO momento",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:21:11.168545"
     }
   ],
-  "last_updated": "2026-12-23T17:27:07.239373"
+  "last_updated": "2026-12-24T17:21:11.168545"
 }
