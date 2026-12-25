@@ -35575,7 +35575,399 @@
       "transliteration": "Che COsa noti nelle tue MANI, in queSTO momento",
       "category": "Mindfulness",
       "generated_at": "2026-12-24T17:21:11.168545"
+    },
+    {
+      "english": "Can you call Grandma back?",
+      "italian": "Puoi richiamare la nonna?",
+      "transliteration": "POI riCHIAmare la NONna?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I’ll pack snacks for everyone.",
+      "italian": "Impacchetto i snack per tutti.",
+      "transliteration": "imPACchetto i snack per TUTti.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Where’s the spare charger for Mom?",
+      "italian": "Dov’è il caricatore di scorta per mamma?",
+      "transliteration": "DOve E il caRiCAtoRe di SCORta per MAMma?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Let’s do a quick room reset, please.",
+      "italian": "Facciamo un mini riordino della stanza, per favore.",
+      "transliteration": "FacCIamo un miNI riORdiNO del la STANza, per faVOre.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I washed your favorite mug again.",
+      "italian": "Ho lavato di nuovo la tua tazza preferita.",
+      "transliteration": "o lavAto di NUovo la tua tAZza preFERita.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Do the kids have socks for tonight?",
+      "italian": "I bambini hanno calzini per stasera?",
+      "transliteration": "i bamBIni hanNO calZIni per staSEra?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I need five minutes, then I’m in.",
+      "italian": "Mi servono cinque minuti, poi ci sono.",
+      "transliteration": "mi SERvoNo Cinque miNUTI, poi ci soNO.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Hope shows up when I breathe.",
+      "italian": "La speranza arriva quando respiro.",
+      "transliteration": "la SPERANza arriVA quanDO reSPIro",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I choose hope, even if it hurts.",
+      "italian": "Scelgo la speranza, anche se fa male.",
+      "transliteration": "sceLGO la speRanZA, ANche se fa MAle",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Hope helps me keep my promise.",
+      "italian": "La speranza mi aiuta a mantenere le promesse.",
+      "transliteration": "la sperANza mi aIuTA a manTEneRE le PROMESse",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I speak hope, then I listen.",
+      "italian": "Dico speranza, poi ascolto.",
+      "transliteration": "diCO speRanZA, poi aScolto",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Hope turns small wins into fuel.",
+      "italian": "La speranza trasforma le piccole vittorie in carburante.",
+      "transliteration": "la sperANza trastoRMA le PICcole vitTORie in carbuRANte",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I let hope sit beside me.",
+      "italian": "Lascio che la speranza stia accanto a me.",
+      "transliteration": "laScho che la sperANza stia acCANto a me",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Hope makes room for a fresh start.",
+      "italian": "La speranza crea spazio per un nuovo inizio.",
+      "transliteration": "la sperANza CREa SPAzio per UN NuoVO iNIZio",
+      "category": "Hope",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I love your laugh, it heals me.",
+      "italian": "Mi piace la tua risata, mi guarisce.",
+      "transliteration": "Mi piace la tua RIS-A-ta, mi guaRIS-ce.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Let me be your calm, too.",
+      "italian": "Fammi essere anche io la tua calma.",
+      "transliteration": "FAM-mi es-SE-re an-che iO la tua CAL-ma.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I’m proud we keep trying.",
+      "italian": "Sono fiero di noi, ci proviamo sempre.",
+      "transliteration": "SOn o FIE-ro di noi, ci PRO-vi-a-mo SEM-pre.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Your trust makes me stronger.",
+      "italian": "La tua fiducia mi rende più forte.",
+      "transliteration": "La tua fi-DU-cia mi REN-de PIÙ for-te.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Let’s make room for play.",
+      "italian": "Facciamo spazio anche al gioco.",
+      "transliteration": "FAccia-mo SPA-zio an-che al GIO-co.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I choose your comfort over drama.",
+      "italian": "Scelgo il tuo benessere, non il dramma.",
+      "transliteration": "SCE-lgo il tuo be-NES-se-re, non il DRAM-ma.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I love how you say my name.",
+      "italian": "Adoro come dici il mio nome.",
+      "transliteration": "A-do-ro co-me DI-ci il MIO no-me.",
+      "category": "Love",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "What’s the origin of the custom?",
+      "italian": "Qual è l’origine di questa usanza?",
+      "transliteration": "Qual è l’ORIGINE di questa USANZA?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "When do people exchange gifts here?",
+      "italian": "Quando qui si scambiano i regali?",
+      "transliteration": "QUANDO qui si SCAMBIANO i REGALI?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Do families invite friends to celebrate?",
+      "italian": "Le famiglie invitano gli amici a festeggiare?",
+      "transliteration": "Le FAMIGLIE invitano gli AMICI a festeggiare?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Is there a prayer before the meal?",
+      "italian": "Si dice una preghiera prima di mangiare?",
+      "transliteration": "Si dice una PREGHIERA prima di MANgiare?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "What’s the best time to arrive?",
+      "italian": "A che ora conviene arrivare?",
+      "transliteration": "A che ORA conVIEne arRIVARE?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Do you do any traditional games?",
+      "italian": "Fate qualche gioco tradizionale?",
+      "transliteration": "FAte qualCHE GIOCO tradizionale?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Can I take photos during it?",
+      "italian": "Posso fare delle foto durante la celebrazione?",
+      "transliteration": "Posso fare delle FOTO DURANTE la CELEBRAZIONE?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I choose the next kind thing.",
+      "italian": "Scelgo la prossima cosa gentile.",
+      "transliteration": "SCelgo la PROssima COsa GENtile.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I open the blinds, sunlight lands.",
+      "italian": "Apro le tapparelle, arriva il sole.",
+      "transliteration": "APro le tappaRElle, aRIVA il SOle.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I slow my steps, I feel steady.",
+      "italian": "Rallento, respiro piano, mi sento stabile.",
+      "transliteration": "ralLÈNto, reSPÌro PIaNo, mi SENto staBILE.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I eat slowly and taste real life.",
+      "italian": "Mangio piano e assaggio davvero la vita.",
+      "transliteration": "MANgio PIAno e asSAggio daVVEro la VITA.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "My shoulders drop when I let go.",
+      "italian": "Le spalle scendono quando lascio andare.",
+      "transliteration": "le SPALle SENdono quanDO laSCIO aNDAre.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I write a small win, right now.",
+      "italian": "Scrivo una piccola vittoria, adesso.",
+      "transliteration": "SCRIvo uNA piCCOla vitTOria, aDÈsso.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I put on music and breathe easier.",
+      "italian": "Metto la musica, e respiro meglio.",
+      "transliteration": "metTO la MUsiCA, e reSPÌro MEglio.",
+      "category": "Happiness",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I paint with watercolors after work.",
+      "italian": "Dipingo con i colori a watercolor dopo il lavoro.",
+      "transliteration": "DIPINGO con i COLORI a waTERcoLOR dopo il laVOro",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I try mindful breathing on weekends.",
+      "italian": "Faccio respirazione consapevole nel weekend.",
+      "transliteration": "FACCIO reSPIraZIOne conSApeVOLE nel WEEKend",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I join a community choir sometimes.",
+      "italian": "Partecipo a un coro di comunità ogni tanto.",
+      "transliteration": "PARteCIpo a un COro di coMuNITÀ ANche un po'",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I watch documentaries, then take notes.",
+      "italian": "Guardo documentari, poi prendo appunti.",
+      "transliteration": "GUARdo doCUmenTARi, poi PRENdo apPUNti",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I practice calligraphy with fancy pens.",
+      "italian": "Faccio calligrafia con penne eleganti.",
+      "transliteration": "FACCIO calLIgrafia con PENne eLeGANti",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I make playlists for different moods.",
+      "italian": "Creo playlist per diversi stati d animo.",
+      "transliteration": "CREO plAYlist per DIversi STA ti d aNImo",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I go to a salsa night downtown.",
+      "italian": "Vado a una serata di salsa in centro.",
+      "transliteration": "VAdo a uNA seRAta di SA Lsa in CENtro",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I feel grateful, and still stressed.",
+      "italian": "Sono grato, ma resto comunque stressato.",
+      "transliteration": "Sono GRATo, ma resto comunque stressato.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I m angry, but I m trying.",
+      "italian": "Sono arrabbiato, ma sto cercando di restare calmo.",
+      "transliteration": "Sono ARrabbiato, ma sto CERcando di restare CALmo.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "That smell instantly brings back feelings.",
+      "italian": "Quel profumo mi riporta subito a certi sentimenti.",
+      "transliteration": "Quel proFUmo mi riPORta SUbito a CERti SENtimenti.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I feel shy when you look at me.",
+      "italian": "Mi viene la timidezza quando mi guardi.",
+      "transliteration": "Mi vieNE la TIMIdezza quanDO mi GUARdi.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I m relieved the call is over.",
+      "italian": "Sono sollevato che la chiamata sia finita.",
+      "transliteration": "Sono solLEvato che la chiaMATA sia FINita.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I feel jealous for a second, then okay.",
+      "italian": "Mi viene un po’ di gelosia, poi passa.",
+      "transliteration": "Mi vieNE un PO’ di geLOsia, poi PASsa.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "I m proud, because I kept my promise.",
+      "italian": "Sono fiero, perché ho mantenuto la mia promessa.",
+      "transliteration": "Sono FIERo, perCHÉ ho manTENuto la mia proMESSa.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy rises when someone listens closely.",
+      "italian": "La gioia risale quando qualcuno ascolta davvero.",
+      "transliteration": "La gioia RISALE quando qualcuno ASCOLTA davvero.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy is in the first sip of coffee.",
+      "italian": "La gioia è nel primo sorso di caffè.",
+      "transliteration": "La gioia è nel primo SORSO di caffè.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy comes from cleaning the kitchen counter.",
+      "italian": "La gioia arriva quando pulisco il piano della cucina.",
+      "transliteration": "La gioia ARRIVA quando pulisco il piano della CU-CI-NA.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy hits when I send voice notes.",
+      "italian": "La gioia mi colpisce quando mando messaggi vocali.",
+      "transliteration": "La gioia mi COLPISCE quando MANdo mesSAGGI VO-ca-li.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy blooms when I open a window wide.",
+      "italian": "La gioia fiorisce quando apro la finestra tutta.",
+      "transliteration": "La gioia FIO-risce quando A-PRO la FI-nes-tra tut-ta.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy shows up during a slow, mindful walk.",
+      "italian": "La gioia si fa sentire quando faccio una camminata lenta e attenta.",
+      "transliteration": "La gioia si FA senTIRe quando faccio una CAM-mi-na-ta len-ta e AT-ten-ta.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "Joy is that song you can’t resist.",
+      "italian": "La gioia è quella canzone che non resisti.",
+      "transliteration": "La gioia è quel-la CAN-zo-ne che non reSIsti.",
+      "category": "Joy",
+      "generated_at": "2026-12-25T17:17:31.931731"
     }
   ],
-  "last_updated": "2026-12-24T17:21:11.168545"
+  "last_updated": "2026-12-25T17:17:31.931731"
 }
