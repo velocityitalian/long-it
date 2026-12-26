@@ -35967,7 +35967,399 @@
       "transliteration": "La gioia è quel-la CAN-zo-ne che non reSIsti.",
       "category": "Joy",
       "generated_at": "2026-12-25T17:17:31.931731"
+    },
+    {
+      "english": "My chest pressure feels crushing.",
+      "italian": "Ho una pressione al petto, sembra schiacciante.",
+      "transliteration": "Ho una PREsSione al petTO, semBRA SCHIACCiante.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Pain is spreading to my arm.",
+      "italian": "Il dolore si sta allargando al braccio.",
+      "transliteration": "Il DOlore si sta ALLARgando al BRACcio.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’m short of breath, I need help.",
+      "italian": "Manca il fiato, ho bisogno di aiuto.",
+      "transliteration": "MANca il FIato, ho BIsoGNo di AIuTO.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I can’t stop wheezing, please help.",
+      "italian": "Non riesco a smettere di ansimare con il fischio, mi aiuti.",
+      "transliteration": "Non rieSCO a Smettere di anSIMare con il fischio, mi AIuTI.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I have asthma and my inhaler failed.",
+      "italian": "Ho l’asma, e il mio inalatore non funziona.",
+      "transliteration": "Ho lA SMa, e il mio INalaTORe non FUNZiona.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "My lips are tingling and numb.",
+      "italian": "Le mie labbra formicolano e sono intorpidite.",
+      "transliteration": "Le mie LAbbra forMICoLano e soNO inTORpiDite.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I swallowed too much water, help me.",
+      "italian": "Ho ingoiato troppa acqua, mi aiuta.",
+      "transliteration": "Ho inGOIAto TROPpa ACqua, mi AIuTA.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I start now, even if awkward",
+      "italian": "Inizio ora, anche se è imbarazzante",
+      "transliteration": "IN-zi-o O-ra, AN-che se è im-ba-raz-zAN-te",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I build consistency, not intensity",
+      "italian": "Costruisco costanza, non intensità",
+      "transliteration": "Co-STRUIS-co co-STAN-za, non in-ten-SI-TA",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I practice with what I have",
+      "italian": "Studio con quello che ho, senza aspettare",
+      "transliteration": "STU-dio con quel-lo che HO, SEN-za as-pet-TAR-e",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I learn from my mistakes",
+      "italian": "Imparo dai miei errori, davvero",
+      "transliteration": "iM-pa-ro dai miei e-RRO-ri, DA-ve-ro",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Today I focus on one skill",
+      "italian": "Oggi mi concentro su un solo aspetto",
+      "transliteration": "OG-gi mi con-CEN-tro su un so-lo as-PET-to",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I keep going when I forget",
+      "italian": "Quando mi blocco, riparto da capo",
+      "transliteration": "QUAN-do mi BLOC-co, ri-PAR-to da CA-po",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I turn feedback into action",
+      "italian": "Trasformo i consigli in passi concreti",
+      "transliteration": "tras-FOR-mo i con-SI-gli in pas-SI con-CRE-ti",
+      "category": "Growth",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I need one new idea today.",
+      "italian": "Mi serve una sola idea nuova oggi.",
+      "transliteration": "Mi serve uN' soLa iDEA nuoVA OGgi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "A mistake teaches me what to do.",
+      "italian": "Un errore mi insegna cosa fare.",
+      "transliteration": "Un eRROre mi inSEGna coSA faRE.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I start talking, then writing follows.",
+      "italian": "Inizio a parlare, poi scrivo.",
+      "transliteration": "InIzo a paRLAre, poi SCRIvo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I listen to the room, then write.",
+      "italian": "Ascolto la stanza, poi scrivo.",
+      "transliteration": "A sCOLto la STANza, poi SCRIvo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Fresh coffee, fresh thoughts, let’s go.",
+      "italian": "Un caffè nuovo, pensieri nuovi, andiamo.",
+      "transliteration": "Un cafFÈ NUOvo, penSIeRi NUOvi, ANdiamo.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I ask a friend for one question.",
+      "italian": "Chiedo a un amico una sola domanda.",
+      "transliteration": "CHieDo a un aMIco uNA SOla domANda.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I borrow a rhythm from street sounds.",
+      "italian": "Prendo un ritmo dai rumori della strada.",
+      "transliteration": "PRenDo un RItmo dai RUmoRi delLA STRAda.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I give myself permission to slow.",
+      "italian": "Mi do il permesso di rallentare.",
+      "transliteration": "Mi do il PER-MES-so di ral-LEN-tare.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "My breath is my anchor now.",
+      "italian": "Il mio respiro è la mia ancora adesso.",
+      "transliteration": "Il mi-o reSPI-ro è la mi-a AN-co-ra ades-so.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I turn toward calm, gently.",
+      "italian": "Mi giro verso la calma, con dolcezza.",
+      "transliteration": "Mi gi-ro ver-so la CAL-ma, con dol-C EZ-za.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I listen to silence for a second.",
+      "italian": "Ascolto il silenzio per un attimo.",
+      "transliteration": "A-scol-to il si-LEN-zio per un AT-ti-mo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I soften my hands, not just thoughts.",
+      "italian": "Ammorbidisco le mani, non solo i pensieri.",
+      "transliteration": "Am-mor-BI-disco le ma-NI, non so-lo i pen-SIE-ri.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I choose ease over pressure today.",
+      "italian": "Oggi scelgo la facilità invece della pressione.",
+      "transliteration": "Og-gi SCEL-go la fa-ci-LI-ta in-ve-ce del-la pres-SIO-ne.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I let the moment be imperfect.",
+      "italian": "Permetto che questo momento sia imperfetto.",
+      "transliteration": "Per-met-to che que-sto MO-men-to sia im-per-FET-to.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I want to transfer money right now",
+      "italian": "Voglio fare un bonifico subito, adesso",
+      "transliteration": "Voglio faRE un BO-nif-i-co SU-bi-to, a-desso",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Can I send money by bank transfer?",
+      "italian": "Posso inviare denaro con bonifico bancario?",
+      "transliteration": "Pos-so in-VIA-re de-na-ro con bo-ni-fi-co ban-ca-rio?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "What are the fees for transfers?",
+      "italian": "Quali sono le commissioni per i bonifici?",
+      "transliteration": "Qua-li SO-no le com-MIS-sio-ni per i bo-ni-fi-chi?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Is there a limit on my card payments?",
+      "italian": "C’è un limite per i pagamenti con la carta?",
+      "transliteration": "Cè un LI-mi-te per i pa-ga-men-ti con la CAR-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "How do I check my account balance?",
+      "italian": "Come posso controllare il saldo del conto?",
+      "transliteration": "Co-me pos-so con-TROl-la-re il SAL-do del CON-to?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Can I change my spending limit?",
+      "italian": "Posso modificare il limite di spesa?",
+      "transliteration": "Pos-so mo-DI-fi-ca-re il LI-mi-te di spe-sa?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "My card payment was declined, please help",
+      "italian": "Il pagamento con la carta è stato rifiutato, mi aiuta?",
+      "transliteration": "Il pa-ga-men-to con la CAR-ta è STA-to ri-FIu-ta-to, mi AIu-ta?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Can I see today’s menu, please?",
+      "italian": "Posso vedere il menu di oggi, per favore?",
+      "transliteration": "Posso VEDE re il meNU di OGgi, per FAVore?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "What’s your most popular pizza?",
+      "italian": "Qual è la vostra pizza più richiesta?",
+      "transliteration": "Qual è la VOstra PITsa più richIEsta?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’d like it well done, please.",
+      "italian": "Lo prendo ben cotto, per favore.",
+      "transliteration": "Lo PRE ndo ben COTto, per FAvo re.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "What do you recommend for vegetarians?",
+      "italian": "Cosa consigliate per chi è vegetariano?",
+      "transliteration": "COsa conSIGliate per chi è vegeTAriANO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Can I get a doggy bag?",
+      "italian": "Potrei avere una scatola per portarlo via?",
+      "transliteration": "POTrei avEre una SCATo la per por TARlo via?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Is tap water okay here?",
+      "italian": "Va bene l’acqua del rubinetto?",
+      "transliteration": "Va BEne l’ACqua del ruBI netto?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Do you have anything allergy-friendly?",
+      "italian": "Avete piatti adatti alle allergie?",
+      "transliteration": "Avete PIat ti adATti alLE ALlergie?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’ll call even if it scares me.",
+      "italian": "Chiamo anche se mi fa paura.",
+      "transliteration": "Kialo anke se mi fa PAU-ra.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Say it, then let it go.",
+      "italian": "Lo dico, poi lascio andare.",
+      "transliteration": "Lo DI-ko, poi LAS-sio an-dà-re.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I can pause and still be brave.",
+      "italian": "Posso fermarmi un attimo, e restare coraggioso.",
+      "transliteration": "POS-so FER-mar-mi un at-ti-mo, e re-STÀ-re ko-raG-gi-o-so.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I choose truth over image.",
+      "italian": "Scelgo la verità invece dell’immagine.",
+      "transliteration": "Skèl-go la ve-RAH-ta in-ve-CE dell-im-MAH-gi-ne.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’ll protect my energy, calmly.",
+      "italian": "Difendo la mia energia, con calma.",
+      "transliteration": "DI-fen-do la mia e-ner-JA, con KAL-ma.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’ll walk in, no more hiding.",
+      "italian": "Entro senza nascondermi ancora.",
+      "transliteration": "En-trò SEN-za nas-kon-DER-mi an-kò-ra.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’ll ask the question I avoid.",
+      "italian": "Chiedo quella cosa che rimando.",
+      "transliteration": "KIE-do quel-la KO-sa ke ri-MAN-do.",
+      "category": "Courage",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’m running late for my shift.",
+      "italian": "Sto arrivando tardi per il mio turno.",
+      "transliteration": "Sto arRIVAnDO TARdi per il mio TURno.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Can you grant me temporary access?",
+      "italian": "Puoi darmi accesso temporaneo, per favore?",
+      "transliteration": "PuoI darmi acCESso teMPOraNEo, per faVOre?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I need help with this printer.",
+      "italian": "Mi dai una mano con questa stampante?",
+      "transliteration": "Mi dai una maNO con QUEsta stamPANte?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Do we have any open roles?",
+      "italian": "Abbiamo posizioni aperte in questo periodo?",
+      "transliteration": "AbBIaMO poSIzioNI aPERte in queSTO peRIOdo?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Who handles invoices for this project?",
+      "italian": "Chi si occupa delle fatture per questo progetto?",
+      "transliteration": "Chi si ocCUpa delle FATture per queSTO proGETto?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "Can I join the Zoom from here?",
+      "italian": "Posso collegarmi su Zoom da qui?",
+      "transliteration": "Posso colLEgarMI su ZOOM da QUI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I’ll update the ticket after this call.",
+      "italian": "Aggiorno il ticket dopo questa chiamata.",
+      "transliteration": "AgGiorNO il tickET doPO queSTa chiaMAta.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T16:30:20.991974"
     }
   ],
-  "last_updated": "2026-12-25T17:17:31.931731"
+  "last_updated": "2026-12-26T16:30:20.991974"
 }
