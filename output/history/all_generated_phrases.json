@@ -36359,7 +36359,399 @@
       "transliteration": "AgGiorNO il tickET doPO queSTa chiaMAta.",
       "category": "Work & Office",
       "generated_at": "2026-12-26T16:30:20.991974"
+    },
+    {
+      "english": "I completely agree with your take.",
+      "italian": "Sono pienamente d'accordo con la tua idea.",
+      "transliteration": "Sono pienamente dACcordo con la tua IDEa.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "That makes sense to me.",
+      "italian": "Mi sembra sensato, quello che dici.",
+      "transliteration": "Mi sembra SENsato, quelLO che dici.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I think you’re spot on here.",
+      "italian": "Secondo me, sei proprio nel giusto.",
+      "transliteration": "SeCONdo me, sei proPRIO nel GINusto.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "We can agree to disagree, though.",
+      "italian": "Possiamo anche non vederla allo stesso modo.",
+      "transliteration": "POSsiamo anCHE non vederla alLO stesso MOdo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I’m not convinced, but I get it.",
+      "italian": "Non sono convinto, però capisco il punto.",
+      "transliteration": "Non soNO conVINto, PERO capISCO il PUNto.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I disagree, and here’s why.",
+      "italian": "Non sono d'accordo, e ti dico il motivo.",
+      "transliteration": "Non soNO dACcordo, e ti dICO il MOtiVO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I hear you, but I’m still unsure.",
+      "italian": "Ti capisco, ma resto ancora incerto.",
+      "transliteration": "Ti CAPisco, ma reSTO anCOra inCERto.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Can I call you in five?",
+      "italian": "Posso chiamarti tra cinque minuti?",
+      "transliteration": "POSSO chiamarti TRA cinque minuti?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Please hold, I’ll answer now.",
+      "italian": "Un attimo, rispondo subito.",
+      "transliteration": "UN attimo, RISpondo SUBITO.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I’m texting you the details.",
+      "italian": "Ti mando un messaggio con i dettagli.",
+      "transliteration": "Ti MANdo un messaggio con i DETTAGLI.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Did you see my last message?",
+      "italian": "Hai visto l’ultimo messaggio che ti ho inviato?",
+      "transliteration": "Hai VISTO l’ULtimo messaggio che ti ho INVIato?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Send me a screenshot of that.",
+      "italian": "Mandami uno screenshot di quello.",
+      "transliteration": "MANDami uno SChermSHOT di quello.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I just texted, let me know.",
+      "italian": "Ho appena scritto, fammi sapere.",
+      "transliteration": "Ho APpena SCRITto, FAMmi sapere.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "What time can you talk?",
+      "italian": "A che ora possiamo sentirci?",
+      "transliteration": "A che ORA possiamo SENtirci?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Steal a sound, turn it into design",
+      "italian": "Ruba un suono, trasformalo in un design.",
+      "transliteration": "RUB-a un SUO-no, TRAS-for-ma-lo in un de-SAIN.",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "What if your kitchen is the studio?",
+      "italian": "E se la cucina diventasse il tuo studio, oggi?",
+      "transliteration": "E se la KUI-zing-na di-VEN-tas-se il tuo STU-dee-oh, OG-gii?",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Start with a small mess, not perfection",
+      "italian": "Inizia con un piccolo disordine, non con la perfezione.",
+      "transliteration": "in-I-zia con un PIC-co-lo dis-or-DI-ne, non con la per-fe-ZIO-ne.",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Write one sentence, then twist it",
+      "italian": "Scrivi una frase sola, poi capovolgila.",
+      "transliteration": "SKRI-vi u-na FRA-ze so-la, poi ka-po-vol-JI-la.",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Turn your commute into idea hunting",
+      "italian": "Durante il tragitto, caccia le idee ovunque.",
+      "transliteration": "DU-ran-te il tra-GIT-to, CAC-cia le i-DEE O-vun-que.",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Ask, what would I do tomorrow?",
+      "italian": "Chiediti cosa faresti domani, con quella stessa idea.",
+      "transliteration": "KIE-de-ti CO-sa fa-RES-ti DO-ma-ni, kon quel-la STES-sa i-DEE-a.",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Use three textures, describe how they feel",
+      "italian": "Scegli tre texture, e descrivi come ti fanno sentire.",
+      "transliteration": "SCHel-gi TRE TES-tu-re, e de-SKRIV-i KO-me ti FAN-no sen-TI-re.",
+      "category": "Creativity",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Thank you for the warm kindness",
+      "italian": "Grazie per la gentilezza che mi hai donato.",
+      "transliteration": "Grazie per la gentilezza che mi HAIdonato.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I really needed your encouragement",
+      "italian": "Ho davvero avuto bisogno della tua incoraggiamento.",
+      "transliteration": "Oh davVERO avuto BIsoGNO della tua inCORaGGiaMEnto.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Thanks for cheering me up today",
+      "italian": "Grazie per avermi tirato su oggi.",
+      "transliteration": "Grazie per aVERmi tiRAto SU ogGI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "You made things feel doable",
+      "italian": "Hai reso tutto più fattibile, davvero.",
+      "transliteration": "HAI reSO tutTO più fatTIbiLE, DAVvero.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Thanks for your honest feedback",
+      "italian": "Grazie per il tuo feedback sincero.",
+      "transliteration": "Grazie per il tuo fiDBaCk SINceRO.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I’m grateful for your quick honesty",
+      "italian": "Ti ringrazio per la tua sincerità immediata.",
+      "transliteration": "ti rinGRAzio per la tua sinceRITA iMMEdiata.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "You helped me stay steady",
+      "italian": "Mi hai aiutato a restare con i piedi per terra.",
+      "transliteration": "mi hai aiuTATO a REstaRE con i pieDI per TERra.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I do the uncomfortable thing first.",
+      "italian": "Faccio la cosa scomoda prima, punto.",
+      "transliteration": "Faccio la COsa scomoda PRIma, punTO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I replace doubt with one small action.",
+      "italian": "Sostituisco il dubbio con una sola azione piccola.",
+      "transliteration": "SOSTItuisco il DUBbio con uNA soLa aZIONE picCOLA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I clean one corner, feel lighter.",
+      "italian": "Puro una sola cosa, un angolo alla volta, e mi sento più leggero.",
+      "transliteration": "PUro uNA soLa coSA, un ANGOlo al VOLta, e mi SENTo più LIEgero.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I say no without overexplaining.",
+      "italian": "Dico di no, senza spiegare troppo.",
+      "transliteration": "DICo di NO, senZA spIEgare TROPpo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I practice one skill on purpose.",
+      "italian": "Alleno una singola abilità, con intenzione.",
+      "transliteration": "ALleNo uNA sinGOla aBIlità, con inTENzione.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I keep my focus, no multitasking.",
+      "italian": "Mi concentro, niente multitasking oggi.",
+      "transliteration": "Mi conCENtro, NIente mulTiTASKing OGgi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I ask, what’s the next best step?",
+      "italian": "Mi chiedo qual è il passo successivo migliore.",
+      "transliteration": "Mi CHIEdo qual è il PASso sucCESsivo MIgliore.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Do I need a ticket for transfers?",
+      "italian": "Per i cambi, serve un biglietto?",
+      "transliteration": "per i cam-BI, SER-ve un BI-glieT-to?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "What time is the last train?",
+      "italian": "A che ora parte l'ultimo treno?",
+      "transliteration": "a che O-ra PAR-te l'UL-ti-mo TRE-no?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Can I buy a ticket on the bus?",
+      "italian": "Posso comprare il biglietto sull'autobus?",
+      "transliteration": "POsso com-PRA-re il BI-glieT-to sul-l'au-to-bus?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Is there a conductor checking tickets?",
+      "italian": "C'è un controllore che verifica i biglietti?",
+      "transliteration": "c'e un con-trol-LÖ-re che VER-i-fi-ca i BI-glieT-ti?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Does this line stop at central station?",
+      "italian": "Questa linea ferma alla stazione centrale?",
+      "transliteration": "QUES-ta LI-ne-a FER-ma al-la sta-ZIO-ne cen-TRA-le?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "How long is the ride to downtown?",
+      "italian": "Quanto ci vuole per arrivare al centro?",
+      "transliteration": "quan-to ci VO-le per ar-ri-VAR-e al CEN-tro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Is there a transfer to the subway?",
+      "italian": "Devo cambiare con la metropolitana?",
+      "transliteration": "DE-v o cam-BI-a-re kon la me-tro-po-LI-ta-na?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I’m letting it go, for good.",
+      "italian": "Sto lasciando perdere, per davvero.",
+      "transliteration": "sto la-SCIAN-do per-de-re, per da-VVE-ro",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I forgive you, but I’ll heal too.",
+      "italian": "Ti perdono, ma devo anche guarire.",
+      "transliteration": "ti PER-dO-no, ma DE-vo an-che gua-RI-re",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "You don’t have to earn forgiveness.",
+      "italian": "Non devi guadagnarti il perdono a tutti i costi.",
+      "transliteration": "non DE-vi gua-dan-ñar-ti il per-DÓ-no a tutti i KÓ-sti",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I can move on, with you or not.",
+      "italian": "Posso andare avanti, con te o senza.",
+      "transliteration": "pos-so an-da-re a-VAN-ti, con te o SEN-za",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Let’s drop the harsh words now.",
+      "italian": "Buttiamo via le parole dure adesso.",
+      "transliteration": "bu-TTia-mo via le PAR-o-le DU-re aDÈS-so",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I forgive you, and I keep my dignity.",
+      "italian": "Ti perdono, e mantengo la mia dignità.",
+      "transliteration": "ti PER-dO-no, e man-TÈN-go la mia diGNI-TA",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I’m not holding this against you.",
+      "italian": "Non ti tengo questo addosso.",
+      "transliteration": "non ti TÈN-go que-sto ad-DÓs-so",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Let s plan the timing around traffic.",
+      "italian": "Facciamo i tempi in base al traffico, ok?",
+      "transliteration": "Facc iamo i tempi in base al TRAFFICO, ok?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I suggest we start with a coffee.",
+      "italian": "Io propongo di cominciare con un caffè, poi vediamo.",
+      "transliteration": "Io pro pòngo di cominciare con un Caffè, poi vediamo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "What time do we need to arrive?",
+      "italian": "A che ora dobbiamo arrivare per essere puntuali?",
+      "transliteration": "A che ORA dobbiamo ARrivare per essere punTUAli",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "We should book a driver if needed.",
+      "italian": "Se serve, possiamo prenotare un autista.",
+      "transliteration": "Se SERve, pos siamo prenoTAre un auTISTA",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I m thinking about the evening vibe.",
+      "italian": "Secondo me, scegliamo un posto con l atmosfera serale.",
+      "transliteration": "SeCONdo me, sce gliamo un POSto con l atMOsfera seRAle",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Do we want a museum or the market?",
+      "italian": "Preferisci il museo o il mercato, che facciamo?",
+      "transliteration": "Pre fe risci il MUseo o il MERcato, che FACciamo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "Let s add a short break mid-day.",
+      "italian": "Mettiamo una pausa breve a metà giornata.",
+      "transliteration": "METtiamo una PAU sa breve a metà giorNA ta",
+      "category": "Making Plans",
+      "generated_at": "2026-12-27T17:01:14.333943"
     }
   ],
-  "last_updated": "2026-12-26T16:30:20.991974"
+  "last_updated": "2026-12-27T17:01:14.333943"
 }
