@@ -36751,7 +36751,399 @@
       "transliteration": "METtiamo una PAU sa breve a metà giorNA ta",
       "category": "Making Plans",
       "generated_at": "2026-12-27T17:01:14.333943"
+    },
+    {
+      "english": "I trade rush for steady focus.",
+      "italian": "Scambio la fretta con una concentrazione stabile.",
+      "transliteration": "SCambio la FRETta con una conCENtrazione staBILE.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Hands still, heart calmer, now.",
+      "italian": "Mani ferme, cuore più calmo, adesso.",
+      "transliteration": "MAni FERme, CUOre più CALmo, aDESSO.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I pause, then I act kinder.",
+      "italian": "Faccio una pausa, poi agisco con più gentilezza.",
+      "transliteration": "FACcio una PAUsa, poi AGis c o con più genTIleZza.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I soften my shoulders and listen.",
+      "italian": "Ammorbidisco le spalle e ascolto.",
+      "transliteration": "amMORbi dis co le SPALle e aSCOlto.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "One breath helps, no need to force.",
+      "italian": "Un respiro aiuta, non devo forzare.",
+      "transliteration": "Un reSPIro aiUta, non DEvo forZARE.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I balance input with real rest.",
+      "italian": "Bilancio gli input con un vero riposo.",
+      "transliteration": "BiLANcio gli inPUT con un VERO riPOSO.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "My jaw relaxes, my mind follows.",
+      "italian": "La mia mascella si rilassa, e la mente segue.",
+      "transliteration": "La mia MAScel la si riLASsa, e la MEnte SEgue.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I start coffee, then tidy fast.",
+      "italian": "Accendo il caffè, poi metto a posto in fretta.",
+      "transliteration": "accendo il caffè, poi metto a POSTO in FRETTA",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I shower quickly, no rush, just steam.",
+      "italian": "Faccio una doccia veloce, con calma, solo vapore.",
+      "transliteration": "FACcio una DOCcia VEloce, con CALma, soLO VApore",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I put my shoes away neatly.",
+      "italian": "Rimetto le scarpe al loro posto, ordinato.",
+      "transliteration": "riMETto le SCARpe al loRO POSto, ORdiNATo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I wipe the counter before lunch.",
+      "italian": "Pulisco il piano di lavoro prima di pranzo.",
+      "transliteration": "puLIscio il pIAno di LAvoRo priMA di pranZO",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I check the weather before deciding.",
+      "italian": "Guardo le previsioni meteo prima di decidere.",
+      "transliteration": "GUARdo le preVIsioNI METeo priMA di deCIdeRe",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I grab a snack for later.",
+      "italian": "Prendo uno spuntino per dopo, così sono tranquillo.",
+      "transliteration": "PRENdo uno SPUNtino per DOpo, così soNO tranQUILlo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I drink water while I brush.",
+      "italian": "Bevo un po' d'acqua mentre mi lavo i denti.",
+      "transliteration": "BEvo un po' dACqua MENtre mi laVO i denTI",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Where can I buy duty free?",
+      "italian": "Dove posso comprare il duty free?",
+      "transliteration": "Dove posso COMPRARE il duty FREE?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "How much is a taxi to town?",
+      "italian": "Quanto costa un taxi per il centro?",
+      "transliteration": "QUANTo COSTA un TAXI per il CENTro?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Is there a baggage storage service?",
+      "italian": "C’è un deposito bagagli qui?",
+      "transliteration": "Ce UN dePOSIto BagaGLI qui?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Do I need to weigh my bag?",
+      "italian": "Devo pesare il bagaglio qui?",
+      "transliteration": "DeVEstO peSARE il baGAGlio qui?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Where is the airline lounge?",
+      "italian": "Dov’è la lounge della compagnia aerea?",
+      "transliteration": "DOVe la LOUNGE della COMPagnia AERea?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Can I change my seat?",
+      "italian": "Posso cambiare il posto sul volo?",
+      "transliteration": "POSso CAMbiare il POSto sul VOlo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "My passport name is wrong, help.",
+      "italian": "Il mio nome sul passaporto non è corretto.",
+      "transliteration": "Il mio NOme sul paSSAPorto NON e corRETTo.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Is it on sale until today?",
+      "italian": "È in sconto fino a oggi?",
+      "transliteration": "È in SCONto fino a OGGI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Can I check the exchange policy?",
+      "italian": "Posso sapere come funziona il cambio?",
+      "transliteration": "POSso SApe re come FUNziona il CAMbio?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "How long is the return window?",
+      "italian": "Per quanto tempo posso restituire?",
+      "transliteration": "Per QUANto TEMpo POSso reSTITui re?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Is there an extra discount with membership?",
+      "italian": "C'è uno sconto extra con la tessera?",
+      "transliteration": "C'è uno SCONto EXtra con la TESse ra?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Are there any clearance items today?",
+      "italian": "Avete articoli in svendita oggi?",
+      "transliteration": "Avete arTIcoli in SVENdita OGGI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Can I get a smaller size instead?",
+      "italian": "Avete questo in una taglia più piccola?",
+      "transliteration": "Avete QUEsto in una TAGlia PIÙ piccoLA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Where is the best value option?",
+      "italian": "Qual è l'offerta migliore per me?",
+      "transliteration": "QUAL è l'OFfer ta MIGlio re per ME?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Thank you for your quick response.",
+      "italian": "Grazie per la tua risposta veloce, davvero.",
+      "transliteration": "gra-tsie per la TU-a RIS-post-a VE-lo-che, da-VE-ro",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You made this so much easier for me.",
+      "italian": "Mi hai fatto tutto molto più facile, grazie.",
+      "transliteration": "mi hai FAT-to tut-to MOL-to piu fa-CI-le, gra-tsie",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I’m grateful you remembered that.",
+      "italian": "Sono davvero grato che te ne sei ricordato.",
+      "transliteration": "so-no da-VE-ro gra-to che te-ne sei ri-COR-da-to",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Thanks for speaking so kindly to me.",
+      "italian": "Grazie per avermi parlato con tanta gentilezza.",
+      "transliteration": "gra-tsie per a-ver-mi par-la-to con TAN-ta gen-ti-LI-tsha",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "That was thoughtful, I really notice.",
+      "italian": "È stato molto premuroso, lo apprezzo davvero.",
+      "transliteration": "e sta-to MOL-to pre-MU-ro-so, lo ap-prez-zo da-VE-ro",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "No problem, I appreciate your effort.",
+      "italian": "Tranquillo, apprezzo davvero lo sforzo che hai fatto.",
+      "transliteration": "tran-KUIL-lo, ap-prez-zo da-VE-ro lo SFOR-tso che hai FA-to",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Thanks for checking the details with me.",
+      "italian": "Grazie per aver controllato tutto insieme a me.",
+      "transliteration": "gra-tsie per a-ver con-TROl-la-to tut-to in-SIE-me a me",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You tell me the truth gently.",
+      "italian": "Mi dici la verità, sempre con delicatezza.",
+      "transliteration": "Mi d i c i la VERITà, sempre con delicAtezza.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "We disagree, and we stay close.",
+      "italian": "Anche se litighiamo, restiamo vicini.",
+      "transliteration": "Anche se litighiamo, restiamo VICI ni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You protect my peace.",
+      "italian": "Proteggi la mia serenità.",
+      "transliteration": "Pro t eg g i la mia seRE ni tà.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You check in when it matters.",
+      "italian": "Ti fai sentire quando conta davvero.",
+      "transliteration": "Ti fai SEN ti re quan do CON ta DAV VE ro.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You always get my vibe.",
+      "italian": "Intuisci sempre il mio mood.",
+      "transliteration": "In tui SI sci sem pre il mio MOOD.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You cheer me on, not just talk.",
+      "italian": "Mi sostieni davvero, non solo a parole.",
+      "transliteration": "Mi soSTIe ni davV E ro, non solo a paROLE.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "You bring me back to myself.",
+      "italian": "Mi rimetti a fuoco quando perdo il filo.",
+      "transliteration": "Mi rimET ti a FUo co quan do PER do il FI lo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Do you have fresh scones?",
+      "italian": "Avete degli scones freschi?",
+      "transliteration": "Avete degli SCONES freschi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "I’d like a croissant with jam.",
+      "italian": "Vorrei un croissant con la marmellata.",
+      "transliteration": "Vorrei un CROISSANT con la mar-MEL-la-ta.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Is your tiramisu homemade today?",
+      "italian": "Il vostro tiramisù è fatto in casa oggi?",
+      "transliteration": "Il vostro ti-ra-mi-SU è fat-to in ca-SA oggi?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Can I get a latte macchiato?",
+      "italian": "Posso prendere un latte macchiato?",
+      "transliteration": "Posso pren-DE-re un LAT-te mac-CHIA-to?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "What’s the best thing with espresso?",
+      "italian": "Cosa consigliate con un espresso?",
+      "transliteration": "Cosa con-SI-gliA-te con un es-PRES-so?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Do you have soy milk for coffee?",
+      "italian": "Avete latte di soia per il caffè?",
+      "transliteration": "Avete LAT-te di SOI-a per il CAF-fè?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Can I try a cannoli today, please?",
+      "italian": "Posso assaggiare un cannolo oggi, per favore?",
+      "transliteration": "Posso as-SAG-gia-re un can-NO-lo OGGI, per faVO-re?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Keep going, even mid-stress.",
+      "italian": "Continua, anche mentre sei sotto stress.",
+      "transliteration": "Con-TI-nu-a, an-che MEN-tre sei sot-to stress.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Strength is staying kind under pressure.",
+      "italian": "La forza è restare gentili anche sotto pressione.",
+      "transliteration": "La FOR-za è re-sta-re GEN-ti-li an-che sot-to PRES-sio-ne.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Say no, then breathe and move.",
+      "italian": "Di no, poi respira e vai avanti.",
+      "transliteration": "Di NO, poi res-pi-ra e va-i a-van-ti.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Do the next right thing, quickly.",
+      "italian": "Fai la prossima cosa giusta, adesso.",
+      "transliteration": "FAI la pros-si-ma CO-sa giu-sta, A-dès-so.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Ask one question, get unstuck.",
+      "italian": "Fai una sola domanda, poi sblocca tutto.",
+      "transliteration": "FAI u-na SO-la do-man-da, poi sbloc-ca TUT-to.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Hold your ground, softly but firm.",
+      "italian": "Tieniti fermo, con gentilezza ma con fermezza.",
+      "transliteration": "TÈ-ni-ti FER-mo, con gen-ti-LÈz-za ma con FER-mez-za.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
+    },
+    {
+      "english": "Choose progress over proving yourself today.",
+      "italian": "Scegli il progresso, non il bisogno di dimostrare.",
+      "transliteration": "SCE-gli il PRO-gres-so, non il bi-so-gnO di di-MO-stra-re.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:54:17.495777"
     }
   ],
-  "last_updated": "2026-12-27T17:01:14.333943"
+  "last_updated": "2026-12-28T20:54:17.495777"
 }
