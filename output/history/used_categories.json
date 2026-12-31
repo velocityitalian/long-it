@@ -1671,7 +1671,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T17:45:09.231773"
+  "last_updated": "2026-12-31T17:58:28.577250"
 }
