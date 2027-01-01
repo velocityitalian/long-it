@@ -38319,7 +38319,399 @@
       "transliteration": "La speRANza mi DICE, PROva di nuoVO doMANi",
       "category": "Hope",
       "generated_at": "2026-12-31T17:58:28.557719"
+    },
+    {
+      "english": "Is there a family heirloom involved?",
+      "italian": "C’è un oggetto di famiglia che si tramanda?",
+      "transliteration": "CE un OGGEtto di FAmiGLIA che si TRAManDA?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "What do you do to prepare at home?",
+      "italian": "Prima, cosa fate a casa per prepararvi?",
+      "transliteration": "PRIma, COsa FAte a CA sa per prePAraRvi?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Who leads the group during the tradition?",
+      "italian": "Chi guida il gruppo durante la tradizione?",
+      "transliteration": "CHI GUIda il GRUPpo duRANte la traDIzione?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Do people visit anyone special beforehand?",
+      "italian": "Vi sono visite a persone care, prima dell’evento?",
+      "transliteration": "VI soNO VIsite a PERsone caRE, PRIma dell’EVENTO?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Is it mostly inside, or outside?",
+      "italian": "È più dentro casa o si fa all’aperto?",
+      "transliteration": "È PIÙ denTRO caSA o si FA alL’aPERto?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Do you have a motto or saying?",
+      "italian": "Esiste una frase tipica che si ripete?",
+      "transliteration": "eSIste uNA FRAse TIpiCA che si riPEte?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "What time does it usually start?",
+      "italian": "A che ora comincia di solito?",
+      "transliteration": "A che ORA comINcia di SOliTo?",
+      "category": "Cultural Traditions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I feel calm, but on alert.",
+      "italian": "Mi sento calmo, ma sono in allerta.",
+      "transliteration": "Mi sento calMO, ma SOno in alLERTA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Right now, I'm feeling torn inside.",
+      "italian": "Adesso mi sento davvero diviso dentro.",
+      "transliteration": "AdESso mi sento davVERO diVIso denTRO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I can't stop feeling disappointed.",
+      "italian": "Non riesco a smettere di sentirmi deluso.",
+      "transliteration": "Non rieSCO a smeTTRE di senTIRmi deLUso.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I feel lonely even when I'm with people.",
+      "italian": "Mi sento sola anche quando sono con altri.",
+      "transliteration": "Mi senTO SOla anCHE quanDO SOno con ALtri.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I’m scared, but I’m still trying.",
+      "italian": "Ho paura, ma continuo a provarci.",
+      "transliteration": "HO PAuRA, ma conTIno a proVARci.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I feel strangely motivated today.",
+      "italian": "Oggi mi sento stranamente motivato.",
+      "transliteration": "OGgi mi senTO straNaMENte moTIVAto.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I’m holding back tears right now.",
+      "italian": "Sto trattenendo le lacrime in questo momento.",
+      "transliteration": "Sto tratTENenDO le LAcrime in queSTO moMENTO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I have a deadline tomorrow, too.",
+      "italian": "Ho una scadenza anche domani, purtroppo.",
+      "transliteration": "o una SCADENZA an-che DO-mani, pur-TROP-po",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Can you add me to the thread?",
+      "italian": "Puoi aggiungermi alla chat, per favore?",
+      "transliteration": "PO-i aG-GiunGER-mi al-la CHAT, per FAvo-re",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I can’t find the right document.",
+      "italian": "Non riesco a trovare il documento giusto.",
+      "transliteration": "non RIE-sco a TRO-va-re il do-cu-MEN-to GIU-sto",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Please mark this as urgent.",
+      "italian": "Per favore, segna questa richiesta come urgente.",
+      "transliteration": "per FAvo-re, SEG-na que-sta RICHie-sta co-me UR-gen-te",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Where’s the copier manual?",
+      "italian": "Dov’è il manuale della fotocopiatrice?",
+      "transliteration": "do-ve il ma-NU-a-le del-la fo-to-co-pi-a-tri-ce",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I need to print one more page.",
+      "italian": "Devo stampare un’altra pagina sola.",
+      "transliteration": "de-VO stam-pa-re unAL-tra pa-GI-na SO-la",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "The printer keeps jamming.",
+      "italian": "La stampante continua a incepparsi.",
+      "transliteration": "la stam-PAN-te con-TI-nu-a a in-Cep-par-si",
+      "category": "Work & Office",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I need a statement for taxes",
+      "italian": "Ho bisogno dell estratto conto per le tasse.",
+      "transliteration": "oh HO bisogno dell EST rat-to CON-to per le TASSE",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Can I pay with my debit card",
+      "italian": "Posso pagare con la mia carta di debito?",
+      "transliteration": "POS-so PA-gare con la mia KART-a di de-BE-to",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Do you offer a student account",
+      "italian": "Avete un conto per studenti, per favore?",
+      "transliteration": "a-VE-te un CON-to per STU-den-ti, per faVO-re",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I want to close my account",
+      "italian": "Vorrei chiudere il mio conto.",
+      "transliteration": "vor-rei KJU-de-re il mio CON-to",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I need cash without contactless fees",
+      "italian": "Cerco un bancomat con commissioni basse per prelevare.",
+      "transliteration": "CER-co un ban-COM-at con com-mis-SIO-ni BAS-se per pre-le-VAR-e",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Are foreign card purchases charged extra",
+      "italian": "Le spese con carta all estero hanno costi extra?",
+      "transliteration": "le SPE-se con KAR-ta all ES-te-ro han-no COST-i ex-TRA",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Can I withdraw cash at the counter",
+      "italian": "Posso prelevare in cassa, per favore?",
+      "transliteration": "POS-so pre-le-VAR-e in CAS-sa, per faVO-re",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I breathe in, I release the rest.",
+      "italian": "Inspiro, e lascio andare il resto.",
+      "transliteration": "InSPiro, e laSCIO anDAre il REsto.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Soft eyes, steady heart, right now.",
+      "italian": "Occhi morbidi, cuore stabile, adesso.",
+      "transliteration": "OCchi MORbidi, CUOre STAibile, aDESSO.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "This feeling is weather, not fate.",
+      "italian": "Questa sensazione è meteo, non destino.",
+      "transliteration": "QueSTA senSAzione è MEteo, non DEStino.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I let my thoughts pass like cars.",
+      "italian": "Lascio passare i pensieri, come auto.",
+      "transliteration": "laSCIO pasSAre i penSIeri, COme auTO.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I put my worries on mute, briefly.",
+      "italian": "Metto le preoccupazioni in silenzio, per un attimo.",
+      "transliteration": "MEtto le preoccuPAZioni in siLENZio, per un atTIMo.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I choose one gentle next step.",
+      "italian": "Scelgo il prossimo passo, con gentilezza.",
+      "transliteration": "SCELgo il PROssimo PASso, con genTiLEZza.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I trust I can handle this.",
+      "italian": "Fidati, posso gestire anche questo.",
+      "transliteration": "FiDAti, POSso geSTIre anCHE queSTo.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I grow by trying in public",
+      "italian": "Cresco provando anche davanti agli altri,",
+      "transliteration": "KRESco PROvando ANche daVANTI agli ALtri",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I turn setbacks into data",
+      "italian": "Trasformo gli intoppi in dati,",
+      "transliteration": "traSFORmo gli INtoppi in DATI",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I build skill from small repairs",
+      "italian": "Rimetto insieme le frasi, un pezzo alla volta,",
+      "transliteration": "riMETto inSIeme le FRAzi, un PEZZo ALla VOLta",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I practice fear, then keep going",
+      "italian": "Prendo paura in mano, e continuo,",
+      "transliteration": "PRENdo PAUra in MANo, e konTInuo",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I learn faster by repeating with meaning",
+      "italian": "Ripeto con intenzione, non solo con memoria,",
+      "transliteration": "riPEto kon inTENzione, non soLO kon meMOria",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Today I choose effort over perfection",
+      "italian": "Oggi scelgo lo sforzo, non la perfezione,",
+      "transliteration": "OGgi SCElgo lo SFORzo, non la perFEzione",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I notice patterns, not just mistakes",
+      "italian": "Vedo i miei schemi, non solo gli errori,",
+      "transliteration": "VEdo i MIEi SChEmi, non soLO gli erRORi",
+      "category": "Growth",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "What do you have for breakfast?",
+      "italian": "Cosa avete per colazione?",
+      "transliteration": "COsa avETe per colaZIOne?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Is this dish spicy?",
+      "italian": "Questo piatto è piccante?",
+      "transliteration": "QUESto PIATto è piCANte?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Could I see the vegetarian pizza?",
+      "italian": "Posso vedere la pizza vegetariana?",
+      "transliteration": "POSso VEdeRe la PIZza VEgeTAriAna?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I’ll start with an appetizer.",
+      "italian": "Inizio con un antipasto, grazie.",
+      "transliteration": "IÑiZio CON un anTIpaSTO, GRAzie.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "What’s the house red wine?",
+      "italian": "Qual è il vino rosso della casa?",
+      "transliteration": "QUal è il VINO ROSso delLA caSA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Can I have lemon instead of sauce?",
+      "italian": "Posso avere il limone invece della salsa?",
+      "transliteration": "POSso aVERe il LImoNe INvece delLA SALsa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "Do you have fresh fruit desserts?",
+      "italian": "Avete dolci alla frutta fresca?",
+      "transliteration": "AVete dolCI alLA FRUTta FRESca?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I think I fainted, are you okay?",
+      "italian": "Credo di essere svenuto, mi sente?",
+      "transliteration": "Cre-do di es-se-re sve-nu-to, mi sen-te?",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I have sudden weakness in my legs",
+      "italian": "Ho una debolezza improvvisa nelle gambe.",
+      "transliteration": "Ho u-na de-bo-lez-za im-pro-vvi-sa nel-le gam-be.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "My speech is slurred, I can’t help it",
+      "italian": "La mia voce esce impastata, non riesco a parlare bene.",
+      "transliteration": "La mia vo-ce es-ce im-pa-sta-ta, non rie-sco a par-la-re be-ne.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "My face looks uneven, please call now",
+      "italian": "La mia faccia sembra storta, chiami subito.",
+      "transliteration": "La mia fac-cia sem-bra stor-ta, chia-mi su-bi-to.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I might have a concussion, I’m dizzy",
+      "italian": "Potrei avere una commozione, sono molto stordito.",
+      "transliteration": "Po-trei a- ve-re u-na com-moz-zo-ne, so-no mol-to stor-di-to.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I hit my head, I’m feeling worse",
+      "italian": "Ho preso un colpo alla testa, sto peggiorando.",
+      "transliteration": "Ho pre-so un col-po al-la te-sta, sto peg-gio-ran-do.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
+    },
+    {
+      "english": "I have severe burns, look at this",
+      "italian": "Ho ustioni gravi, guardi qui.",
+      "transliteration": "Ho u-stio-ni gra-vi, guar-di qui.",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-01T18:19:35.525161"
     }
   ],
-  "last_updated": "2026-12-31T17:58:28.557719"
+  "last_updated": "2027-01-01T18:19:35.525161"
 }
